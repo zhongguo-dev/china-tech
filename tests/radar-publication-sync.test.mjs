@@ -9,7 +9,15 @@ import {
   unannouncedEditions, readDiscussionState,
 } from "../scripts/publish-radar-discussions.mjs";
 
-const previous = JSON.parse(readFileSync(new URL("../data/radar.json", import.meta.url), "utf8"));
+// The historical baseline is intentionally fixed: publication tests must not
+// treat newly archived editions as part of the five-edition fixture.
+const archive = JSON.parse(readFileSync(new URL("../data/radar.json", import.meta.url), "utf8"));
+const previous = {
+  ...archive,
+  snapshot_date: "2026-11-21",
+  editions: archive.editions.filter((edition) => edition.number <= 5),
+};
+assert.deepEqual(previous.editions.map((edition) => edition.number).sort((a, b) => a - b), [1, 2, 3, 4, 5]);
 function newEdition() {
   return {
     number: 6,
