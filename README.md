@@ -43,7 +43,7 @@ Weekly briefings on noteworthy developments across China's developer ecosystem, 
 
 <!-- BEGIN GENERATED RADAR -->
 
-**Latest edition:** [China Dev Radar #007: Vector Generation, Spatial Computing and Infrastructure](radar/2026-W49.md)
+**Latest edition:** [China Dev Radar #007 — 2026-W49](radar/2026-W49.md)
 
 2026-W49 · Published 2026-12-05
 
