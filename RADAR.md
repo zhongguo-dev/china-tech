@@ -20,9 +20,9 @@ A chronological archive of published China Dev Radar editions. Each page summari
 
 ## Edition summaries
 
-### [China Dev Radar #007: Vector Generation, Spatial Computing and Infrastructure](radar/2026-W49.md)
+### [China Dev Radar #007 — 2026-W49](radar/2026-W49.md)
 
-Eight developments cover vector generation, XR, agent infrastructure, Laravel tooling, model engineering, heterogeneous compute, robotics and data integration. Research Desk entries preserve original dates and evidence limits.
+This edition explores editable vector generation, spatial computing and agent infrastructure, with practical developer updates and four dated research desk discoveries in model engineering, accelerator operations, robotics and data integration. Research Desk entries retain their original publication dates.
 
 ### [China Dev Radar #006: AI Inference, Coding Agents and Reliable Developer Infrastructure](radar/2026-W48.md)
 
