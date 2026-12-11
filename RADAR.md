@@ -4,12 +4,13 @@
 
 A chronological archive of published China Dev Radar editions. Each page summarizes the developments covered, preserves their original dates, and links to the official sources and the full bilingual article on Zhongguo.dev.
 
-**6 editions · 36 developments · 58 source references**
+**7 editions · 44 developments · 72 source references**
 
-**Latest:** [China Dev Radar #006 | 2026-W48](radar/2026-W48.md)
+**Latest:** [China Dev Radar #007 | 2026-W49](radar/2026-W49.md)
 
 | Week | Edition | Published | Developments | Full article |
 | --- | --- | --- | ---: | --- |
+| [2026-W49](radar/2026-W49.md) | [#007](radar/2026-W49.md) | 2026-12-05 | 8 | [Read on Zhongguo.dev](https://www.zhongguo.dev/radar/china-dev-radar-007-2026-w49) |
 | [2026-W48](radar/2026-W48.md) | [#006](radar/2026-W48.md) | 2026-11-28 | 6 | [Read on Zhongguo.dev](https://www.zhongguo.dev/radar/china-dev-radar-006-2026-w48) |
 | [2026-W47](radar/2026-W47.md) | [#005](radar/2026-W47.md) | 2026-11-20 | 4 | [Read on Zhongguo.dev](https://www.zhongguo.dev/radar/china-dev-radar-005-2026-w47) |
 | [2026-W46](radar/2026-W46.md) | [#004](radar/2026-W46.md) | 2026-11-13 | 7 | [Read on Zhongguo.dev](https://www.zhongguo.dev/radar/china-dev-radar-004-2026-w46) |
@@ -18,6 +19,10 @@ A chronological archive of published China Dev Radar editions. Each page summari
 | [2026-W43](radar/2026-W43.md) | [#001](radar/2026-W43.md) | 2026-10-24 | 5 | [Read on Zhongguo.dev](https://www.zhongguo.dev/radar/china-dev-radar-001-2026-w43) |
 
 ## Edition summaries
+
+### [China Dev Radar #007 — 2026-W49](radar/2026-W49.md)
+
+This edition explores editable vector generation, spatial computing and agent infrastructure, with practical developer updates and four dated research desk discoveries in model engineering, accelerator operations, robotics and data integration. Research Desk entries retain their original publication dates.
 
 ### [China Dev Radar #006: AI Inference, Coding Agents and Reliable Developer Infrastructure](radar/2026-W48.md)
 

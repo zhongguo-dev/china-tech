@@ -1,8 +1,164 @@
 {
   "schema_version": 2,
   "source": "https://www.zhongguo.dev/radar",
-  "snapshot_date": "2026-11-29",
+  "snapshot_date": "2026-12-11",
   "editions": [
+    {
+      "number": 7,
+      "week": "2026-W49",
+      "slug": "china-dev-radar-007-2026-w49",
+      "title": "China Dev Radar #007 — 2026-W49",
+      "introduction": "This edition explores editable vector generation, spatial computing and agent infrastructure, with practical developer updates and four dated research desk discoveries in model engineering, accelerator operations, robotics and data integration. Research Desk entries retain their original publication dates.",
+      "title_zh": "中国开发者雷达 #007 — 2026年第49周",
+      "introduction_zh": "本期关注可编辑矢量图生成、空间计算与智能体基础设施，并收录实用开发动态及四篇模型工程、加速器运维、机器人和数据集成研究观察。研究观察保留原始发布日期。",
+      "publication_date": "2026-12-05",
+      "items": [
+        {
+          "title": "Baidu Unlimited-SVG generates editable vector graphics",
+          "summary": "Baidu's ERNIE Multimodal Team released Unlimited-SVG, a multimodal model that converts raster imagery into structured SVG. Its architecture compresses visual tokens and uses sparse activation to generate vector representations.",
+          "title_zh": "百度 Unlimited-SVG 生成可编辑矢量图形",
+          "summary_zh": "百度文心多模态团队发布 Unlimited-SVG，将栅格图像转换为结构化 SVG。模型采用视觉词元压缩与稀疏激活机制生成矢量表示。",
+          "section": "featured",
+          "original_publication_date": "2026-12-01",
+          "related_profile": "/ai/unlimited-svg",
+          "sources": [
+            {
+              "url": "https://github.com/baidu/Unlimited-SVG",
+              "label": "Original publisher material"
+            }
+          ]
+        },
+        {
+          "title": "openKylin 3.0 XR Alpha integrates a spatial computing stack",
+          "summary": "The openKylin community announced its XR Alpha, integrating Linux 7.3 adaptation, OpenXR, Vulkan, six-degree-of-freedom tracking and a spatial compositor.",
+          "title_zh": "openKylin 3.0 XR Alpha 集成空间计算技术栈",
+          "summary_zh": "openKylin 社区公布 XR Alpha 版本，集成 Linux 7.3 适配、OpenXR、Vulkan、六自由度跟踪及空间合成器。",
+          "section": "featured",
+          "original_publication_date": "2026-12-02",
+          "related_profile": "/projects/openkylin",
+          "sources": [
+            {
+              "url": "https://www.openkylin.top/news/4254-en.html",
+              "label": "Original publisher material"
+            }
+          ]
+        },
+        {
+          "title": "Lingji OS V1.0 introduces agent collaboration infrastructure",
+          "summary": "Beijing Tongming Lake Information Technology Application Innovation Center announced an agent infrastructure framework that exposes existing software capabilities as callable skills, with shared memory, permission controls and resource optimization.",
+          "title_zh": "灵玑OS V1.0 发布智能体协同基础设施",
+          "summary_zh": "北京通明湖信息技术应用创新中心发布面向智能体的基础设施框架，支持将现有软件能力转化为可调用技能，并提供共享记忆、权限控制与资源优化。",
+          "section": "quick_update",
+          "original_publication_date": "2026-12-01",
+          "related_profile": "/projects/lingji-os",
+          "sources": [
+            {
+              "url": "https://www.beijing.gov.cn/ywdt/yaowen/202612/t20261202_4962264.html",
+              "label": "Official launch report"
+            },
+            {
+              "url": "https://tlaic.ac.cn/research/d3917488-adf7-4699-9d23-107e89ecc487",
+              "label": "Original publisher material"
+            }
+          ]
+        },
+        {
+          "title": "ModStart 12.1.0 refines Laravel application workflows",
+          "summary": "The Xi'an-developed modular Laravel framework updates authenticated screenshot capture, window behavior and CAPTCHA-related usability alongside interface fixes.",
+          "title_zh": "ModStart 12.1.0 优化 Laravel 应用开发流程",
+          "summary_zh": "源自西安的 Laravel 模块化开发框架更新了登录态截图、窗口行为及验证码交互，并修复界面问题。",
+          "section": "quick_update",
+          "original_publication_date": "2026-11-30",
+          "related_profile": "/projects/modstart",
+          "sources": [
+            {
+              "url": "https://modstart.com/article/about",
+              "label": "Original publisher material"
+            },
+            {
+              "url": "https://modstart.com/news/288",
+              "label": "Original publisher material"
+            }
+          ]
+        },
+        {
+          "title": "Xing4.1-Preview documents sparse model engineering on Ascend",
+          "summary": "China Telecom's Xing team announced the release of a sparse mixture-of-experts model incorporating multi-head latent attention and sparse attention, with MindSpore and Ascend training context and deployment guidance.",
+          "title_zh": "星辰 Xing4.1-Preview 展示昇腾稀疏模型工程实践",
+          "summary_zh": "中国电信星辰团队公布稀疏混合专家模型，结合多头潜在注意力与稀疏注意力，并提供 MindSpore、昇腾训练背景及部署指引。",
+          "section": "research_desk",
+          "original_publication_date": "2026-11-23",
+          "related_profile": "/ai/xing",
+          "sources": [
+            {
+              "url": "https://github.com/XingChen-AGI/Xing4.1-Preview",
+              "label": "Original publisher material"
+            },
+            {
+              "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+              "label": "Original publisher material"
+            }
+          ]
+        },
+        {
+          "title": "GPUWorks 26.12.0 expands accelerator orchestration and inference operations",
+          "summary": "The release documents Kubernetes and Slurm integration, inference request prioritization, heterogeneous accelerator support and cache offloading. It also changes operational defaults and describes forward-only database migrations.",
+          "title_zh": "GPUWorks 26.12.0 扩展加速器编排与推理运维",
+          "summary_zh": "该版本介绍 Kubernetes 与 Slurm 集成、推理请求优先级调度、异构加速器支持及缓存卸载，同时调整运维默认设置并说明仅向前的数据库迁移。",
+          "section": "research_desk",
+          "original_publication_date": "2026-11-26",
+          "related_profile": "/directory/gpuworks",
+          "sources": [
+            {
+              "url": "https://gpuworks.readthedocs.io/stable/en/releases/v26.12.0/",
+              "label": "Original publisher material"
+            },
+            {
+              "url": "https://www.zstack.io/brand-news/news/product-news/7084.html",
+              "label": "Original publisher material"
+            }
+          ]
+        },
+        {
+          "title": "EngineAI Awaken-HI explores whole-body humanoid manipulation",
+          "summary": "EngineAI's November 19 research paper describes a vision-language-action approach combining human-motion prediction and retargeted robotic actions within a shared action expert. The maintainer reports a large first-person motion-aligned dataset.",
+          "title_zh": "众擎 Awaken-HI 探索人形机器人全身移动操作",
+          "summary_zh": "众擎11月19日的研究论文介绍视觉语言动作方法，在共享动作专家中结合人体运动预测与重定向机器人动作。维护者报告了大规模第一视角运动对齐数据集。",
+          "section": "research_desk",
+          "original_publication_date": "2026-11-19",
+          "related_profile": "/ai/awaken-hi",
+          "sources": [
+            {
+              "url": "https://github.com/engineai-robotics/Awaken-HI",
+              "label": "Original publisher material"
+            },
+            {
+              "url": "https://arxiv.org/abs/2611.26420",
+              "label": "Original research paper"
+            }
+          ]
+        },
+        {
+          "title": "CloudCanal 6.7.0.0 improves CDC filtering and connector workflows",
+          "summary": "Hangzhou Clougence's data integration product adds customizable message parsing, earlier MySQL Binlog row filtering and additional synchronization routes involving SQL Server, Paimon and Hudi.",
+          "title_zh": "CloudCanal 6.7.0.0 优化 CDC 过滤与连接器流程",
+          "summary_zh": "杭州开云集致的数据集成产品新增自定义消息解析、MySQL Binlog 行级前置过滤，以及涉及 SQL Server、Paimon 和 Hudi 的更多同步路径。",
+          "section": "research_desk",
+          "original_publication_date": "2026-11-27",
+          "related_profile": "/directory/cloudcanal",
+          "sources": [
+            {
+              "url": "https://www.clougence.com/about/",
+              "label": "Original publisher material"
+            },
+            {
+              "url": "https://www.clougence.com/docs/releaseNote/rn-cloudcanal-6-7-0-0",
+              "label": "Original publisher material"
+            }
+          ]
+        }
+      ]
+    },
     {
       "number": 6,
       "week": "2026-W48",
@@ -20,7 +176,7 @@
           "summary_zh": "ModelScope 社区的 DiffSynth-Studio 于 11 月 23 日公布统一并行推理和可配置上下文压缩。当前文档介绍将 token 计算分配至多个 GPU 的序列并行，以及将引导分支分配至不同 GPU 组的无分类器引导并行。两种方式可组合。压缩机制减少中间张量的存储开销，并在需要时重建；文档涉及 EntroPack、SVD 和 Cholesky-QR 等方法，支持范围因模型而异。",
           "section": "featured",
           "original_publication_date": "2026-11-23",
-          "related_profile": null,
+          "related_profile": "/projects/diffsynth-studio",
           "sources": [
             {
               "url": "https://diffsynth-studio-doc.readthedocs.io/en/latest/Pipeline_Usage/KV_Cache_Compression.html",
@@ -62,7 +218,7 @@
           "summary_zh": "11 月 25 日发布的版本修复提交中止时复用的压缩文件处理、标签删除、Iceberg 快照元数据、REST 回滚标识及 Python 兼容性问题。冲突自动回滚默认关闭。官方目录提供签名源码包。",
           "section": "quick_update",
           "original_publication_date": "2026-11-25",
-          "related_profile": null,
+          "related_profile": "/projects/apache-paimon",
           "sources": [
             {
               "url": "https://release-catalog.apache.org/paimon/2.1.1/index.html",
@@ -111,7 +267,7 @@
           "summary_zh": "11 月 22 日发布的桌面版本将会话执行循环独立为 Harness 模块，涵盖模型请求、工具调用、MCP 和技能加载。会话属性区分权限及人机交互模式，定时任务通过重构的调度机制触发会话。Goal 模式仅预留，本版本未实现。",
           "section": "research_desk",
           "original_publication_date": "2026-11-22",
-          "related_profile": null,
+          "related_profile": "/projects/xxl-ai",
           "sources": [
             {
               "url": "https://github.com/xuxueli/xxl-ai/releases/tag/1.7.0",
@@ -379,7 +535,7 @@
           "summary_zh": "Atrex 0.4.0 引入 Light 工作流与模块化插件架构。独立 Supervisor 负责正确性检查、源码快照、同一资源下的 ABBA 延迟对比和候选实现验收。新版支持多文件源码和原生 CUDA 清单，并改进恢复机制；从 v0.3.0 升级需检查工作流与工作区兼容性。性能及 Token 节省数据均来自发布方。",
           "section": "featured",
           "original_publication_date": "2026-11-02",
-          "related_profile": null,
+          "related_profile": "/projects/atrex-kernel-agent",
           "sources": [
             {
               "url": "https://github.com/alibaba/atrex-kernel-agent/blob/v0.4.0/docs/releases/v0.4.0.md",
@@ -432,7 +588,7 @@
           "summary_zh": "openEuler 社区 Release、QA 与 CICD SIG 公布 update_20261102 更新，覆盖 22.03-LTS-SP4 及多个 24.03 LTS SP 分支，列出软件包变更、安全公告及已知问题。管理员应核对所属分支与具体 CVE 信息，不应将不同分支的修复数量相加为独立漏洞总数。",
           "section": "quick_update",
           "original_publication_date": "2026-11-04",
-          "related_profile": null,
+          "related_profile": "/projects/openeuler",
           "sources": [
             {
               "url": "https://mailweb.openeuler.org/archives/list/dev%40openeuler.org/thread/5TXIJGN6NRLZEFX4O3UVWPHA7MJYCZY2/",
