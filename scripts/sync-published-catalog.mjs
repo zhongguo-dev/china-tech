@@ -6,6 +6,7 @@ export const CATALOG_SOURCE = "https://www.zhongguo.dev/directory";
 export const PUBLIC_CATALOG_FEED = "https://www.zhongguo.dev/api/catalog/public-export";
 const origin = new URL(CATALOG_SOURCE).origin;
 const maxBytes = 4_000_000;
+const profileConcurrency = 3;
 const prefixes = new Map([
   ["project", "projects"],
   ["ai_model", "ai"],
@@ -112,8 +113,8 @@ export async function synchronizeCatalog(previous, feed, { topicSlugs, date, pro
   const oldPaths = new Set(current.map((entry) => entry.path));
   const newPaths = entries.filter((entry) => !oldPaths.has(entry.path))
     .flatMap(({ path }) => [path, "/zh" + path]);
-  for (let start = 0; start < newPaths.length; start += 8) {
-    await Promise.all(newPaths.slice(start, start + 8).map(verifyProfile));
+  for (let start = 0; start < newPaths.length; start += profileConcurrency) {
+    await Promise.all(newPaths.slice(start, start + profileConcurrency).map(verifyProfile));
   }
   const snapshot = { schema_version: 2, source: CATALOG_SOURCE, refreshed_on: refreshedOn, entries };
   validateCatalogSnapshot(snapshot, topicSlugs);
