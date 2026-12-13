@@ -29,7 +29,7 @@ const required = [
   "scripts/sync-published-radar.mjs",
   "scripts/publish-radar-discussions.mjs",
   "RADAR_PUBLICATION.md",
-  ".github/workflows/sync-published-radar.yml",
+  ".github/workflows/sync-published-content.yml",
   ".github/workflows/announce-published-radar.yml",
   "data/radar.json",
   "RADAR.md",

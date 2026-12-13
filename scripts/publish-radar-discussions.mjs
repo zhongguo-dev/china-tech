@@ -92,13 +92,13 @@ export function unannouncedEditions(snapshot, publishedFeed, discussions) {
     throw new Error("Missing Radar publication snapshots.");
   const published = new Map(publishedFeed.editions.map((e) => [e.slug, e]));
   return snapshot.editions
-    .filter((e) => e.number > PREVIOUSLY_ARCHIVED_NUMBER)
+    .filter((e) => e.number > PREVIOUSLY_ARCHIVED_NUMBER && !alreadyAnnounced(e, discussions))
     .sort((a, b) => a.number - b.number)
     .filter((e) => {
       const actual = published.get(e.slug);
       if (!actual || !samePublishedContent(actual, e))
         throw new Error("Radar edition not confirmed by the public publication feed.");
-      return !alreadyAnnounced(e, discussions);
+      return true;
     });
 }
 
