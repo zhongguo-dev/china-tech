@@ -2,11 +2,16 @@
 
 [English](ai-models.md) | **简体中文**
 
-本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-11-21。收录仅供技术发现与信息参考，不代表认可、认证或排名。
+本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-13。收录仅供技术发现与信息参考，不代表认可、认证或排名。
 
-**12 个已发布条目** · [按技术主题浏览](../CATALOG.zh-CN.md)
+**15 个已发布条目** · [按技术主题浏览](../CATALOG.zh-CN.md)
 
-**字母索引：**[B](#letter-b) · [D](#letter-d) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [Q](#letter-q) · [S](#letter-s) · [Y](#letter-y)
+**字母索引：**[A](#letter-a) · [B](#letter-b) · [D](#letter-d) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [Q](#letter-q) · [S](#letter-s) · [U](#letter-u) · [X](#letter-x) · [Y](#letter-y)
+
+<a id="letter-a"></a>
+## A
+
+- **[Awaken-HI](https://www.zhongguo.dev/zh/ai/awaken-hi)**（AI 模型）：众擎面向人形机器人全身操作的视觉语言动作研究模型；审核时权重与推理代码仍待发布。 · [官方网站](https://github.com/engineai-robotics/Awaken-HI)
 
 <a id="letter-b"></a>
 ## B
@@ -58,6 +63,16 @@
 ## S
 
 - **[Seed](https://www.zhongguo.dev/zh/ai/seed)**（AI 模型）：字节跳动的基础模型系列，覆盖语言、多模态、编程等人工智能任务。 · [官方网站](https://seed.bytedance.com/) · [文档](https://seed.bytedance.com/en/seed_model_portfolio)
+
+<a id="letter-u"></a>
+## U
+
+- **[Unlimited-SVG](https://www.zhongguo.dev/zh/ai/unlimited-svg)**（AI 模型）：百度面向结构化可编辑矢量图形的多模态模型。 · [官方网站](https://github.com/baidu/Unlimited-SVG)
+
+<a id="letter-x"></a>
+## X
+
+- **[Xing](https://www.zhongguo.dev/zh/ai/xing)**（AI 模型）：中国电信稀疏混合专家模型系列，涉及昇腾与 MindSpore 工程实践。 · [官方网站](https://github.com/XingChen-AGI/Xing4.1-Preview)
 
 <a id="letter-y"></a>
 ## Y

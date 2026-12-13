@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.zhongguo.dev/directory",
-  "refreshed_on": "2026-11-21",
+  "refreshed_on": "2026-12-13",
   "entries": [
     {
       "type": "project",
@@ -112,7 +112,9 @@
       "website": "https://lowcode-engine.cn/",
       "repository": "https://github.com/alibaba/lowcode-engine",
       "documentation": "https://github.com/alibaba/lowcode-engine/blob/main/README.md",
-      "topics": [],
+      "topics": [
+        "web-frontend-applications"
+      ],
       "name_zh": null,
       "description_zh": "阿里巴巴开源的低代码编辑器框架，提供组件物料协议与扩展接口。"
     },
@@ -124,7 +126,9 @@
       "website": "https://github.com/alibaba/open-code-review",
       "repository": "https://github.com/alibaba/open-code-review",
       "documentation": "https://github.com/alibaba/open-code-review/blob/main/README.md",
-      "topics": [],
+      "topics": [
+        "developer-tools-code-intelligence"
+      ],
       "name_zh": null,
       "description_zh": "阿里巴巴开源的混合式代码审查命令行工具，将确定性规则与大模型审查建议结合。"
     },
@@ -207,7 +211,9 @@
       "website": "https://cloudberry.apache.org/",
       "repository": "https://github.com/apache/cloudberry",
       "documentation": "https://cloudberry.apache.org/docs/",
-      "topics": [],
+      "topics": [
+        "databases-search-data"
+      ],
       "name_zh": null,
       "description_zh": "Apache 孵化器社区治理的大规模并行 PostgreSQL 分析型数据库，具有中国项目起源背景。"
     },
@@ -311,6 +317,20 @@
     },
     {
       "type": "project",
+      "name": "Apache Paimon",
+      "description": "Apache lakehouse table format supporting streaming and batch data processing.",
+      "path": "/projects/apache-paimon",
+      "website": "https://paimon.apache.org/",
+      "repository": "https://github.com/apache/paimon",
+      "documentation": "https://paimon.apache.org/docs/2.1/",
+      "topics": [
+        "databases-search-data"
+      ],
+      "name_zh": null,
+      "description_zh": "支持流批数据处理的 Apache 湖仓表格式。"
+    },
+    {
+      "type": "project",
       "name": "Apache RocketMQ",
       "description": "Open-source messaging and event-streaming platform for distributed systems.",
       "path": "/projects/apache-rocketmq",
@@ -392,6 +412,34 @@
       ],
       "name_zh": null,
       "description_zh": "提供软件、仿真与车辆开发工具的开放自动驾驶平台。"
+    },
+    {
+      "type": "project",
+      "name": "Atrex Kernel Agent",
+      "description": "GPU kernel optimization agent with supervised workflows.",
+      "path": "/projects/atrex-kernel-agent",
+      "website": "https://arxiv.org/abs/2607.14541",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "ai-engineering-agents-infrastructure"
+      ],
+      "name_zh": null,
+      "description_zh": "面向 GPU 内核优化的智能体，支持监督式工作流程。"
+    },
+    {
+      "type": "ai_model",
+      "name": "Awaken-HI",
+      "description": "EngineAI research VLA model for whole-body humanoid manipulation; model weights and inference code pending at review.",
+      "path": "/ai/awaken-hi",
+      "website": "https://github.com/engineai-robotics/Awaken-HI",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "robotics-autonomous-embodied"
+      ],
+      "name_zh": null,
+      "description_zh": "众擎面向人形机器人全身操作的视觉语言动作研究模型；审核时权重与推理代码仍待发布。"
     },
     {
       "type": "ai_model",
@@ -494,6 +542,48 @@
       "description_zh": "Chaos Mesh 是面向 Kubernetes 的混沌工程平台，通过受控故障注入测试分布式服务的韧性。"
     },
     {
+      "type": "company",
+      "name": "China Telecom AI Technology",
+      "description": "China Telecom's AI development team behind Xing.",
+      "path": "/companies/china-telecom-ai-technology",
+      "website": "https://www.teleai.com.cn/",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "ai-models-open-ecosystems"
+      ],
+      "name_zh": "中国电信人工智能科技",
+      "description_zh": "中国电信旗下星辰模型研发团队。"
+    },
+    {
+      "type": "product",
+      "name": "CloudCanal",
+      "description": "Commercial data integration and change data capture platform from Clougence.",
+      "path": "/directory/cloudcanal",
+      "website": "https://www.clougence.com/",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "databases-search-data"
+      ],
+      "name_zh": null,
+      "description_zh": "开云集致的商业数据集成与变更数据捕获平台。"
+    },
+    {
+      "type": "company",
+      "name": "Clougence",
+      "description": "Hangzhou developer of CloudCanal data integration software.",
+      "path": "/companies/clougence",
+      "website": "https://www.clougence.com/about/",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "databases-search-data"
+      ],
+      "name_zh": "杭州开云集致科技有限公司",
+      "description_zh": "杭州数据集成软件企业，开发 CloudCanal。"
+    },
+    {
       "type": "project",
       "name": "deepin",
       "description": "Linux desktop distribution with community kernel and hardware integration work.",
@@ -501,7 +591,9 @@
       "website": "https://www.deepin.org/",
       "repository": "https://github.com/deepin-community/kernel",
       "documentation": "https://wiki.deepin.org/",
-      "topics": [],
+      "topics": [
+        "backend-cloud-distributed"
+      ],
       "name_zh": null,
       "description_zh": "面向桌面环境、内核和硬件适配的 Linux 发行版。"
     },
@@ -532,6 +624,20 @@
       ],
       "name_zh": "深度求索",
       "description_zh": "开发 DeepSeek 模型系列的公司。"
+    },
+    {
+      "type": "project",
+      "name": "DiffSynth-Studio",
+      "description": "ModelScope community toolkit for diffusion model inference and generation.",
+      "path": "/projects/diffsynth-studio",
+      "website": "https://github.com/modelscope/DiffSynth-Studio",
+      "repository": "https://github.com/modelscope/DiffSynth-Studio",
+      "documentation": "https://diffsynth-studio-doc.readthedocs.io/en/latest/",
+      "topics": [
+        "ai-engineering-agents-infrastructure"
+      ],
+      "name_zh": null,
+      "description_zh": "ModelScope 社区的扩散模型推理与生成工具。"
     },
     {
       "type": "product",
@@ -591,6 +697,20 @@
       "description_zh": "DriveLM 是利用图结构视觉问答研究自动驾驶感知、预测与规划的视觉语言研究项目。"
     },
     {
+      "type": "company",
+      "name": "EngineAI",
+      "description": "Shenzhen humanoid robotics developer behind Awaken-HI research.",
+      "path": "/companies/engineai",
+      "website": "https://www.engineai.com.cn/about-us",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "robotics-autonomous-embodied"
+      ],
+      "name_zh": "众擎机器人",
+      "description_zh": "深圳人形机器人研发企业，开展 Awaken-HI 研究。"
+    },
+    {
       "type": "project",
       "name": "ESP-IDF",
       "description": "ESP-IDF is Espressif's official development framework for ESP32 microcontrollers, providing SDK components, build tools and embedded documentation.",
@@ -625,7 +745,7 @@
       "path": "/projects/fate",
       "website": "https://github.com/FederatedAI/FATE",
       "repository": "https://github.com/FederatedAI/FATE",
-      "documentation": "https://fate.fedai.org/",
+      "documentation": "https://fate.readthedocs.io/en/latest/",
       "topics": [
         "data-analytics-machine-learning"
       ],
@@ -653,12 +773,26 @@
       "path": "/projects/go-zero",
       "website": "https://go-zero.dev/",
       "repository": "https://github.com/zeromicro/go-zero",
-      "documentation": "https://go-zero.dev/docs/",
+      "documentation": "https://go-zero.dev/getting-started/",
       "topics": [
         "backend-cloud-distributed"
       ],
       "name_zh": null,
       "description_zh": "go-zero 是用于构建高可用 Web 与 RPC 微服务的 Go 框架，提供 API 定义、代码生成及稳定性治理能力。"
+    },
+    {
+      "type": "product",
+      "name": "GPUWorks",
+      "description": "Accelerator orchestration and inference operations platform with Kubernetes and Slurm integration.",
+      "path": "/directory/gpuworks",
+      "website": "https://gpuworks.readthedocs.io/",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "devops-observability-platform"
+      ],
+      "name_zh": null,
+      "description_zh": "支持 Kubernetes 与 Slurm 集成的加速器编排与推理运维平台。"
     },
     {
       "type": "project",
@@ -777,14 +911,28 @@
       "name": "InternNav",
       "description": "InternNav is an embodied-navigation research platform publishing code and resources for training and evaluating robot navigation models.",
       "path": "/projects/internnav",
-      "website": "https://internrobotics.github.io/user_guide/internnav/index.html",
-      "repository": "https://github.com/InternRobotics/InternNav",
-      "documentation": "https://internrobotics.github.io/user_guide/internnav/index.html",
+      "website": "https://sage-physicalai.github.io/user_guide/internnav/index.html",
+      "repository": "https://github.com/Sage-PhysicalAI/InternNav",
+      "documentation": "https://sage-physicalai.github.io/user_guide/internnav/index.html",
       "topics": [
         "robotics-autonomous-embodied"
       ],
       "name_zh": null,
       "description_zh": "InternNav 是具身导航研究平台，提供机器人导航模型训练与评测所需的代码和资源。"
+    },
+    {
+      "type": "project",
+      "name": "IvorySQL",
+      "description": "PostgreSQL-based database with Oracle compatibility extensions.",
+      "path": "/projects/ivorysql",
+      "website": "https://ivorysql.org/",
+      "repository": "https://github.com/IvorySQL/IvorySQL",
+      "documentation": "https://docs.ivorysql.org/",
+      "topics": [
+        "databases-search-data"
+      ],
+      "name_zh": null,
+      "description_zh": "基于 PostgreSQL 的数据库，提供 Oracle 兼容扩展。"
     },
     {
       "type": "project",
@@ -886,6 +1034,20 @@
     },
     {
       "type": "project",
+      "name": "Lingji OS (灵玑OS)",
+      "description": "Announced agent infrastructure framework for callable software skills, shared memory and permissions; full source and licensing unverified.",
+      "path": "/projects/lingji-os",
+      "website": "https://tlaic.ac.cn/research/d3917488-adf7-4699-9d23-107e89ecc487",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "ai-engineering-agents-infrastructure"
+      ],
+      "name_zh": null,
+      "description_zh": "面向软件技能调用、共享记忆及权限管理的智能体基础设施框架；完整源码及许可尚未核实。"
+    },
+    {
+      "type": "project",
       "name": "LMDeploy",
       "description": "LMDeploy is a toolkit for compressing, deploying and serving large language models, associated with the InternLM and Shanghai AI Laboratory ecosystem.",
       "path": "/projects/lmdeploy",
@@ -906,7 +1068,9 @@
       "website": "https://longcat.ai/",
       "repository": null,
       "documentation": "https://longcat.ai/blog/longcat-2.5/",
-      "topics": [],
+      "topics": [
+        "ai-models-open-ecosystems"
+      ],
       "name_zh": null,
       "description_zh": "美团开发的语言与多模态模型系列，面向开发者及智能体任务。"
     },
@@ -932,7 +1096,9 @@
       "website": "https://github.com/Tencent/LoopForge",
       "repository": "https://github.com/Tencent/LoopForge",
       "documentation": "https://github.com/Tencent/LoopForge/blob/main/docs/deployment.md",
-      "topics": [],
+      "topics": [
+        "developer-tools-code-intelligence"
+      ],
       "name_zh": null,
       "description_zh": "腾讯开源的自托管编码智能体工作区与可审核 SOP 自动化平台。"
     },
@@ -972,7 +1138,9 @@
       "website": "https://www.meituan.com/",
       "repository": null,
       "documentation": null,
-      "topics": [],
+      "topics": [
+        "backend-cloud-distributed"
+      ],
       "name_zh": "美团",
       "description_zh": "科技零售公司，其技术团队公开分享软件基础设施、搜索与推荐领域的工程实践。"
     },
@@ -1094,6 +1262,20 @@
     },
     {
       "type": "project",
+      "name": "ModStart",
+      "description": "Modular Laravel application development framework originating in Xi'an.",
+      "path": "/projects/modstart",
+      "website": "https://modstart.com/",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "web-frontend-applications"
+      ],
+      "name_zh": null,
+      "description_zh": "源自西安的 Laravel 模块化应用开发框架。"
+    },
+    {
+      "type": "project",
       "name": "MoonBit",
       "description": "MoonBit is a general-purpose programming language and compiler toolchain optimized for WebAssembly and other targets.",
       "path": "/projects/moonbit",
@@ -1170,7 +1352,9 @@
       "website": "https://www.nocobase.com/",
       "repository": "https://github.com/nocobase/nocobase",
       "documentation": "https://docs.nocobase.com/",
-      "topics": [],
+      "topics": [
+        "web-frontend-applications"
+      ],
       "name_zh": null,
       "description_zh": "可扩展的 AI 辅助无代码平台，用于业务数据、工作流及内部应用。"
     },
@@ -1181,7 +1365,7 @@
       "path": "/projects/oceanbase",
       "website": "https://en.oceanbase.com/",
       "repository": "https://github.com/oceanbase/oceanbase",
-      "documentation": "https://en.oceanbase.com/docs/",
+      "documentation": "https://docs.oceanbase.com/",
       "topics": [
         "databases-search-data"
       ],
@@ -1201,6 +1385,20 @@
       ],
       "name_zh": null,
       "description_zh": "OpenCompass 是面向语言模型与多模态 AI 的评测框架，可组织基准测试、数据集与可复现的评测流程。"
+    },
+    {
+      "type": "project",
+      "name": "openEuler",
+      "description": "Open-source operating system ecosystem for infrastructure and computing workloads.",
+      "path": "/projects/openeuler",
+      "website": "https://www.openeuler.org/",
+      "repository": "https://gitee.com/openeuler",
+      "documentation": "https://docs.openeuler.org/",
+      "topics": [
+        "backend-cloud-distributed"
+      ],
+      "name_zh": null,
+      "description_zh": "面向基础设施与计算场景的开源操作系统生态。"
     },
     {
       "type": "project",
@@ -1237,12 +1435,26 @@
       "path": "/projects/openkruise",
       "website": "https://openkruise.io/",
       "repository": "https://github.com/openkruise/kruise",
-      "documentation": "https://openkruise.io/docs/",
+      "documentation": "https://openkruise.io/docs",
       "topics": [
         "devops-observability-platform"
       ],
       "name_zh": null,
       "description_zh": "OpenKruise 通过扩展 Kubernetes 工作负载控制器支持应用部署、发布和生命周期管理。"
+    },
+    {
+      "type": "project",
+      "name": "openKylin",
+      "description": "Chinese community operating system with an experimental XR stack.",
+      "path": "/projects/openkylin",
+      "website": "https://www.openkylin.top/",
+      "repository": "https://gitee.com/openkylin/",
+      "documentation": "https://www.openkylin.top/docs/",
+      "topics": [
+        "backend-cloud-distributed"
+      ],
+      "name_zh": null,
+      "description_zh": "中国社区操作系统，包含实验性 XR 技术栈。"
     },
     {
       "type": "project",
@@ -1443,6 +1655,20 @@
     },
     {
       "type": "project",
+      "name": "SmartMOM",
+      "description": "Manufacturing operations software and simulator integration from HoneyMeta Technology in Zhengzhou.",
+      "path": "/projects/smartmom",
+      "website": "https://github.com/HoneyMeta/SmartMOM",
+      "repository": "https://github.com/HoneyMeta/SmartMOM",
+      "documentation": null,
+      "topics": [
+        "backend-cloud-distributed"
+      ],
+      "name_zh": null,
+      "description_zh": "郑州 HoneyMeta Technology 开发的制造运营及仿真集成软件。"
+    },
+    {
+      "type": "project",
       "name": "StarRocks",
       "description": "Open-source analytical database for real-time and data-lake analytics.",
       "path": "/projects/starrocks",
@@ -1541,6 +1767,20 @@
     },
     {
       "type": "project",
+      "name": "Tengine",
+      "description": "Alibaba-origin web server and reverse proxy based on nginx.",
+      "path": "/projects/tengine",
+      "website": "https://github.com/alibaba/tengine",
+      "repository": "https://github.com/alibaba/tengine",
+      "documentation": null,
+      "topics": [
+        "backend-cloud-distributed"
+      ],
+      "name_zh": null,
+      "description_zh": "源自阿里巴巴、基于 nginx 的 Web 服务器与反向代理。"
+    },
+    {
+      "type": "project",
       "name": "TiDB",
       "description": "Open-source distributed SQL database for transactional and analytical workloads.",
       "path": "/projects/tidb",
@@ -1624,6 +1864,34 @@
       "description_zh": "Unitree SDK2 提供通信接口与示例代码，供开发者将应用与受支持的宇树机器人平台集成。"
     },
     {
+      "type": "ai_model",
+      "name": "Unlimited-SVG",
+      "description": "Baidu multimodal model for structured editable vector graphics.",
+      "path": "/ai/unlimited-svg",
+      "website": "https://github.com/baidu/Unlimited-SVG",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "ai-models-open-ecosystems"
+      ],
+      "name_zh": null,
+      "description_zh": "百度面向结构化可编辑矢量图形的多模态模型。"
+    },
+    {
+      "type": "company",
+      "name": "Xi'an Yanyi Information Technology",
+      "description": "Xi'an maintainer of the ModStart modular development framework.",
+      "path": "/companies/xian-yanyi",
+      "website": "https://modstart.com/article/about",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "web-frontend-applications"
+      ],
+      "name_zh": "西安炎燚信息科技有限公司",
+      "description_zh": "西安 ModStart 模块化开发框架维护企业。"
+    },
+    {
       "type": "project",
       "name": "XiangShan",
       "description": "XiangShan is a high-performance open-source RISC-V processor core developed through Chinese academic and industry collaboration, with public hardware design sources.",
@@ -1650,6 +1918,48 @@
       ],
       "name_zh": null,
       "description_zh": "Xinference 是模型推理服务工具链，可通过 API 在本地或集群环境中部署语言、音频、嵌入及多模态模型。"
+    },
+    {
+      "type": "ai_model",
+      "name": "Xing",
+      "description": "China Telecom sparse MoE model family with Ascend and MindSpore engineering context.",
+      "path": "/ai/xing",
+      "website": "https://github.com/XingChen-AGI/Xing4.1-Preview",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "ai-models-open-ecosystems"
+      ],
+      "name_zh": null,
+      "description_zh": "中国电信稀疏混合专家模型系列，涉及昇腾与 MindSpore 工程实践。"
+    },
+    {
+      "type": "project",
+      "name": "Xmake",
+      "description": "Cross-platform build system with Lua-based project descriptions and native-language package tooling.",
+      "path": "/projects/xmake",
+      "website": "https://xmake.io/",
+      "repository": "https://github.com/xmake-io/xmake",
+      "documentation": "https://xmake.io/",
+      "topics": [
+        "languages-compilers-runtimes"
+      ],
+      "name_zh": null,
+      "description_zh": "采用 Lua 项目描述的跨平台构建系统，提供原生语言包管理工具。"
+    },
+    {
+      "type": "project",
+      "name": "XXL-AI",
+      "description": "XXL community agent harness and session orchestration toolkit.",
+      "path": "/projects/xxl-ai",
+      "website": "https://www.xuxueli.com/xxl-ai/",
+      "repository": "https://github.com/xuxueli/xxl-ai",
+      "documentation": null,
+      "topics": [
+        "ai-engineering-agents-infrastructure"
+      ],
+      "name_zh": null,
+      "description_zh": "XXL 社区的智能体执行框架与会话编排工具。"
     },
     {
       "type": "project",
