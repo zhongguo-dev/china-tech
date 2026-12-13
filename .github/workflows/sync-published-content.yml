@@ -1,0 +1,93 @@
+name: Synchronize published catalog and Radar
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: radar-published-archive
+  cancel-in-progress: false
+
+jobs:
+  synchronize:
+    name: Propose published catalog and Radar updates
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SYNC_BRANCH: automation/published-content
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22.16.0"
+      - name: Read the published feeds and validate the combined update
+        shell: bash
+        run: |
+          set -euo pipefail
+          ref="refs/heads/$SYNC_BRANCH"
+          remote_tip="$(git ls-remote --refs origin "$ref" | cut -f 1)"
+          echo "PROPOSAL_HEAD=$remote_tip" >> "$GITHUB_ENV"
+          if [[ -n "$remote_tip" ]]; then
+            git fetch --depth=1 origin "$ref"
+            [[ "$(git rev-parse FETCH_HEAD)" == "$remote_tip" ]]
+            git show "$remote_tip:data/catalog.json" > "$RUNNER_TEMP/catalog-proposal.json"
+            git show "$remote_tip:data/radar.json" > "$RUNNER_TEMP/radar-proposal.json"
+            export CATALOG_PROPOSAL="$RUNNER_TEMP/catalog-proposal.json"
+            export RADAR_PROPOSAL="$RUNNER_TEMP/radar-proposal.json"
+          fi
+
+          node scripts/sync-published-catalog.mjs
+          node scripts/sync-published-radar.mjs
+          node scripts/generate-catalog.mjs
+          node scripts/generate-radar.mjs
+          node scripts/generate-catalog.mjs --check
+          node scripts/generate-radar.mjs --check
+          node scripts/validate.mjs
+          node --test tests/*.test.mjs
+      - name: Open or update the synchronization pull request
+        shell: bash
+        run: |
+          set -euo pipefail
+          number="$(gh pr list --head "$SYNC_BRANCH" --base main --state open --json number --jq '.[0].number')"
+          git add -- README.md README.zh-CN.md CATALOG.md CATALOG.zh-CN.md catalog \
+            RADAR.md RADAR.zh-CN.md radar data/catalog.json data/radar.json
+          git diff --cached --check
+
+          main_tip="$(git ls-remote --refs origin refs/heads/main | cut -f 1)"
+          [[ "$(git rev-parse HEAD)" == "$main_tip" ]]
+          if git diff --cached --quiet; then
+            echo "The public catalog and Radar archive are current."
+            if [[ -n "$number" ]]; then
+              gh pr close "$number" --delete-branch
+            fi
+            exit 0
+          fi
+
+          if [[ -n "$PROPOSAL_HEAD" ]] &&
+            git diff --cached --quiet "$PROPOSAL_HEAD" -- data/catalog.json data/radar.json; then
+            echo "The existing proposal already contains the published update."
+            if [[ -n "$number" ]]; then exit 0; fi
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Synchronize published catalog and Radar"
+            ref="refs/heads/$SYNC_BRANCH"
+            git push --force-with-lease="$ref:$PROPOSAL_HEAD" origin "HEAD:$ref"
+          fi
+
+          if [[ -z "$number" ]]; then
+            gh pr create --base main --head "$SYNC_BRANCH" \
+              --title "Synchronize the published catalog and Radar archive" \
+              --body "Updates the bilingual catalog and Radar archive to match published content on Zhongguo.dev. Review the changed profiles, sources, and required validation before merging. New Radar editions are announced after the archive is merged."
+          else
+            echo "Updated synchronization pull request #$number."
+          fi

@@ -73,6 +73,9 @@ test("new editions require a reachable published website article", async () => {
   const ok = await synchronizeRadar(previous, next(), async (url) => ({ ok: true, url }));
   assert.equal(ok.changed, true);
   assert.equal(ok.editions.length, 1);
+  await assert.rejects(synchronizeRadar(previous, next(), async (url) => ({
+    ok: !url.includes("/zh/radar/"), url,
+  })), /not available/);
   await assert.rejects(synchronizeRadar(previous, next(), async () => ({ ok: false })),
     /not available/);
   await assert.rejects(synchronizeRadar(previous, next(), async () => ({
@@ -103,6 +106,18 @@ test("historical five editions are excluded and previously posted editions are s
   ]), []);
   assert.throws(() => unannouncedEditions(next(), previous, []), /not confirmed/);
 });
+test("a correction to an announced edition cannot block or repeat a later announcement", () => {
+  const old = newEdition();
+  const fresh = { ...old, number: 7, slug: "china-dev-radar-007-2026-w49" };
+  const archived = { ...next(), editions: [fresh, ...next().editions] };
+  const live = {
+    ...archived,
+    editions: [fresh, { ...old, introduction: "Corrected public text." }, ...previous.editions],
+  };
+  const discussions = [{ title: old.title, body: editionMarker(old) }];
+  assert.deepEqual(unannouncedEditions(archived, live, discussions), [fresh]);
+});
+
 test("discussion category and history must be fully readable before posting", async () => {
   const state = await readDiscussionState("fixture", async (_token, query) => {
     if (query.includes("discussionCategories")) return {

@@ -112,12 +112,14 @@ export async function synchronizeRadar(previous, incoming, verifyPage) {
   const result = checkPublishedFeed(previous, incoming);
   if (!result.changed) return { changed: false, editions: [], snapshot: previous };
   for (const slug of result.editions) {
-    const pageUrl = BASE_URL + "/" + slug;
-    const response = await verifyPage(pageUrl);
-    if (!response || !response.ok ||
-        (response.url && (new URL(response.url).origin !== new URL(pageUrl).origin ||
-          new URL(response.url).pathname !== new URL(pageUrl).pathname)))
-      throw new Error("The published Radar article is not available at its canonical URL.");
+    const paths = ["/radar/", "/zh/radar/"];
+    await Promise.all(paths.map(async (path) => {
+      const pageUrl = new URL(path + slug, BASE_URL).href;
+      const response = await verifyPage(pageUrl);
+      await response?.body?.cancel();
+      if (!response || !response.ok || (response.url && response.url !== pageUrl))
+        throw new Error("The published Radar article is not available at its canonical URL.");
+    }));
   }
   return { changed: true, editions: result.editions, snapshot: incoming };
 }
@@ -133,6 +135,12 @@ async function main() {
     return;
   }
   // No new edition is accepted solely from a date, source link, or draft artifact.
+  const proposalFile = process.env.RADAR_PROPOSAL;
+  const proposal = proposalFile && JSON.parse(await readFile(proposalFile, "utf8"));
+  if (proposal && samePublishedContent(proposal.editions, outcome.snapshot.editions)) {
+    checkPublishedFeed(previous, proposal);
+    outcome.snapshot.snapshot_date = proposal.snapshot_date;
+  }
   await writeFile("data/radar.json", JSON.stringify(outcome.snapshot, null, 2) + "\n");
   console.log("New published Radar editions: " + outcome.editions.join(", "));
 }

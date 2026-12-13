@@ -1,5 +1,6 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { dirname } from "node:path";
+import { validateCatalogSnapshot } from "./sync-published-catalog.mjs";
 
 const origin = "https://www.zhongguo.dev";
 const beginMarker = "<!-- BEGIN GENERATED CATALOG -->";
@@ -21,25 +22,10 @@ const md = (value) => String(value)
   .replace(/([*_[\]<>|])/g, "\\$1")
   .replaceAll(String.fromCharCode(96), String.fromCharCode(92, 96))
   .replace(/\s+/g, " ").trim();
-const safeUrl = (value) => {
-  const url = new URL(value);
-  assert(["https:", "http:"].includes(url.protocol) && url.hostname &&
-    !url.username && !url.password &&
-    !["localhost", "127.0.0.1", "::1"].includes(url.hostname),
-    "Invalid official URL");
-  return value.replace(/\(/g, "%28").replace(/\)/g, "%29");
-};
-const compare = (a, b) => {
-  const x = a.name.toLowerCase(), y = b.name.toLowerCase();
-  return x < y ? -1 : x > y ? 1 : a.path < b.path ? -1 : a.path > b.path ? 1 : 0;
-};
+const safeUrl = (value) => value.replace(/\(/g, "%28").replace(/\)/g, "%29");
 const readme = await readFile("README.md", "utf8");
 const taxonomy = JSON.parse(await readFile("data/taxonomy.json", "utf8"));
 const snapshot = JSON.parse(await readFile("data/catalog.json", "utf8"));
-assert(snapshot.schema_version === 2 && snapshot.source === origin + "/directory",
-  "Unexpected catalog source or format");
-assert(/^\d{4}-\d{2}-\d{2}$/.test(snapshot.refreshed_on), "Invalid catalog snapshot date");
-assert(Array.isArray(snapshot.entries) && snapshot.entries.length > 0, "Empty catalog");
 assert(Array.isArray(taxonomy.areas) && taxonomy.areas.length === 4, "Unexpected taxonomy");
 const topics = taxonomy.areas.flatMap((area) => area.topics);
 const topicMap = new Map(topics.map((topic) => [topic.slug, topic]));
@@ -49,29 +35,7 @@ for (const area of taxonomy.areas) {
   for (const topic of area.topics)
     assert(typeof topic.title_zh === "string" && topic.title_zh.trim(), "Missing Chinese topic name");
 }
-const paths = new Set();
-const entries = [...snapshot.entries].map((e) => {
-  assert(Object.keys(e).sort().join(",") ===
-    "description,description_zh,documentation,name,name_zh,path,repository,topics,type,website", "Unexpected catalog fields");
-  assert(types.some((t) => t.id === e.type), "Unexpected entry type");
-  assert(typeof e.name === "string" && e.name.trim() &&
-    typeof e.description === "string" && e.description.trim() &&
-    typeof e.description_zh === "string" && e.description_zh.trim() &&
-    (e.name_zh === null || typeof e.name_zh === "string" && e.name_zh.trim()) &&
-    typeof e.path === "string" &&
-    /^\/(projects|ai|companies|directory)\/[a-z0-9-]+$/.test(e.path),
-    "Invalid published entry");
-  assert(!paths.has(e.path), "Duplicate canonical profile");
-  paths.add(e.path);
-  assert(Array.isArray(e.topics) && new Set(e.topics).size === e.topics.length, "Invalid topics");
-  for (const slug of e.topics) assert(topicMap.has(slug), "Unknown technical topic");
-  for (const key of ["website", "repository", "documentation"]) {
-    assert(e[key] == null || typeof e[key] === "string", "Invalid resource field");
-    if (e[key]) safeUrl(e[key]);
-  }
-  assert(e.website || e.repository || e.documentation, "Entry without an official resource");
-  return e;
-}).sort(compare);
+const entries = validateCatalogSnapshot(snapshot, new Set(topicMap.keys()));
 const groups = types.map((t) => ({
   ...t, entries: entries.filter((e) => e.type === t.id),
 })).filter((t) => t.entries.length > 0);
