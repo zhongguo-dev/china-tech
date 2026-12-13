@@ -2,11 +2,11 @@
 
 **English** | [简体中文](products.zh-CN.md)
 
-Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-11-21. Inclusion is for discovery, not endorsement or ranking.
+Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-13. Inclusion is for discovery, not endorsement or ranking.
 
-**6 published entries** · [Browse by topic](../CATALOG.md)
+**8 published entries** · [Browse by topic](../CATALOG.md)
 
-**Jump to:** [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [H](#letter-h) · [T](#letter-t)
+**Jump to:** [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [G](#letter-g) · [H](#letter-h) · [T](#letter-t)
 
 <a id="letter-b"></a>
 ## B
@@ -17,12 +17,18 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 ## C
 
 - **[Chaitin xray](https://www.zhongguo.dev/directory/chaitin-xray)** (Product / platform): xray is a closed-source web security assessment and vulnerability-scanning toolkit published by Chaitin. · [Website](https://docs.xray.cool/)
+- **[CloudCanal](https://www.zhongguo.dev/directory/cloudcanal)** (Product / platform): Commercial data integration and change data capture platform from Clougence. · [Website](https://www.clougence.com/)
 
 <a id="letter-d"></a>
 ## D
 
 - **[DJI Mobile SDK V5](https://www.zhongguo.dev/directory/dji-mobile-sdk-v5)** (Product / platform): DJI Mobile SDK V5 provides Android APIs for creating applications that communicate with and control compatible DJI aircraft. · [Website](https://developer.dji.com/mobile-sdk/downloads/)
 - **[DJI Onboard SDK](https://www.zhongguo.dev/directory/dji-onboard-sdk)** (Product / platform): An older DJI developer SDK for connecting onboard computing systems to compatible enterprise aircraft. · [Website](https://enterprise.dji.com/sdk)
+
+<a id="letter-g"></a>
+## G
+
+- **[GPUWorks](https://www.zhongguo.dev/directory/gpuworks)** (Product / platform): Accelerator orchestration and inference operations platform with Kubernetes and Slurm integration. · [Website](https://gpuworks.readthedocs.io/)
 
 <a id="letter-h"></a>
 ## H

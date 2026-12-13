@@ -2,11 +2,11 @@
 
 **English** | [简体中文](companies.zh-CN.md)
 
-Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-11-21. Inclusion is for discovery, not endorsement or ranking.
+Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-13. Inclusion is for discovery, not endorsement or ranking.
 
-**12 published entries** · [Browse by topic](../CATALOG.md)
+**16 published entries** · [Browse by topic](../CATALOG.md)
 
-**Jump to:** [A](#letter-a) · [B](#letter-b) · [D](#letter-d) · [H](#letter-h) · [M](#letter-m) · [P](#letter-p) · [T](#letter-t) · [Z](#letter-z)
+**Jump to:** [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [H](#letter-h) · [M](#letter-m) · [P](#letter-p) · [T](#letter-t) · [X](#letter-x) · [Z](#letter-z)
 
 <a id="letter-a"></a>
 ## A
@@ -21,10 +21,21 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[Baidu](https://www.zhongguo.dev/companies/baidu)** (Company): Technology company associated with PaddlePaddle and Apollo. · [Website](https://www.baidu.com/)
 - **[ByteDance](https://www.zhongguo.dev/companies/bytedance)** (Company): Technology company developing the Seed model family and supporting Rspack through its Web Infra team. · [Website](https://www.bytedance.com/)
 
+<a id="letter-c"></a>
+## C
+
+- **[China Telecom AI Technology](https://www.zhongguo.dev/companies/china-telecom-ai-technology)** (Company): China Telecom's AI development team behind Xing. · [Website](https://www.teleai.com.cn/)
+- **[Clougence](https://www.zhongguo.dev/companies/clougence)** (Company): Hangzhou developer of CloudCanal data integration software. · [Website](https://www.clougence.com/about/)
+
 <a id="letter-d"></a>
 ## D
 
 - **[DeepSeek](https://www.zhongguo.dev/companies/deepseek)** (Company): Company behind the DeepSeek model family. · [Website](https://www.deepseek.com/)
+
+<a id="letter-e"></a>
+## E
+
+- **[EngineAI](https://www.zhongguo.dev/companies/engineai)** (Company): Shenzhen humanoid robotics developer behind Awaken-HI research. · [Website](https://www.engineai.com.cn/about-us)
 
 <a id="letter-h"></a>
 ## H
@@ -46,6 +57,11 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 ## T
 
 - **[Tencent](https://www.zhongguo.dev/companies/tencent)** (Company): Technology company developing the Hunyuan model family. · [Website](https://www.tencent.com/)
+
+<a id="letter-x"></a>
+## X
+
+- **[Xi'an Yanyi Information Technology](https://www.zhongguo.dev/companies/xian-yanyi)** (Company): Xi'an maintainer of the ModStart modular development framework. · [Website](https://modstart.com/article/about)
 
 <a id="letter-z"></a>
 ## Z
