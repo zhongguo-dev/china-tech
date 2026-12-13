@@ -43,9 +43,9 @@
 
 <!-- BEGIN GENERATED RADAR -->
 
-**最新一期：**[中国开发者雷达 #007 — 2026年第49周](radar/2026-W49.zh-CN.md)
+**最新一期：**[中国开发者技术雷达 #008 — 模型、推理基础设施与工业软件](radar/2026-W50.zh-CN.md)
 
-2026-W49 · 发布于 2026-12-05
+2026-W50 · 发布于 2026-12-13
 
 [浏览技术雷达归档](RADAR.zh-CN.md) · [在 Zhongguo.dev 阅读](https://www.zhongguo.dev/zh/radar) · [参与讨论](https://github.com/zhongguo-dev/china-tech/discussions)
 

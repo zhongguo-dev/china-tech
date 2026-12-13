@@ -43,9 +43,9 @@ Weekly briefings on noteworthy developments across China's developer ecosystem, 
 
 <!-- BEGIN GENERATED RADAR -->
 
-**Latest edition:** [China Dev Radar #007 — 2026-W49](radar/2026-W49.md)
+**Latest edition:** [China Dev Radar #008 — Models, Inference Infrastructure and Industrial Software](radar/2026-W50.md)
 
-2026-W49 · Published 2026-12-05
+2026-W50 · Published 2026-12-13
 
 [Browse the Radar archive](RADAR.md) · [Read on Zhongguo.dev](https://www.zhongguo.dev/radar) · [Join the discussion](https://github.com/zhongguo-dev/china-tech/discussions)
 
