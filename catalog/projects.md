@@ -2,9 +2,9 @@
 
 **English** | [简体中文](projects.zh-CN.md)
 
-Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-11-21. Inclusion is for discovery, not endorsement or ranking.
+Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-13. Inclusion is for discovery, not endorsement or ranking.
 
-**91 published entries** · [Browse by topic](../CATALOG.md)
+**103 published entries** · [Browse by topic](../CATALOG.md)
 
 **Jump to:** [1](#letter-1) · [A](#letter-a) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [X](#letter-x) · [Y](#letter-y)
 
@@ -34,12 +34,14 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[Apache IoTDB](https://www.zhongguo.dev/projects/apache-iotdb)** (Project): Apache IoTDB is a time-series database for industrial and Internet of Things workloads, originating in research at Tsinghua University. · [Source](https://github.com/apache/iotdb) · [Website](https://iotdb.apache.org/)
 - **[Apache Kylin](https://www.zhongguo.dev/projects/apache-kylin)** (Project): Apache Kylin is an OLAP analytics engine that originated with an eBay engineering team including Chinese developers. · [Source](https://github.com/apache/kylin) · [Website](https://kylin.apache.org/) · [Docs](https://kylin.apache.org/docs/)
 - **[Apache Linkis](https://www.zhongguo.dev/projects/apache-linkis)** (Project): Apache Linkis is a distributed middleware layer connecting and governing big-data computation engines and application services. · [Source](https://github.com/apache/linkis) · [Website](https://linkis.apache.org/) · [Docs](https://linkis.apache.org/docs/latest/)
+- **[Apache Paimon](https://www.zhongguo.dev/projects/apache-paimon)** (Project): Apache lakehouse table format supporting streaming and batch data processing. · [Source](https://github.com/apache/paimon) · [Website](https://paimon.apache.org/) · [Docs](https://paimon.apache.org/docs/2.1/)
 - **[Apache RocketMQ](https://www.zhongguo.dev/projects/apache-rocketmq)** (Project): Open-source messaging and event-streaming platform for distributed systems. · [Source](https://github.com/apache/rocketmq) · [Website](https://rocketmq.apache.org/) · [Docs](https://rocketmq.apache.org/docs/)
 - **[Apache Seata](https://www.zhongguo.dev/projects/apache-seata)** (Project): Open-source distributed transaction solution for microservice architectures. · [Source](https://github.com/apache/incubator-seata) · [Website](https://seata.apache.org/) · [Docs](https://seata.apache.org/docs/user/quickstart/)
 - **[Apache SeaTunnel](https://www.zhongguo.dev/projects/apache-seatunnel)** (Project): Apache SeaTunnel is a distributed data integration framework for high-volume ingestion, synchronization and transformation. · [Source](https://github.com/apache/seatunnel) · [Website](https://seatunnel.apache.org/) · [Docs](https://seatunnel.apache.org/docs/)
 - **[Apache SkyWalking](https://www.zhongguo.dev/projects/apache-skywalking)** (Project): Open-source observability platform for distributed, cloud-native, and AI systems. · [Source](https://github.com/apache/skywalking) · [Website](https://skywalking.apache.org/) · [Docs](https://skywalking.apache.org/docs/)
 - **[Apache StreamPark](https://www.zhongguo.dev/projects/apache-streampark)** (Project): Apache StreamPark is a framework and operations platform for developing and managing Flink and Spark streaming applications. · [Source](https://github.com/apache/streampark) · [Website](https://streampark.apache.org/) · [Docs](https://streampark.apache.org/docs/get-started/introduction/)
 - **[Apollo](https://www.zhongguo.dev/projects/apollo)** (Project): Open autonomous-driving platform with software, simulation, and vehicle-development tooling. · [Source](https://github.com/ApolloAuto/apollo) · [Website](https://apollo.auto/) · [Docs](https://apollo.baidu.com/docs/apollo/latest/)
+- **[Atrex Kernel Agent](https://www.zhongguo.dev/projects/atrex-kernel-agent)** (Project): GPU kernel optimization agent with supervised workflows. · [Website](https://arxiv.org/abs/2607.14541)
 
 <a id="letter-c"></a>
 ## C
@@ -51,6 +53,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 ## D
 
 - **[deepin](https://www.zhongguo.dev/projects/deepin)** (Project): Linux desktop distribution with community kernel and hardware integration work. · [Source](https://github.com/deepin-community/kernel) · [Website](https://www.deepin.org/) · [Docs](https://wiki.deepin.org/)
+- **[DiffSynth-Studio](https://www.zhongguo.dev/projects/diffsynth-studio)** (Project): ModelScope community toolkit for diffusion model inference and generation. · [Source](https://github.com/modelscope/DiffSynth-Studio) · [Docs](https://diffsynth-studio-doc.readthedocs.io/en/latest/)
 - **[Dragonfly](https://www.zhongguo.dev/projects/dragonfly)** (Project): Open-source peer-to-peer distribution system for container images and other large artifacts. · [Source](https://github.com/dragonflyoss/dragonfly) · [Website](https://d7y.io/) · [Docs](https://d7y.io/docs/)
 - **[DriveLM](https://www.zhongguo.dev/projects/drivelm)** (Project): DriveLM is a visual-language autonomous-driving research project using graph-structured question answering to study perception, prediction and planning. · [Source](https://github.com/OpenDriveLab/DriveLM) · [Website](https://opendrivelab.com/DriveLM/)
 
@@ -63,12 +66,12 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 ## F
 
 - **[FastGPT](https://www.zhongguo.dev/projects/fastgpt)** (Project): FastGPT is an AI knowledge-base and agent application platform offering retrieval, workflows and API integration. · [Source](https://github.com/labring/FastGPT) · [Website](https://fastgpt.cn/) · [Docs](https://doc.fastgpt.cn/)
-- **[FATE](https://www.zhongguo.dev/projects/fate)** (Project): FATE is a federated-learning framework that enables collaborative machine learning across organizations without centralizing all raw training data. · [Source](https://github.com/FederatedAI/FATE) · [Docs](https://fate.fedai.org/)
+- **[FATE](https://www.zhongguo.dev/projects/fate)** (Project): FATE is a federated-learning framework that enables collaborative machine learning across organizations without centralizing all raw training data. · [Source](https://github.com/FederatedAI/FATE) · [Docs](https://fate.readthedocs.io/en/latest/)
 
 <a id="letter-g"></a>
 ## G
 
-- **[go-zero](https://www.zhongguo.dev/projects/go-zero)** (Project): go-zero is a Go framework for building high-availability web and RPC microservices with API definitions, code generation and resilience features. · [Source](https://github.com/zeromicro/go-zero) · [Website](https://go-zero.dev/) · [Docs](https://go-zero.dev/docs/)
+- **[go-zero](https://www.zhongguo.dev/projects/go-zero)** (Project): go-zero is a Go framework for building high-availability web and RPC microservices with API definitions, code generation and resilience features. · [Source](https://github.com/zeromicro/go-zero) · [Website](https://go-zero.dev/) · [Docs](https://go-zero.dev/getting-started/)
 - **[GraspNet-1Billion Baseline](https://www.zhongguo.dev/projects/graspnet-baseline)** (Project): GraspNet-1Billion Baseline is a Shanghai Jiao Tong University research implementation for evaluating robotic object grasp detection. · [Source](https://github.com/graspnet/graspnet-baseline) · [Website](https://graspnet.net/) · [Docs](https://github.com/graspnet/graspnet-baseline#readme)
 - **[GreptimeDB](https://www.zhongguo.dev/projects/greptimedb)** (Project): GreptimeDB is a columnar database for time-series and observability workloads such as metrics, logs and traces. · [Source](https://github.com/GreptimeTeam/greptimedb) · [Website](https://greptime.com/product/db) · [Docs](https://docs.greptime.com/)
 
@@ -81,7 +84,8 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 ## I
 
 - **[Infinity](https://www.zhongguo.dev/projects/infinity-database)** (Project): Infinity is an AI-native database and search engine supporting vector, full-text and hybrid retrieval. · [Source](https://github.com/infiniflow/infinity) · [Website](https://infiniflow.org/) · [Docs](https://infiniflow.org/docs/dev/)
-- **[InternNav](https://www.zhongguo.dev/projects/internnav)** (Project): InternNav is an embodied-navigation research platform publishing code and resources for training and evaluating robot navigation models. · [Source](https://github.com/InternRobotics/InternNav) · [Website](https://internrobotics.github.io/user_guide/internnav/index.html)
+- **[InternNav](https://www.zhongguo.dev/projects/internnav)** (Project): InternNav is an embodied-navigation research platform publishing code and resources for training and evaluating robot navigation models. · [Source](https://github.com/Sage-PhysicalAI/InternNav) · [Website](https://sage-physicalai.github.io/user_guide/internnav/index.html)
+- **[IvorySQL](https://www.zhongguo.dev/projects/ivorysql)** (Project): PostgreSQL-based database with Oracle compatibility extensions. · [Source](https://github.com/IvorySQL/IvorySQL) · [Website](https://ivorysql.org/) · [Docs](https://docs.ivorysql.org/)
 
 <a id="letter-k"></a>
 ## K
@@ -96,6 +100,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 ## L
 
 - **[Langchain-Chatchat](https://www.zhongguo.dev/projects/langchain-chatchat)** (Project): Langchain-Chatchat is a Chinese-community RAG and agent application framework that began as Langchain-ChatGLM in 2023. · [Source](https://github.com/chatchat-space/Langchain-Chatchat) · [Docs](https://github.com/chatchat-space/Langchain-Chatchat/blob/master/README_en.md)
+- **[Lingji OS (灵玑OS)](https://www.zhongguo.dev/projects/lingji-os)** (Project): Announced agent infrastructure framework for callable software skills, shared memory and permissions; full source and licensing unverified. · [Website](https://tlaic.ac.cn/research/d3917488-adf7-4699-9d23-107e89ecc487)
 - **[LMDeploy](https://www.zhongguo.dev/projects/lmdeploy)** (Project): LMDeploy is a toolkit for compressing, deploying and serving large language models, associated with the InternLM and Shanghai AI Laboratory ecosystem. · [Source](https://github.com/InternLM/lmdeploy) · [Docs](https://lmdeploy.readthedocs.io/en/latest/)
 - **[LoongCollector](https://www.zhongguo.dev/projects/loongcollector)** (Project): LoongCollector is an Alibaba-origin observability data collector supporting logs, metrics, and distributed tracing inputs. · [Source](https://github.com/alibaba/loongcollector) · [Docs](https://github.com/alibaba/loongcollector#readme)
 - **[LoopForge](https://www.zhongguo.dev/projects/loopforge)** (Project): Tencent's self-hosted coding-agent workspaces and reviewed SOP automation for software teams. · [Source](https://github.com/Tencent/LoopForge) · [Docs](https://github.com/Tencent/LoopForge/blob/main/docs/deployment.md)
@@ -111,6 +116,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[MNN](https://www.zhongguo.dev/projects/mnn)** (Project): Lightweight on-device machine learning inference framework from Alibaba Group. · [Source](https://github.com/alibaba/MNN) · [Website](https://mnn-docs.readthedocs.io/)
 - **[ModelScope](https://www.zhongguo.dev/projects/modelscope)** (Project): Model-as-a-Service library and platform for discovering, training, evaluating, and deploying AI models. · [Source](https://github.com/modelscope/modelscope) · [Website](https://modelscope.cn/) · [Docs](https://modelscope.cn/docs)
 - **[Modern.js](https://www.zhongguo.dev/projects/modernjs)** (Project): Modern.js is a React application framework and toolchain from the Web Infra engineering ecosystem associated with ByteDance. · [Source](https://github.com/web-infra-dev/modern.js) · [Website](https://modernjs.dev/)
+- **[ModStart](https://www.zhongguo.dev/projects/modstart)** (Project): Modular Laravel application development framework originating in Xi'an. · [Website](https://modstart.com/)
 - **[MoonBit](https://www.zhongguo.dev/projects/moonbit)** (Project): MoonBit is a general-purpose programming language and compiler toolchain optimized for WebAssembly and other targets. · [Source](https://github.com/moonbitlang/moonbit-compiler) · [Website](https://www.moonbitlang.com/) · [Docs](https://docs.moonbitlang.com/)
 
 <a id="letter-n"></a>
@@ -124,11 +130,13 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 <a id="letter-o"></a>
 ## O
 
-- **[OceanBase](https://www.zhongguo.dev/projects/oceanbase)** (Project): Distributed relational database designed for scalable transactional and analytical workloads. · [Source](https://github.com/oceanbase/oceanbase) · [Website](https://en.oceanbase.com/) · [Docs](https://en.oceanbase.com/docs/)
+- **[OceanBase](https://www.zhongguo.dev/projects/oceanbase)** (Project): Distributed relational database designed for scalable transactional and analytical workloads. · [Source](https://github.com/oceanbase/oceanbase) · [Website](https://en.oceanbase.com/) · [Docs](https://docs.oceanbase.com/)
 - **[OpenCompass](https://www.zhongguo.dev/projects/opencompass)** (Project): OpenCompass is a model evaluation framework for language and multimodal AI, organizing benchmarks, datasets and repeatable evaluation runs. · [Source](https://github.com/open-compass/opencompass) · [Docs](https://github.com/open-compass/opencompass#readme)
+- **[openEuler](https://www.zhongguo.dev/projects/openeuler)** (Project): Open-source operating system ecosystem for infrastructure and computing workloads. · [Source](https://gitee.com/openeuler) · [Website](https://www.openeuler.org/) · [Docs](https://docs.openeuler.org/)
 - **[openGauss](https://www.zhongguo.dev/projects/opengauss)** (Project): Open-source relational database with developer and administration tooling. · [Source](https://gitee.com/opengauss/openGauss-server) · [Website](https://opengauss.org/) · [Docs](https://docs.opengauss.org/en/)
 - **[OpenHarmony](https://www.zhongguo.dev/projects/openharmony)** (Project): OpenHarmony is an open operating-system platform governed by the OpenAtom Foundation, with code and documentation across a family of repositories. · [Source](https://gitcode.com/openharmony) · [Website](https://www.openharmony.cn/) · [Docs](https://docs.openharmony.cn/)
-- **[OpenKruise](https://www.zhongguo.dev/projects/openkruise)** (Project): OpenKruise extends Kubernetes with workload controllers for application deployment, rollout and lifecycle management. · [Source](https://github.com/openkruise/kruise) · [Website](https://openkruise.io/) · [Docs](https://openkruise.io/docs/)
+- **[OpenKruise](https://www.zhongguo.dev/projects/openkruise)** (Project): OpenKruise extends Kubernetes with workload controllers for application deployment, rollout and lifecycle management. · [Source](https://github.com/openkruise/kruise) · [Website](https://openkruise.io/) · [Docs](https://openkruise.io/docs)
+- **[openKylin](https://www.zhongguo.dev/projects/openkylin)** (Project): Chinese community operating system with an experimental XR stack. · [Source](https://gitee.com/openkylin/) · [Website](https://www.openkylin.top/) · [Docs](https://www.openkylin.top/docs/)
 - **[OpenMLDB](https://www.zhongguo.dev/projects/openmldb)** (Project): OpenMLDB is a machine-learning database from Fourth Paradigm, designed for online and offline feature computation for production ML systems. · [Source](https://github.com/4paradigm/OpenMLDB) · [Docs](https://github.com/4paradigm/OpenMLDB#readme)
 - **[OpenRASP](https://www.zhongguo.dev/projects/openrasp)** (Project): OpenRASP is a Baidu-origin runtime application self-protection framework for detecting and blocking classes of web application attacks. · [Source](https://github.com/baidu/openrasp) · [Docs](https://github.com/baidu/openrasp#readme)
 - **[OpenScene (OpenDriveLab)](https://www.zhongguo.dev/projects/openscene-research)** (Project): OpenScene is an autonomous-driving 3D occupancy-prediction research benchmark and published implementation from the OpenDriveLab research network. · [Source](https://github.com/OpenDriveLab/OpenScene) · [Website](https://opendrivelab.com/) · [Docs](https://github.com/OpenDriveLab/OpenScene#readme)
@@ -152,6 +160,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[SafeLine](https://www.zhongguo.dev/projects/safeline)** (Project): SafeLine is a self-hosted web application firewall from Chaitin, providing reverse-proxy protection against common web attacks. · [Source](https://github.com/chaitin/SafeLine) · [Docs](https://github.com/chaitin/SafeLine#readme)
 - **[Semi Design](https://www.zhongguo.dev/projects/semi-design)** (Project): Semi Design is a React component library and design system maintained by the Douyin frontend community, with interface components and design guidance. · [Source](https://github.com/DouyinFE/semi-design) · [Website](https://semi.design/en-US/) · [Docs](https://semi.design/en-US/start/introduction)
 - **[Sentinel](https://www.zhongguo.dev/projects/alibaba-sentinel)** (Project): Sentinel is an Alibaba-origin library for traffic control, circuit breaking and reliability management in distributed Java applications. · [Source](https://github.com/alibaba/Sentinel) · [Docs](https://github.com/alibaba/Sentinel#readme)
+- **[SmartMOM](https://www.zhongguo.dev/projects/smartmom)** (Project): Manufacturing operations software and simulator integration from HoneyMeta Technology in Zhengzhou. · [Source](https://github.com/HoneyMeta/SmartMOM)
 - **[StarRocks](https://www.zhongguo.dev/projects/starrocks)** (Project): Open-source analytical database for real-time and data-lake analytics. · [Source](https://github.com/StarRocks/starrocks) · [Website](https://www.starrocks.io/) · [Docs](https://docs.starrocks.io/)
 
 <a id="letter-t"></a>
@@ -161,6 +170,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[Tars](https://www.zhongguo.dev/projects/tars)** (Project): Tars is a distributed RPC framework and service-management platform originally developed at Tencent. · [Source](https://github.com/TarsCloud/Tars) · [Website](https://tarscloud.org/) · [Docs](https://tarscloud.org/document/documentation?path=README.md)
 - **[TDengine](https://www.zhongguo.dev/projects/tdengine)** (Project): TDengine is a time-series database from TAOS Data for storing and querying industrial and IoT telemetry. Its repository uses AGPL-3.0. · [Source](https://github.com/taosdata/TDengine) · [Website](https://www.taosdata.com/) · [Docs](https://docs.tdengine.com/)
 - **[TDesign](https://www.zhongguo.dev/projects/tdesign)** (Project): TDesign is Tencent's design system and suite of UI component libraries for React, Vue, mobile and mini-program applications. · [Source](https://github.com/Tencent/tdesign) · [Website](https://tdesign.tencent.com/)
+- **[Tengine](https://www.zhongguo.dev/projects/tengine)** (Project): Alibaba-origin web server and reverse proxy based on nginx. · [Source](https://github.com/alibaba/tengine)
 - **[TiDB](https://www.zhongguo.dev/projects/tidb)** (Project): Open-source distributed SQL database for transactional and analytical workloads. · [Source](https://github.com/pingcap/tidb) · [Website](https://www.pingcap.com/tidb/) · [Docs](https://docs.pingcap.com/tidb/stable/)
 - **[TMagicEditor](https://www.zhongguo.dev/projects/tmagic-editor)** (Project): TMagicEditor is Tencent's visual low-code page editor. It offers components and integration tools for building application interfaces. · [Source](https://github.com/Tencent/tmagic-editor) · [Docs](https://github.com/Tencent/tmagic-editor#readme)
 
@@ -177,6 +187,8 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 
 - **[XiangShan](https://www.zhongguo.dev/projects/xiangshan)** (Project): XiangShan is a high-performance open-source RISC-V processor core developed through Chinese academic and industry collaboration, with public hardware design sources. · [Source](https://github.com/OpenXiangShan/XiangShan) · [Website](https://xiangshan.cc/en/)
 - **[Xinference](https://www.zhongguo.dev/projects/xinference)** (Project): Xinference is a model-serving toolkit with APIs for deploying language, audio, embedding and multimodal models across local and clustered infrastructure. · [Source](https://github.com/xorbitsai/inference) · [Website](https://inference.readthedocs.io/) · [Docs](https://inference.readthedocs.io/en/stable/)
+- **[Xmake](https://www.zhongguo.dev/projects/xmake)** (Project): Cross-platform build system with Lua-based project descriptions and native-language package tooling. · [Source](https://github.com/xmake-io/xmake) · [Website](https://xmake.io/)
+- **[XXL-AI](https://www.zhongguo.dev/projects/xxl-ai)** (Project): XXL community agent harness and session orchestration toolkit. · [Source](https://github.com/xuxueli/xxl-ai) · [Website](https://www.xuxueli.com/xxl-ai/)
 
 <a id="letter-y"></a>
 ## Y

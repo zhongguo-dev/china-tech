@@ -2,11 +2,11 @@
 
 [English](products.md) | **简体中文**
 
-本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-11-21。收录仅供技术发现与信息参考，不代表认可、认证或排名。
+本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-13。收录仅供技术发现与信息参考，不代表认可、认证或排名。
 
-**6 个已发布条目** · [按技术主题浏览](../CATALOG.zh-CN.md)
+**8 个已发布条目** · [按技术主题浏览](../CATALOG.zh-CN.md)
 
-**字母索引：**[B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [H](#letter-h) · [T](#letter-t)
+**字母索引：**[B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [G](#letter-g) · [H](#letter-h) · [T](#letter-t)
 
 <a id="letter-b"></a>
 ## B
@@ -17,12 +17,18 @@
 ## C
 
 - **[Chaitin xray](https://www.zhongguo.dev/zh/directory/chaitin-xray)**（产品）：xray 是长亭科技发布的闭源 Web 安全评估与漏洞扫描工具。 · [官方网站](https://docs.xray.cool/)
+- **[CloudCanal](https://www.zhongguo.dev/zh/directory/cloudcanal)**（产品）：开云集致的商业数据集成与变更数据捕获平台。 · [官方网站](https://www.clougence.com/)
 
 <a id="letter-d"></a>
 ## D
 
 - **[DJI Mobile SDK V5](https://www.zhongguo.dev/zh/directory/dji-mobile-sdk-v5)**（产品）：大疆 Mobile SDK V5 提供 Android 接口，供开发者构建可与受支持的大疆飞行器通信和交互的应用。 · [官方网站](https://developer.dji.com/mobile-sdk/downloads/)
 - **[DJI Onboard SDK](https://www.zhongguo.dev/zh/directory/dji-onboard-sdk)**（产品）：大疆较早推出的机载开发 SDK，用于将板载计算系统接入兼容的行业级飞行器。 · [官方网站](https://enterprise.dji.com/sdk)
+
+<a id="letter-g"></a>
+## G
+
+- **[GPUWorks](https://www.zhongguo.dev/zh/directory/gpuworks)**（产品）：支持 Kubernetes 与 Slurm 集成的加速器编排与推理运维平台。 · [官方网站](https://gpuworks.readthedocs.io/)
 
 <a id="letter-h"></a>
 ## H

@@ -2,11 +2,16 @@
 
 **English** | [简体中文](ai-models.zh-CN.md)
 
-Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-11-21. Inclusion is for discovery, not endorsement or ranking.
+Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-13. Inclusion is for discovery, not endorsement or ranking.
 
-**12 published entries** · [Browse by topic](../CATALOG.md)
+**15 published entries** · [Browse by topic](../CATALOG.md)
 
-**Jump to:** [B](#letter-b) · [D](#letter-d) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [Q](#letter-q) · [S](#letter-s) · [Y](#letter-y)
+**Jump to:** [A](#letter-a) · [B](#letter-b) · [D](#letter-d) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [Q](#letter-q) · [S](#letter-s) · [U](#letter-u) · [X](#letter-x) · [Y](#letter-y)
+
+<a id="letter-a"></a>
+## A
+
+- **[Awaken-HI](https://www.zhongguo.dev/ai/awaken-hi)** (AI model): EngineAI research VLA model for whole-body humanoid manipulation; model weights and inference code pending at review. · [Website](https://github.com/engineai-robotics/Awaken-HI)
 
 <a id="letter-b"></a>
 ## B
@@ -58,6 +63,16 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 ## S
 
 - **[Seed](https://www.zhongguo.dev/ai/seed)** (AI model): ByteDance foundation-model family covering language, multimodal, coding, and other AI workloads. · [Website](https://seed.bytedance.com/) · [Docs](https://seed.bytedance.com/en/seed_model_portfolio)
+
+<a id="letter-u"></a>
+## U
+
+- **[Unlimited-SVG](https://www.zhongguo.dev/ai/unlimited-svg)** (AI model): Baidu multimodal model for structured editable vector graphics. · [Website](https://github.com/baidu/Unlimited-SVG)
+
+<a id="letter-x"></a>
+## X
+
+- **[Xing](https://www.zhongguo.dev/ai/xing)** (AI model): China Telecom sparse MoE model family with Ascend and MindSpore engineering context. · [Website](https://github.com/XingChen-AGI/Xing4.1-Preview)
 
 <a id="letter-y"></a>
 ## Y

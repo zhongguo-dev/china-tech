@@ -2,9 +2,9 @@
 
 [English](projects.md) | **简体中文**
 
-本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-11-21。收录仅供技术发现与信息参考，不代表认可、认证或排名。
+本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-13。收录仅供技术发现与信息参考，不代表认可、认证或排名。
 
-**91 个已发布条目** · [按技术主题浏览](../CATALOG.zh-CN.md)
+**103 个已发布条目** · [按技术主题浏览](../CATALOG.zh-CN.md)
 
 **字母索引：**[1](#letter-1) · [A](#letter-a) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [X](#letter-x) · [Y](#letter-y)
 
@@ -34,12 +34,14 @@
 - **[Apache IoTDB](https://www.zhongguo.dev/zh/projects/apache-iotdb)**（项目）：Apache IoTDB 是面向工业与物联网场景的时序数据库，起源于清华大学的研究工作。 · [代码仓库](https://github.com/apache/iotdb) · [官方网站](https://iotdb.apache.org/)
 - **[Apache Kylin](https://www.zhongguo.dev/zh/projects/apache-kylin)**（项目）：Apache Kylin 是由 eBay 工程团队（包括中国开发者）发起的 OLAP 分析引擎。 · [代码仓库](https://github.com/apache/kylin) · [官方网站](https://kylin.apache.org/) · [文档](https://kylin.apache.org/docs/)
 - **[Apache Linkis](https://www.zhongguo.dev/zh/projects/apache-linkis)**（项目）：Apache Linkis 是连接与治理大数据计算引擎及上层应用服务的分布式计算中间件。 · [代码仓库](https://github.com/apache/linkis) · [官方网站](https://linkis.apache.org/) · [文档](https://linkis.apache.org/docs/latest/)
+- **[Apache Paimon](https://www.zhongguo.dev/zh/projects/apache-paimon)**（项目）：支持流批数据处理的 Apache 湖仓表格式。 · [代码仓库](https://github.com/apache/paimon) · [官方网站](https://paimon.apache.org/) · [文档](https://paimon.apache.org/docs/2.1/)
 - **[Apache RocketMQ](https://www.zhongguo.dev/zh/projects/apache-rocketmq)**（项目）：面向分布式系统的开源消息与事件流平台。 · [代码仓库](https://github.com/apache/rocketmq) · [官方网站](https://rocketmq.apache.org/) · [文档](https://rocketmq.apache.org/docs/)
 - **[Apache Seata](https://www.zhongguo.dev/zh/projects/apache-seata)**（项目）：面向微服务架构的开源分布式事务解决方案。 · [代码仓库](https://github.com/apache/incubator-seata) · [官方网站](https://seata.apache.org/) · [文档](https://seata.apache.org/docs/user/quickstart/)
 - **[Apache SeaTunnel](https://www.zhongguo.dev/zh/projects/apache-seatunnel)**（项目）：Apache SeaTunnel 是面向大规模数据采集、同步与转换的分布式数据集成框架。 · [代码仓库](https://github.com/apache/seatunnel) · [官方网站](https://seatunnel.apache.org/) · [文档](https://seatunnel.apache.org/docs/)
 - **[Apache SkyWalking](https://www.zhongguo.dev/zh/projects/apache-skywalking)**（项目）：面向分布式、云原生与人工智能系统的开源可观测性平台。 · [代码仓库](https://github.com/apache/skywalking) · [官方网站](https://skywalking.apache.org/) · [文档](https://skywalking.apache.org/docs/)
 - **[Apache StreamPark](https://www.zhongguo.dev/zh/projects/apache-streampark)**（项目）：Apache StreamPark 是面向 Flink 与 Spark 流处理应用的开发框架与运行管理平台。 · [代码仓库](https://github.com/apache/streampark) · [官方网站](https://streampark.apache.org/) · [文档](https://streampark.apache.org/docs/get-started/introduction/)
 - **[Apollo](https://www.zhongguo.dev/zh/projects/apollo)**（项目）：提供软件、仿真与车辆开发工具的开放自动驾驶平台。 · [代码仓库](https://github.com/ApolloAuto/apollo) · [官方网站](https://apollo.auto/) · [文档](https://apollo.baidu.com/docs/apollo/latest/)
+- **[Atrex Kernel Agent](https://www.zhongguo.dev/zh/projects/atrex-kernel-agent)**（项目）：面向 GPU 内核优化的智能体，支持监督式工作流程。 · [官方网站](https://arxiv.org/abs/2607.14541)
 
 <a id="letter-c"></a>
 ## C
@@ -51,6 +53,7 @@
 ## D
 
 - **[deepin](https://www.zhongguo.dev/zh/projects/deepin)**（项目）：面向桌面环境、内核和硬件适配的 Linux 发行版。 · [代码仓库](https://github.com/deepin-community/kernel) · [官方网站](https://www.deepin.org/) · [文档](https://wiki.deepin.org/)
+- **[DiffSynth-Studio](https://www.zhongguo.dev/zh/projects/diffsynth-studio)**（项目）：ModelScope 社区的扩散模型推理与生成工具。 · [代码仓库](https://github.com/modelscope/DiffSynth-Studio) · [文档](https://diffsynth-studio-doc.readthedocs.io/en/latest/)
 - **[Dragonfly](https://www.zhongguo.dev/zh/projects/dragonfly)**（项目）：用于容器镜像及其他大型制品分发的开源点对点系统。 · [代码仓库](https://github.com/dragonflyoss/dragonfly) · [官方网站](https://d7y.io/) · [文档](https://d7y.io/docs/)
 - **[DriveLM](https://www.zhongguo.dev/zh/projects/drivelm)**（项目）：DriveLM 是利用图结构视觉问答研究自动驾驶感知、预测与规划的视觉语言研究项目。 · [代码仓库](https://github.com/OpenDriveLab/DriveLM) · [官方网站](https://opendrivelab.com/DriveLM/)
 
@@ -63,12 +66,12 @@
 ## F
 
 - **[FastGPT](https://www.zhongguo.dev/zh/projects/fastgpt)**（项目）：FastGPT 是面向知识库与智能体应用的平台，提供检索、工作流编排及 API 集成。 · [代码仓库](https://github.com/labring/FastGPT) · [官方网站](https://fastgpt.cn/) · [文档](https://doc.fastgpt.cn/)
-- **[FATE](https://www.zhongguo.dev/zh/projects/fate)**（项目）：FATE 是联邦学习框架，可在不集中各方原始训练数据的情况下开展跨组织协作建模。 · [代码仓库](https://github.com/FederatedAI/FATE) · [文档](https://fate.fedai.org/)
+- **[FATE](https://www.zhongguo.dev/zh/projects/fate)**（项目）：FATE 是联邦学习框架，可在不集中各方原始训练数据的情况下开展跨组织协作建模。 · [代码仓库](https://github.com/FederatedAI/FATE) · [文档](https://fate.readthedocs.io/en/latest/)
 
 <a id="letter-g"></a>
 ## G
 
-- **[go-zero](https://www.zhongguo.dev/zh/projects/go-zero)**（项目）：go-zero 是用于构建高可用 Web 与 RPC 微服务的 Go 框架，提供 API 定义、代码生成及稳定性治理能力。 · [代码仓库](https://github.com/zeromicro/go-zero) · [官方网站](https://go-zero.dev/) · [文档](https://go-zero.dev/docs/)
+- **[go-zero](https://www.zhongguo.dev/zh/projects/go-zero)**（项目）：go-zero 是用于构建高可用 Web 与 RPC 微服务的 Go 框架，提供 API 定义、代码生成及稳定性治理能力。 · [代码仓库](https://github.com/zeromicro/go-zero) · [官方网站](https://go-zero.dev/) · [文档](https://go-zero.dev/getting-started/)
 - **[GraspNet-1Billion Baseline](https://www.zhongguo.dev/zh/projects/graspnet-baseline)**（项目）：GraspNet-1Billion Baseline 是上海交通大学发布的机器人抓取检测研究基线实现，用于 GraspNet-1Billion 基准评测。 · [代码仓库](https://github.com/graspnet/graspnet-baseline) · [官方网站](https://graspnet.net/) · [文档](https://github.com/graspnet/graspnet-baseline#readme)
 - **[GreptimeDB](https://www.zhongguo.dev/zh/projects/greptimedb)**（项目）：GreptimeDB 是面向时序与可观测性场景的列式数据库，支持指标、日志和链路追踪数据。 · [代码仓库](https://github.com/GreptimeTeam/greptimedb) · [官方网站](https://greptime.com/product/db) · [文档](https://docs.greptime.com/)
 
@@ -81,7 +84,8 @@
 ## I
 
 - **[Infinity](https://www.zhongguo.dev/zh/projects/infinity-database)**（项目）：Infinity 是面向人工智能应用的原生数据库与搜索引擎，支持向量、全文及混合检索。 · [代码仓库](https://github.com/infiniflow/infinity) · [官方网站](https://infiniflow.org/) · [文档](https://infiniflow.org/docs/dev/)
-- **[InternNav](https://www.zhongguo.dev/zh/projects/internnav)**（项目）：InternNav 是具身导航研究平台，提供机器人导航模型训练与评测所需的代码和资源。 · [代码仓库](https://github.com/InternRobotics/InternNav) · [官方网站](https://internrobotics.github.io/user_guide/internnav/index.html)
+- **[InternNav](https://www.zhongguo.dev/zh/projects/internnav)**（项目）：InternNav 是具身导航研究平台，提供机器人导航模型训练与评测所需的代码和资源。 · [代码仓库](https://github.com/Sage-PhysicalAI/InternNav) · [官方网站](https://sage-physicalai.github.io/user_guide/internnav/index.html)
+- **[IvorySQL](https://www.zhongguo.dev/zh/projects/ivorysql)**（项目）：基于 PostgreSQL 的数据库，提供 Oracle 兼容扩展。 · [代码仓库](https://github.com/IvorySQL/IvorySQL) · [官方网站](https://ivorysql.org/) · [文档](https://docs.ivorysql.org/)
 
 <a id="letter-k"></a>
 ## K
@@ -96,6 +100,7 @@
 ## L
 
 - **[Langchain-Chatchat](https://www.zhongguo.dev/zh/projects/langchain-chatchat)**（项目）：Langchain-Chatchat 是源于中文开发者社区的 RAG 与智能体应用框架，2023 年以 Langchain-ChatGLM 项目起步。 · [代码仓库](https://github.com/chatchat-space/Langchain-Chatchat) · [文档](https://github.com/chatchat-space/Langchain-Chatchat/blob/master/README_en.md)
+- **[Lingji OS (灵玑OS)](https://www.zhongguo.dev/zh/projects/lingji-os)**（项目）：面向软件技能调用、共享记忆及权限管理的智能体基础设施框架；完整源码及许可尚未核实。 · [官方网站](https://tlaic.ac.cn/research/d3917488-adf7-4699-9d23-107e89ecc487)
 - **[LMDeploy](https://www.zhongguo.dev/zh/projects/lmdeploy)**（项目）：LMDeploy 是用于大语言模型压缩、部署和推理服务的工具链，与 InternLM 及上海人工智能实验室生态关联。 · [代码仓库](https://github.com/InternLM/lmdeploy) · [文档](https://lmdeploy.readthedocs.io/en/latest/)
 - **[LoongCollector](https://www.zhongguo.dev/zh/projects/loongcollector)**（项目）：LoongCollector 是源于阿里巴巴的可观测性数据采集器，支持日志、指标与分布式追踪数据的采集。 · [代码仓库](https://github.com/alibaba/loongcollector) · [文档](https://github.com/alibaba/loongcollector#readme)
 - **[LoopForge](https://www.zhongguo.dev/zh/projects/loopforge)**（项目）：腾讯开源的自托管编码智能体工作区与可审核 SOP 自动化平台。 · [代码仓库](https://github.com/Tencent/LoopForge) · [文档](https://github.com/Tencent/LoopForge/blob/main/docs/deployment.md)
@@ -111,6 +116,7 @@
 - **[MNN](https://www.zhongguo.dev/zh/projects/mnn)**（项目）：阿里巴巴集团的轻量级端侧机器学习推理框架。 · [代码仓库](https://github.com/alibaba/MNN) · [官方网站](https://mnn-docs.readthedocs.io/)
 - **[ModelScope](https://www.zhongguo.dev/zh/projects/modelscope)**（项目）：用于发现、训练、评估与部署人工智能模型的模型即服务库与平台。 · [代码仓库](https://github.com/modelscope/modelscope) · [官方网站](https://modelscope.cn/) · [文档](https://modelscope.cn/docs)
 - **[Modern.js](https://www.zhongguo.dev/zh/projects/modernjs)**（项目）：Modern.js 是字节跳动 Web Infra 工程生态中的 React 应用框架与工具链。 · [代码仓库](https://github.com/web-infra-dev/modern.js) · [官方网站](https://modernjs.dev/)
+- **[ModStart](https://www.zhongguo.dev/zh/projects/modstart)**（项目）：源自西安的 Laravel 模块化应用开发框架。 · [官方网站](https://modstart.com/)
 - **[MoonBit](https://www.zhongguo.dev/zh/projects/moonbit)**（项目）：MoonBit 是针对 WebAssembly 等目标优化的通用编程语言及编译器工具链。 · [代码仓库](https://github.com/moonbitlang/moonbit-compiler) · [官方网站](https://www.moonbitlang.com/) · [文档](https://docs.moonbitlang.com/)
 
 <a id="letter-n"></a>
@@ -124,11 +130,13 @@
 <a id="letter-o"></a>
 ## O
 
-- **[OceanBase](https://www.zhongguo.dev/zh/projects/oceanbase)**（项目）：面向可扩展事务与分析工作负载的分布式关系型数据库。 · [代码仓库](https://github.com/oceanbase/oceanbase) · [官方网站](https://en.oceanbase.com/) · [文档](https://en.oceanbase.com/docs/)
+- **[OceanBase](https://www.zhongguo.dev/zh/projects/oceanbase)**（项目）：面向可扩展事务与分析工作负载的分布式关系型数据库。 · [代码仓库](https://github.com/oceanbase/oceanbase) · [官方网站](https://en.oceanbase.com/) · [文档](https://docs.oceanbase.com/)
 - **[OpenCompass](https://www.zhongguo.dev/zh/projects/opencompass)**（项目）：OpenCompass 是面向语言模型与多模态 AI 的评测框架，可组织基准测试、数据集与可复现的评测流程。 · [代码仓库](https://github.com/open-compass/opencompass) · [文档](https://github.com/open-compass/opencompass#readme)
+- **[openEuler](https://www.zhongguo.dev/zh/projects/openeuler)**（项目）：面向基础设施与计算场景的开源操作系统生态。 · [代码仓库](https://gitee.com/openeuler) · [官方网站](https://www.openeuler.org/) · [文档](https://docs.openeuler.org/)
 - **[openGauss](https://www.zhongguo.dev/zh/projects/opengauss)**（项目）：提供开发与管理工具的开源关系型数据库。 · [代码仓库](https://gitee.com/opengauss/openGauss-server) · [官方网站](https://opengauss.org/) · [文档](https://docs.opengauss.org/en/)
 - **[OpenHarmony](https://www.zhongguo.dev/zh/projects/openharmony)**（项目）：OpenHarmony 是由开放原子开源基金会治理的开放操作系统平台，源码和文档分布于多个仓库。 · [代码仓库](https://gitcode.com/openharmony) · [官方网站](https://www.openharmony.cn/) · [文档](https://docs.openharmony.cn/)
-- **[OpenKruise](https://www.zhongguo.dev/zh/projects/openkruise)**（项目）：OpenKruise 通过扩展 Kubernetes 工作负载控制器支持应用部署、发布和生命周期管理。 · [代码仓库](https://github.com/openkruise/kruise) · [官方网站](https://openkruise.io/) · [文档](https://openkruise.io/docs/)
+- **[OpenKruise](https://www.zhongguo.dev/zh/projects/openkruise)**（项目）：OpenKruise 通过扩展 Kubernetes 工作负载控制器支持应用部署、发布和生命周期管理。 · [代码仓库](https://github.com/openkruise/kruise) · [官方网站](https://openkruise.io/) · [文档](https://openkruise.io/docs)
+- **[openKylin](https://www.zhongguo.dev/zh/projects/openkylin)**（项目）：中国社区操作系统，包含实验性 XR 技术栈。 · [代码仓库](https://gitee.com/openkylin/) · [官方网站](https://www.openkylin.top/) · [文档](https://www.openkylin.top/docs/)
 - **[OpenMLDB](https://www.zhongguo.dev/zh/projects/openmldb)**（项目）：OpenMLDB 是第四范式开发的机器学习数据库，面向生产机器学习系统的在线与离线特征计算。 · [代码仓库](https://github.com/4paradigm/OpenMLDB) · [文档](https://github.com/4paradigm/OpenMLDB#readme)
 - **[OpenRASP](https://www.zhongguo.dev/zh/projects/openrasp)**（项目）：OpenRASP 是源自百度的运行时应用自我保护框架，用于检测和阻断部分 Web 应用攻击。 · [代码仓库](https://github.com/baidu/openrasp) · [文档](https://github.com/baidu/openrasp#readme)
 - **[OpenScene (OpenDriveLab)](https://www.zhongguo.dev/zh/projects/openscene-research)**（项目）：OpenScene 是 OpenDriveLab 研究网络发布的自动驾驶三维占据预测基准与研究实现。 · [代码仓库](https://github.com/OpenDriveLab/OpenScene) · [官方网站](https://opendrivelab.com/) · [文档](https://github.com/OpenDriveLab/OpenScene#readme)
@@ -152,6 +160,7 @@
 - **[SafeLine](https://www.zhongguo.dev/zh/projects/safeline)**（项目）：SafeLine（雷池）是长亭科技开发的自托管 Web 应用防火墙，通过反向代理保护 Web 服务免受常见攻击。 · [代码仓库](https://github.com/chaitin/SafeLine) · [文档](https://github.com/chaitin/SafeLine#readme)
 - **[Semi Design](https://www.zhongguo.dev/zh/projects/semi-design)**（项目）：Semi Design 是由抖音前端社区维护的 React 组件库与设计体系，提供界面组件和设计指南。 · [代码仓库](https://github.com/DouyinFE/semi-design) · [官方网站](https://semi.design/en-US/) · [文档](https://semi.design/en-US/start/introduction)
 - **[Sentinel](https://www.zhongguo.dev/zh/projects/alibaba-sentinel)**（项目）：Sentinel 是源于阿里巴巴的分布式 Java 应用稳定性组件，提供流量控制、熔断降级及运行保护能力。 · [代码仓库](https://github.com/alibaba/Sentinel) · [文档](https://github.com/alibaba/Sentinel#readme)
+- **[SmartMOM](https://www.zhongguo.dev/zh/projects/smartmom)**（项目）：郑州 HoneyMeta Technology 开发的制造运营及仿真集成软件。 · [代码仓库](https://github.com/HoneyMeta/SmartMOM)
 - **[StarRocks](https://www.zhongguo.dev/zh/projects/starrocks)**（项目）：面向实时分析与数据湖分析的开源分析型数据库。 · [代码仓库](https://github.com/StarRocks/starrocks) · [官方网站](https://www.starrocks.io/) · [文档](https://docs.starrocks.io/)
 
 <a id="letter-t"></a>
@@ -161,6 +170,7 @@
 - **[Tars](https://www.zhongguo.dev/zh/projects/tars)**（项目）：Tars 是最初由腾讯研发的分布式 RPC 框架与服务管理平台。 · [代码仓库](https://github.com/TarsCloud/Tars) · [官方网站](https://tarscloud.org/) · [文档](https://tarscloud.org/document/documentation?path=README.md)
 - **[TDengine](https://www.zhongguo.dev/zh/projects/tdengine)**（项目）：TDengine 是涛思数据开发的时序数据库，用于存储和查询工业与物联网遥测数据；其仓库采用 AGPL-3.0 许可证。 · [代码仓库](https://github.com/taosdata/TDengine) · [官方网站](https://www.taosdata.com/) · [文档](https://docs.tdengine.com/)
 - **[TDesign](https://www.zhongguo.dev/zh/projects/tdesign)**（项目）：TDesign 是腾讯的设计体系和 UI 组件库，覆盖 React、Vue、移动端及小程序应用。 · [代码仓库](https://github.com/Tencent/tdesign) · [官方网站](https://tdesign.tencent.com/)
+- **[Tengine](https://www.zhongguo.dev/zh/projects/tengine)**（项目）：源自阿里巴巴、基于 nginx 的 Web 服务器与反向代理。 · [代码仓库](https://github.com/alibaba/tengine)
 - **[TiDB](https://www.zhongguo.dev/zh/projects/tidb)**（项目）：面向事务与分析工作负载的开源分布式 SQL 数据库。 · [代码仓库](https://github.com/pingcap/tidb) · [官方网站](https://www.pingcap.com/tidb/) · [文档](https://docs.pingcap.com/tidb/stable/)
 - **[TMagicEditor](https://www.zhongguo.dev/zh/projects/tmagic-editor)**（项目）：TMagicEditor 是腾讯推出的可视化低代码页面编辑器，提供组件和集成工具，帮助开发者构建应用界面。 · [代码仓库](https://github.com/Tencent/tmagic-editor) · [文档](https://github.com/Tencent/tmagic-editor#readme)
 
@@ -177,6 +187,8 @@
 
 - **[XiangShan](https://www.zhongguo.dev/zh/projects/xiangshan)**（项目）：香山（XiangShan）是中国学术界与产业界联合开发的高性能开源 RISC-V 处理器核心，并公开硬件设计源码。 · [代码仓库](https://github.com/OpenXiangShan/XiangShan) · [官方网站](https://xiangshan.cc/en/)
 - **[Xinference](https://www.zhongguo.dev/zh/projects/xinference)**（项目）：Xinference 是模型推理服务工具链，可通过 API 在本地或集群环境中部署语言、音频、嵌入及多模态模型。 · [代码仓库](https://github.com/xorbitsai/inference) · [官方网站](https://inference.readthedocs.io/) · [文档](https://inference.readthedocs.io/en/stable/)
+- **[Xmake](https://www.zhongguo.dev/zh/projects/xmake)**（项目）：采用 Lua 项目描述的跨平台构建系统，提供原生语言包管理工具。 · [代码仓库](https://github.com/xmake-io/xmake) · [官方网站](https://xmake.io/)
+- **[XXL-AI](https://www.zhongguo.dev/zh/projects/xxl-ai)**（项目）：XXL 社区的智能体执行框架与会话编排工具。 · [代码仓库](https://github.com/xuxueli/xxl-ai) · [官方网站](https://www.xuxueli.com/xxl-ai/)
 
 <a id="letter-y"></a>
 ## Y
