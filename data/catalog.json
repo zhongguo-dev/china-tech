@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.zhongguo.dev/directory",
-  "refreshed_on": "2026-12-13",
+  "refreshed_on": "2026-12-18",
   "entries": [
     {
       "type": "project",
@@ -17,6 +17,20 @@
       ],
       "name_zh": null,
       "description_zh": "开源 Linux 服务器管理面板与自托管工具。"
+    },
+    {
+      "type": "project",
+      "name": "AgiBot DynaMimic",
+      "description": "Humanoid motion-tracking research implementation for AgiBot A3.",
+      "path": "/projects/agibot-dynamimic",
+      "website": "https://github.com/AgibotTech/Dynamimic",
+      "repository": "https://github.com/AgibotTech/Dynamimic",
+      "documentation": null,
+      "topics": [
+        "robotics-autonomous-embodied"
+      ],
+      "name_zh": null,
+      "description_zh": "面向智元 A3 人形机器人的动作跟踪研究实现。"
     },
     {
       "type": "project",
@@ -1526,6 +1540,20 @@
       ],
       "name_zh": "PingCAP",
       "description_zh": "开发 TiDB 的公司。"
+    },
+    {
+      "type": "project",
+      "name": "qData",
+      "description": "Data integration and orchestration platform maintained by Qiantong Technology.",
+      "path": "/projects/qdata",
+      "website": "https://community.qdata.tech/business/pro/faq.html",
+      "repository": "https://gitee.com/qiantongtech/qData",
+      "documentation": "https://docs.qdata.tech/qData/deploy/deploy-open-source.html",
+      "topics": [
+        "databases-search-data"
+      ],
+      "name_zh": null,
+      "description_zh": "南京 Qiantong Technology 维护的数据集成与编排平台。"
     },
     {
       "type": "ai_model",

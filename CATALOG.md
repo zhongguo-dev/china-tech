@@ -2,11 +2,11 @@
 
 **English** | [简体中文](CATALOG.zh-CN.md)
 
-Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-13. Inclusion is for discovery, not endorsement or ranking.
+Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-18. Inclusion is for discovery, not endorsement or ranking.
 
-**142 unique entries** across 4 technical areas and 12 topics. Entries relevant to multiple topics may appear in multiple sections.
+**144 unique entries** across 4 technical areas and 12 topics. Entries relevant to multiple topics may appear in multiple sections.
 
-**Browse by type:** [Projects (103)](catalog/projects.md) · [AI models (15)](catalog/ai-models.md) · [Companies (16)](catalog/companies.md) · [Products & platforms (8)](catalog/products.md)
+**Browse by type:** [Projects (105)](catalog/projects.md) · [AI models (15)](catalog/ai-models.md) · [Companies (16)](catalog/companies.md) · [Products & platforms (8)](catalog/products.md)
 
 **Jump to a technical area:**
 
@@ -95,7 +95,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[Tengine](https://www.zhongguo.dev/projects/tengine)** (Project): Alibaba-origin web server and reverse proxy based on nginx. · [Source](https://github.com/alibaba/tengine)
 
 <a id="topic-databases-search-data"></a>
-### Databases, Search & Data Systems (18)
+### Databases, Search & Data Systems (19)
 
 [Explore this topic on Zhongguo.dev](https://www.zhongguo.dev/topics/databases-search-data)
 
@@ -114,6 +114,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[OceanBase](https://www.zhongguo.dev/projects/oceanbase)** (Project): Distributed relational database designed for scalable transactional and analytical workloads. · [Source](https://github.com/oceanbase/oceanbase) · [Website](https://en.oceanbase.com/) · [Docs](https://docs.oceanbase.com/)
 - **[openGauss](https://www.zhongguo.dev/projects/opengauss)** (Project): Open-source relational database with developer and administration tooling. · [Source](https://gitee.com/opengauss/openGauss-server) · [Website](https://opengauss.org/) · [Docs](https://docs.opengauss.org/en/)
 - **[PingCAP](https://www.zhongguo.dev/companies/pingcap)** (Company): Company developing TiDB. · [Website](https://www.pingcap.com/)
+- **[qData](https://www.zhongguo.dev/projects/qdata)** (Project): Data integration and orchestration platform maintained by Qiantong Technology. · [Source](https://gitee.com/qiantongtech/qData) · [Website](https://community.qdata.tech/business/pro/faq.html) · [Docs](https://docs.qdata.tech/qData/deploy/deploy-open-source.html)
 - **[StarRocks](https://www.zhongguo.dev/projects/starrocks)** (Project): Open-source analytical database for real-time and data-lake analytics. · [Source](https://github.com/StarRocks/starrocks) · [Website](https://www.starrocks.io/) · [Docs](https://docs.starrocks.io/)
 - **[TDengine](https://www.zhongguo.dev/projects/tdengine)** (Project): TDengine is a time-series database from TAOS Data for storing and querying industrial and IoT telemetry. Its repository uses AGPL-3.0. · [Source](https://github.com/taosdata/TDengine) · [Website](https://www.taosdata.com/) · [Docs](https://docs.tdengine.com/)
 - **[TiDB](https://www.zhongguo.dev/projects/tidb)** (Project): Open-source distributed SQL database for transactional and analytical workloads. · [Source](https://github.com/pingcap/tidb) · [Website](https://www.pingcap.com/tidb/) · [Docs](https://docs.pingcap.com/tidb/stable/)
@@ -236,10 +237,11 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[XiangShan](https://www.zhongguo.dev/projects/xiangshan)** (Project): XiangShan is a high-performance open-source RISC-V processor core developed through Chinese academic and industry collaboration, with public hardware design sources. · [Source](https://github.com/OpenXiangShan/XiangShan) · [Website](https://xiangshan.cc/en/)
 
 <a id="topic-robotics-autonomous-embodied"></a>
-### Robotics, Autonomous Systems & Embodied AI (13)
+### Robotics, Autonomous Systems & Embodied AI (14)
 
 [Explore this topic on Zhongguo.dev](https://www.zhongguo.dev/topics/robotics-autonomous-embodied)
 
+- **[AgiBot DynaMimic](https://www.zhongguo.dev/projects/agibot-dynamimic)** (Project): Humanoid motion-tracking research implementation for AgiBot A3. · [Source](https://github.com/AgibotTech/Dynamimic)
 - **[Apollo](https://www.zhongguo.dev/projects/apollo)** (Project): Open autonomous-driving platform with software, simulation, and vehicle-development tooling. · [Source](https://github.com/ApolloAuto/apollo) · [Website](https://apollo.auto/) · [Docs](https://apollo.baidu.com/docs/apollo/latest/)
 - **[Awaken-HI](https://www.zhongguo.dev/ai/awaken-hi)** (AI model): EngineAI research VLA model for whole-body humanoid manipulation; model weights and inference code pending at review. · [Website](https://github.com/engineai-robotics/Awaken-HI)
 - **[Baidu](https://www.zhongguo.dev/companies/baidu)** (Company): Technology company associated with PaddlePaddle and Apollo. · [Website](https://www.baidu.com/)

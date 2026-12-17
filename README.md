@@ -43,9 +43,9 @@ Weekly briefings on noteworthy developments across China's developer ecosystem, 
 
 <!-- BEGIN GENERATED RADAR -->
 
-**Latest edition:** [China Dev Radar #008 — Models, Inference Infrastructure and Industrial Software](radar/2026-W50.md)
+**Latest edition:** [China Dev Radar #009: Lakehouse Search, Build Tooling and Embedded Engineering](radar/2026-W51.md)
 
-2026-W50 · Published 2026-12-13
+2026-W51 · Published 2026-12-18
 
 [Browse the Radar archive](RADAR.md) · [Read on Zhongguo.dev](https://www.zhongguo.dev/radar) · [Join the discussion](https://github.com/zhongguo-dev/china-tech/discussions)
 
@@ -161,6 +161,7 @@ Entries may appear under multiple relevant topics.
 - **[OceanBase](https://www.zhongguo.dev/projects/oceanbase)** (Project): Distributed relational database designed for scalable transactional and analytical workloads. · [Source](https://github.com/oceanbase/oceanbase) · [Website](https://en.oceanbase.com/) · [Docs](https://docs.oceanbase.com/)
 - **[openGauss](https://www.zhongguo.dev/projects/opengauss)** (Project): Open-source relational database with developer and administration tooling. · [Source](https://gitee.com/opengauss/openGauss-server) · [Website](https://opengauss.org/) · [Docs](https://docs.opengauss.org/en/)
 - **[PingCAP](https://www.zhongguo.dev/companies/pingcap)** (Company): Company developing TiDB. · [Website](https://www.pingcap.com/)
+- **[qData](https://www.zhongguo.dev/projects/qdata)** (Project): Data integration and orchestration platform maintained by Qiantong Technology. · [Source](https://gitee.com/qiantongtech/qData) · [Website](https://community.qdata.tech/business/pro/faq.html) · [Docs](https://docs.qdata.tech/qData/deploy/deploy-open-source.html)
 - **[StarRocks](https://www.zhongguo.dev/projects/starrocks)** (Project): Open-source analytical database for real-time and data-lake analytics. · [Source](https://github.com/StarRocks/starrocks) · [Website](https://www.starrocks.io/) · [Docs](https://docs.starrocks.io/)
 - **[TDengine](https://www.zhongguo.dev/projects/tdengine)** (Project): TDengine is a time-series database from TAOS Data for storing and querying industrial and IoT telemetry. Its repository uses AGPL-3.0. · [Source](https://github.com/taosdata/TDengine) · [Website](https://www.taosdata.com/) · [Docs](https://docs.tdengine.com/)
 - **[TiDB](https://www.zhongguo.dev/projects/tidb)** (Project): Open-source distributed SQL database for transactional and analytical workloads. · [Source](https://github.com/pingcap/tidb) · [Website](https://www.pingcap.com/tidb/) · [Docs](https://docs.pingcap.com/tidb/stable/)
@@ -287,6 +288,7 @@ Entries may appear under multiple relevant topics.
 
 [Explore this topic on Zhongguo.dev](https://www.zhongguo.dev/topics/robotics-autonomous-embodied)
 
+- **[AgiBot DynaMimic](https://www.zhongguo.dev/projects/agibot-dynamimic)** (Project): Humanoid motion-tracking research implementation for AgiBot A3. · [Source](https://github.com/AgibotTech/Dynamimic)
 - **[Apollo](https://www.zhongguo.dev/projects/apollo)** (Project): Open autonomous-driving platform with software, simulation, and vehicle-development tooling. · [Source](https://github.com/ApolloAuto/apollo) · [Website](https://apollo.auto/) · [Docs](https://apollo.baidu.com/docs/apollo/latest/)
 - **[Awaken-HI](https://www.zhongguo.dev/ai/awaken-hi)** (AI model): EngineAI research VLA model for whole-body humanoid manipulation; model weights and inference code pending at review. · [Website](https://github.com/engineai-robotics/Awaken-HI)
 - **[Baidu](https://www.zhongguo.dev/companies/baidu)** (Company): Technology company associated with PaddlePaddle and Apollo. · [Website](https://www.baidu.com/)

@@ -4,12 +4,13 @@
 
 A chronological archive of published China Dev Radar editions. Each page summarizes the developments covered, preserves their original dates, and links to the official sources and the full bilingual article on Zhongguo.dev.
 
-**8 editions · 54 developments · 88 source references**
+**9 editions · 66 developments · 111 source references**
 
-**Latest:** [China Dev Radar #008 | 2026-W50](radar/2026-W50.md)
+**Latest:** [China Dev Radar #009 | 2026-W51](radar/2026-W51.md)
 
 | Week | Edition | Published | Developments | Full article |
 | --- | --- | --- | ---: | --- |
+| [2026-W51](radar/2026-W51.md) | [#009](radar/2026-W51.md) | 2026-12-18 | 12 | [Read on Zhongguo.dev](https://www.zhongguo.dev/radar/china-dev-radar-009-2026-w51) |
 | [2026-W50](radar/2026-W50.md) | [#008](radar/2026-W50.md) | 2026-12-13 | 10 | [Read on Zhongguo.dev](https://www.zhongguo.dev/radar/china-dev-radar-008-2026-w50) |
 | [2026-W49](radar/2026-W49.md) | [#007](radar/2026-W49.md) | 2026-12-05 | 8 | [Read on Zhongguo.dev](https://www.zhongguo.dev/radar/china-dev-radar-007-2026-w49) |
 | [2026-W48](radar/2026-W48.md) | [#006](radar/2026-W48.md) | 2026-11-28 | 6 | [Read on Zhongguo.dev](https://www.zhongguo.dev/radar/china-dev-radar-006-2026-w48) |
@@ -20,6 +21,10 @@ A chronological archive of published China Dev Radar editions. Each page summari
 | [2026-W43](radar/2026-W43.md) | [#001](radar/2026-W43.md) | 2026-10-24 | 5 | [Read on Zhongguo.dev](https://www.zhongguo.dev/radar/china-dev-radar-001-2026-w43) |
 
 ## Edition summaries
+
+### [China Dev Radar #009: Lakehouse Search, Build Tooling and Embedded Engineering](radar/2026-W51.md)
+
+This edition examines multimodal lakehouse queries, frontend build defaults, agent integration and humanoid motion-tracking research, alongside practical updates in self-hosted deployment, code review, data integration and embedded firmware. The Research Desk covers earlier technical articles and maintenance announcements, retaining their original dates.
 
 ### [China Dev Radar #008 — Models, Inference Infrastructure and Industrial Software](radar/2026-W50.md)
 
