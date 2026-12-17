@@ -2,11 +2,11 @@
 
 [English](projects.md) | **简体中文**
 
-本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-13。收录仅供技术发现与信息参考，不代表认可、认证或排名。
+本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-18。收录仅供技术发现与信息参考，不代表认可、认证或排名。
 
-**103 个已发布条目** · [按技术主题浏览](../CATALOG.zh-CN.md)
+**105 个已发布条目** · [按技术主题浏览](../CATALOG.zh-CN.md)
 
-**字母索引：**[1](#letter-1) · [A](#letter-a) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [X](#letter-x) · [Y](#letter-y)
+**字母索引：**[1](#letter-1) · [A](#letter-a) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [X](#letter-x) · [Y](#letter-y)
 
 <a id="letter-1"></a>
 ## 1
@@ -16,6 +16,7 @@
 <a id="letter-a"></a>
 ## A
 
+- **[AgiBot DynaMimic](https://www.zhongguo.dev/zh/projects/agibot-dynamimic)**（项目）：面向智元 A3 人形机器人的动作跟踪研究实现。 · [代码仓库](https://github.com/AgibotTech/Dynamimic)
 - **[Alibaba Arthas](https://www.zhongguo.dev/zh/projects/alibaba-arthas)**（项目）：Arthas 是阿里巴巴维护的 Java 线上诊断工具，可在不重新编译应用的情况下进行运行时检查、方法追踪、性能分析和故障排查。 · [代码仓库](https://github.com/alibaba/arthas) · [文档](https://github.com/alibaba/arthas#readme)
 - **[Alibaba Canal](https://www.zhongguo.dev/zh/projects/alibaba-canal)**（项目）：Canal 是阿里巴巴开源的变更数据捕获组件，可订阅 MySQL binlog 并向下游消费者分发数据库变更。 · [代码仓库](https://github.com/alibaba/canal) · [文档](https://github.com/alibaba/canal#readme)
 - **[Alibaba DataX](https://www.zhongguo.dev/zh/projects/alibaba-datax)**（项目）：DataX 是阿里巴巴发布的异构数据源同步框架，提供连接器和批量数据传输工具。 · [代码仓库](https://github.com/alibaba/DataX) · [文档](https://github.com/alibaba/DataX#readme)
@@ -145,6 +146,11 @@
 ## P
 
 - **[PaddlePaddle](https://www.zhongguo.dev/zh/projects/paddlepaddle)**（项目）：用于模型开发与部署的开源深度学习框架。 · [代码仓库](https://github.com/PaddlePaddle/Paddle) · [官方网站](https://www.paddlepaddle.org.cn/en) · [文档](https://www.paddlepaddle.org.cn/documentation/docs/en/guides/index_en.html)
+
+<a id="letter-q"></a>
+## Q
+
+- **[qData](https://www.zhongguo.dev/zh/projects/qdata)**（项目）：南京 Qiantong Technology 维护的数据集成与编排平台。 · [代码仓库](https://gitee.com/qiantongtech/qData) · [官方网站](https://community.qdata.tech/business/pro/faq.html) · [文档](https://docs.qdata.tech/qData/deploy/deploy-open-source.html)
 
 <a id="letter-r"></a>
 ## R

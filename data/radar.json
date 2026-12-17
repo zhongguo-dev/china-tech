@@ -1,8 +1,244 @@
 {
   "schema_version": 2,
   "source": "https://www.zhongguo.dev/radar",
-  "snapshot_date": "2026-12-13",
+  "snapshot_date": "2026-12-18",
   "editions": [
+    {
+      "number": 9,
+      "week": "2026-W51",
+      "slug": "china-dev-radar-009-2026-w51",
+      "title": "China Dev Radar #009: Lakehouse Search, Build Tooling and Embedded Engineering",
+      "introduction": "This edition examines multimodal lakehouse queries, frontend build defaults, agent integration and humanoid motion-tracking research, alongside practical updates in self-hosted deployment, code review, data integration and embedded firmware. The Research Desk covers earlier technical articles and maintenance announcements, retaining their original dates.",
+      "title_zh": "中国开发者技术雷达 #009：湖仓搜索、构建工具与嵌入式工程",
+      "introduction_zh": "本期关注多模态湖仓查询、前端构建默认行为、智能体集成与人形机器人动作跟踪研究，以及自托管部署、代码审查、数据集成与嵌入式固件等实用更新。研究札记介绍较早发布的工程文章与维护公告，保留其原始发布日期。",
+      "publication_date": "2026-12-18",
+      "items": [
+        {
+          "title": "Apache Doris 4.2.0 extends multimodal lakehouse queries",
+          "summary": "Apache Doris 4.2.0 expands its Lance integration with single-vector, multi-vector and full-text retrieval, including queries against historical snapshots. SQL queries can combine retrieval with filters and relational analysis. The release also describes Paimon writes and row-level changes, Python UDFs and further Iceberg V3 compatibility. Lance catalog support originally appeared in 4.1.4 and remains experimental and read-only, rather than a new writable format.",
+          "title_zh": "Apache Doris 4.2.0 扩展多模态湖仓查询",
+          "summary_zh": "Apache Doris 4.2.0 扩展 Lance 集成，支持单向量、多向量及全文检索，也可查询历史快照。SQL 查询可结合检索、过滤及关系分析。版本说明还介绍 Paimon 写入与行级修改、Python UDF 和 Iceberg V3 兼容增强。Lance Catalog 早在 4.1.4 已获得支持，目前仍为实验性只读功能，并非新增可写格式。",
+          "section": "featured",
+          "original_publication_date": "2026-12-14",
+          "related_profile": "/projects/apache-doris",
+          "sources": [
+            {
+              "url": "https://doris.apache.org/releases/v4.2/release-4.2.0/",
+              "label": "Apache Doris 4.2.0 release notes"
+            },
+            {
+              "url": "https://github.com/apache/doris/releases/tag/4.2.0",
+              "label": "Apache Doris tagged release"
+            },
+            {
+              "url": "https://doris.apache.org/docs/4.x/lakehouse/catalogs/lance-catalog/",
+              "label": "Lance catalog documentation"
+            }
+          ]
+        },
+        {
+          "title": "Rspack and Rsbuild 2.4 betas change cache, artifact IDs and CSS processing",
+          "summary": "Rspack 2.4.0-beta.0 replaces the legacy cache backend, makes compact-hashed module and chunk IDs the production default, and improves export forwarding through side-effect-free re-export chains. It also revises CommonJS and namespace tree shaking. The companion Rsbuild beta, dated December 17, adopts Rspack 2.4 and exposes native CSS processing through css: true instead of the corresponding css-loader flow.",
+          "title_zh": "Rspack 与 Rsbuild 2.4 Beta 调整缓存、产物 ID 与 CSS 处理",
+          "summary_zh": "Rspack 2.4.0-beta.0 移除旧缓存后端，生产构建默认采用 compact-hashed 模块与分块 ID，并优化无副作用的多层再导出链中的按需导出转发，同时调整 CommonJS 和命名空间 Tree Shaking。12 月 17 日发布的 Rsbuild 配套 Beta 引入 Rspack 2.4，通过 css: true 开启原生 CSS 处理，替代相应 css-loader 流程。",
+          "section": "featured",
+          "original_publication_date": "2026-12-16",
+          "related_profile": "/projects/rspack",
+          "sources": [
+            {
+              "url": "https://github.com/web-infra-dev/rsbuild/releases/tag/v2.4.0-beta.0",
+              "label": "Rsbuild companion beta release"
+            },
+            {
+              "url": "https://github.com/web-infra-dev/rspack/releases/tag/v2.4.0-beta.0",
+              "label": "Rspack 2.4 beta release"
+            }
+          ]
+        },
+        {
+          "title": "DeepSeek-V4.1-Flash-1214 adds parallel tool-call integration",
+          "summary": "DeepSeek announced the December 14 V4.1-Flash-1214 API update for longer, complex agent tasks. Its model card supplies a Python prompt-encoding reference, tests and a link to deepseek-recipe, a Rust protocol toolkit with Python bindings for translating and parsing requests. The card lists an MIT license for this release; the API notice says existing API calls remain unchanged.",
+          "title_zh": "DeepSeek-V4.1-Flash-1214 支持并行工具调用集成",
+          "summary_zh": "DeepSeek 于 12 月 14 日公布 V4.1-Flash-1214 API 更新，面向长程复杂智能体任务。对应模型卡提供 Python 提示编码参考实现及测试，并链接带 Python 绑定的 Rust 协议工具 deepseek-recipe，用于请求转换和输出解析。该版本模型卡标明 MIT 许可，API 公告称既有调用方式不变。",
+          "section": "featured",
+          "original_publication_date": "2026-12-14",
+          "related_profile": "/ai/deepseek",
+          "sources": [
+            {
+              "url": "https://api-docs.deepseek.com/news/news261214/",
+              "label": "DeepSeek official API announcement"
+            },
+            {
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+              "label": "Official model card and integration artifacts"
+            }
+          ]
+        },
+        {
+          "title": "AgiBot DynaMimic releases humanoid motion-tracking research code",
+          "summary": "DynaMimic v1.0.0 publishes A3 humanoid training and evaluation code with three preprocessed 50 Hz motion datasets. The associated research predicts future states using an explicit physical model that estimates contact forces and residual generalized forces before integrating dynamics. The release provides comparison with the SuperMimic baseline, flat-ground and terrain scenarios, evaluator inputs, per-clip outputs and data checksum manifests.",
+          "title_zh": "智元 DynaMimic 发布人形机器人动作跟踪研究代码",
+          "summary_zh": "DynaMimic v1.0.0 发布面向 A3 人形机器人的训练与评估代码，以及三组预处理的 50 Hz 动作数据集。相关研究采用显式物理模型预测未来状态，先估计接触力与残余广义力，再结合动力学进行积分。发布提供 SuperMimic 基线对比、平地及地形场景、评估器输入、逐动作片段输出及数据校验清单。",
+          "section": "featured",
+          "original_publication_date": "2026-12-15",
+          "related_profile": "/projects/agibot-dynamimic",
+          "sources": [
+            {
+              "url": "https://github.com/AgibotTech/Dynamimic/releases/tag/v1.0.0",
+              "label": "DynaMimic v1.0.0 release"
+            },
+            {
+              "url": "https://arxiv.org/abs/2611.32944",
+              "label": "Linked author research paper"
+            },
+            {
+              "url": "https://github.com/AgibotTech/Dynamimic",
+              "label": "Official implementation repository"
+            }
+          ]
+        },
+        {
+          "title": "1Panel 2.6.1 expands self-hosted maintenance controls",
+          "summary": "1Panel v2.6.1 adds custom package mirrors for OpenResty module compilation, configurable backup and log-rotation compression, app-catalog synchronization from the primary node to child nodes, and installation-task logs.",
+          "title_zh": "1Panel 2.6.1 扩展自托管维护能力",
+          "summary_zh": "1Panel v2.6.1 支持编译 OpenResty 模块时使用自定义镜像源，配置备份及日志轮转压缩格式，从主节点向子节点同步应用列表，并查看安装任务日志。",
+          "section": "quick_update",
+          "original_publication_date": "2026-12-15",
+          "related_profile": "/projects/1panel",
+          "sources": [
+            {
+              "url": "https://github.com/1Panel-dev/1Panel/releases/tag/v2.6.1",
+              "label": "1Panel tagged release"
+            }
+          ]
+        },
+        {
+          "title": "Alibaba OpenCodeReview 1.14.14 revises PR review behavior",
+          "summary": "OpenCodeReview v1.14.14 enables full pull-request review on pushes with inline-comment deduplication. It adds Tera template support and corrects literal placeholder handling.",
+          "title_zh": "Alibaba OpenCodeReview 1.14.14 调整 PR 审查行为",
+          "summary_zh": "OpenCodeReview v1.14.14 支持推送更新时审查完整 PR，并对行内评论去重，同时新增 Tera 模板支持及修复字面占位符处理。",
+          "section": "quick_update",
+          "original_publication_date": "2026-12-15",
+          "related_profile": "/projects/alibaba-open-code-review",
+          "sources": [
+            {
+              "url": "https://github.com/alibaba/open-code-review/releases/tag/v1.14.14",
+              "label": "OpenCodeReview tagged release"
+            }
+          ]
+        },
+        {
+          "title": "ESP-IDF 5.5.7 fixes chip-specific boot and wireless behavior",
+          "summary": "Espressif's maintenance release addresses specified ESP32-P4 startup problems involving PSRAM execution and flash-cache remapping, improves PSRAM support, tightens OTA transport defaults and includes Bluetooth and Wi-Fi fixes. A Wi-Fi replay-counter byte-order correction has documented interoperability implications for older firmware.",
+          "title_zh": "ESP-IDF 5.5.7 修复特定芯片启动与无线通信问题",
+          "summary_zh": "乐鑫发布的维护版本修复涉及 PSRAM 执行及 Flash 缓存重映射的特定 ESP32-P4 启动问题，改进 PSRAM 支持，收紧 OTA 传输默认行为，并修复蓝牙与 Wi-Fi 问题。Wi-Fi 重放计数器字节序调整会影响与旧版固件的互通。",
+          "section": "quick_update",
+          "original_publication_date": "2026-12-16",
+          "related_profile": "/projects/esp-idf",
+          "sources": [
+            {
+              "url": "https://github.com/espressif/esp-idf/releases/tag/v5.5.7",
+              "label": "ESP-IDF tagged release"
+            },
+            {
+              "url": "https://release-notes.espressif.com/release/5.5.7?project=esp-idf",
+              "label": "Espressif versioned release notes"
+            }
+          ]
+        },
+        {
+          "title": "qData 2.0.0 revises default data-integration deployment",
+          "summary": "qData 2.0.0 combines a qData instance, single-node SeaTunnel Zeta, standalone DolphinScheduler, MySQL and Redis by default. Maintainer notes describe batch and real-time workflows, project-scoped connections, logical-to-physical model publishing and distributed deployment options.",
+          "title_zh": "qData 2.0.0 调整数据集成默认部署",
+          "summary_zh": "qData 2.0.0 默认组合包括 qData 单实例、单节点 SeaTunnel Zeta、独立部署的 DolphinScheduler、MySQL 和 Redis。维护者说明涵盖离线与实时流程、项目级连接、逻辑模型发布为物理模型，以及分布式部署选项。",
+          "section": "quick_update",
+          "original_publication_date": "2026-12-17",
+          "related_profile": "/projects/qdata",
+          "sources": [
+            {
+              "url": "https://docs.qdata.tech/qData/deploy/deploy-open-source.html",
+              "label": "Official deployment guide"
+            },
+            {
+              "url": "https://community.qdata.tech/business/pro/faq.html",
+              "label": "Publisher and project provenance"
+            },
+            {
+              "url": "https://gitee.com/qiantongtech/qData/releases/tag/v2.0.0",
+              "label": "qData tagged release"
+            }
+          ]
+        },
+        {
+          "title": "Dragonfly 2.5.5 corrects Redis TLS configuration",
+          "summary": "Dragonfly v2.5.5 fixes application of Redis TLS settings to the manager cache and job queue and adds manifest-cache and registry-failover tests. The earlier release candidate described scheduler pagination and image-distribution changes, which are context rather than newly introduced stable fixes.",
+          "title_zh": "Dragonfly 2.5.5 修正 Redis TLS 配置",
+          "summary_zh": "Dragonfly v2.5.5 修复管理端缓存与任务队列未正确应用 Redis TLS 配置的问题，并新增镜像清单缓存及镜像仓库故障转移测试。此前候选版本中的调度分页与镜像分发调整仅作为背景，并非本次正式版本首次新增。",
+          "section": "quick_update",
+          "original_publication_date": "2026-12-15",
+          "related_profile": "/projects/dragonfly",
+          "sources": [
+            {
+              "url": "https://github.com/dragonflyoss/dragonfly/releases/tag/v2.5.5",
+              "label": "Dragonfly stable release"
+            },
+            {
+              "url": "https://github.com/dragonflyoss/dragonfly/releases/tag/v2.5.5-rc.0",
+              "label": "Earlier release-candidate context"
+            }
+          ]
+        },
+        {
+          "title": "Ant Design 6.7.4 updates pagination and accessibility",
+          "summary": "Ant Design 6.7.4 changes List pagination to process the active page rather than the full dataset. It adds accessible labels for clear controls and one-time-code input cells across 41 locales and reduces the standalone Spin import bundle.",
+          "title_zh": "Ant Design 6.7.4 调整分页与无障碍支持",
+          "summary_zh": "Ant Design 6.7.4 调整 List 分页，仅处理当前页而非完整数据集，并在 41 个语言地区为清除按钮及一次性验证码输入单元补全无障碍标签，同时减少独立引入 Spin 的包体积。",
+          "section": "quick_update",
+          "original_publication_date": "2026-12-14",
+          "related_profile": "/projects/ant-design",
+          "sources": [
+            {
+              "url": "https://github.com/ant-design/ant-design/releases/tag/6.7.4",
+              "label": "Ant Design tagged release"
+            }
+          ]
+        },
+        {
+          "title": "Meituan describes ontology-guided analytics agents and verification",
+          "summary": "Meituan's December 10 engineering article connects an analytics agent to explicit business entities, relationships, metric definitions and physical tables. The workflow persists query results, checks task state and metric/date consistency deterministically, and uses a separate verifier to recompute results from artifacts. It describes staged evaluation of skills, agent behavior and end-to-end workflows.",
+          "title_zh": "美团介绍本体引导的数据分析智能体与结果验证",
+          "summary_zh": "美团 12 月 10 日技术文章介绍将数据分析智能体与业务实体、关系、指标口径及物理表关联的本体实践。流程持久化查询结果，确定性校验任务状态及指标和日期一致性，并由独立验证智能体依据保存的结果复算；同时分层评测技能、智能体行为与端到端工作流。",
+          "section": "research_desk",
+          "original_publication_date": "2026-12-10",
+          "related_profile": "/companies/meituan",
+          "sources": [
+            {
+              "url": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
+              "label": "Meituan original engineering article"
+            }
+          ]
+        },
+        {
+          "title": "openEuler announces update_20261207 for LTS branches",
+          "summary": "The December 10 release-group announcement covers the update_20261207 maintenance train for four LTS service-pack branches: 22.03-LTS-SP4 and 24.03-LTS-SP1/SP3/SP4. It lists branch-specific kernel and package fixes, known issues and update sources, including a documented NetworkManager startup race correction for 22.03-LTS-SP4.",
+          "title_zh": "openEuler 公布 LTS 分支 update_20261207 维护批次",
+          "summary_zh": "openEuler 社区于 12 月 10 日公布 update_20261207 维护批次，覆盖 22.03-LTS-SP4 及 24.03-LTS-SP1/SP3/SP4 四个分支，列出各分支的内核与软件包修复、已知问题及更新源，包括 22.03-LTS-SP4 的 NetworkManager 启动竞态修复。",
+          "section": "research_desk",
+          "original_publication_date": "2026-12-10",
+          "related_profile": "/projects/openeuler",
+          "sources": [
+            {
+              "url": "https://www.openeuler.org/zh/security/security-bulletins/",
+              "label": "openEuler branch-specific security advisory index"
+            },
+            {
+              "url": "https://mailweb.openeuler.org/archives/list/release@openeuler.org/thread/PYHLMZUK5TLCRAXJOALJ44CORQAI5BJF/",
+              "label": "openEuler original release-group announcement"
+            }
+          ]
+        }
+      ]
+    },
     {
       "number": 8,
       "week": "2026-W50",

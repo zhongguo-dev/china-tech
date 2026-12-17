@@ -2,11 +2,11 @@
 
 [English](CATALOG.md) | **简体中文**
 
-本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-13。收录仅供技术发现与信息参考，不代表认可、认证或排名。
+本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-18。收录仅供技术发现与信息参考，不代表认可、认证或排名。
 
-**142 个独立条目**，涵盖 4 个技术领域和 12 个主题。同一条目可能同时归属多个相关主题。
+**144 个独立条目**，涵盖 4 个技术领域和 12 个主题。同一条目可能同时归属多个相关主题。
 
-**按类型浏览：**[项目（103）](catalog/projects.zh-CN.md) · [AI 模型（15）](catalog/ai-models.zh-CN.md) · [企业与组织（16）](catalog/companies.zh-CN.md) · [产品与平台（8）](catalog/products.zh-CN.md)
+**按类型浏览：**[项目（105）](catalog/projects.zh-CN.md) · [AI 模型（15）](catalog/ai-models.zh-CN.md) · [企业与组织（16）](catalog/companies.zh-CN.md) · [产品与平台（8）](catalog/products.zh-CN.md)
 
 **跳转到技术领域：**
 
@@ -95,7 +95,7 @@
 - **[Tengine](https://www.zhongguo.dev/zh/projects/tengine)**（项目）：源自阿里巴巴、基于 nginx 的 Web 服务器与反向代理。 · [代码仓库](https://github.com/alibaba/tengine)
 
 <a id="topic-databases-search-data"></a>
-### 数据库、搜索与数据系统（18）
+### 数据库、搜索与数据系统（19）
 
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/databases-search-data)
 
@@ -114,6 +114,7 @@
 - **[OceanBase](https://www.zhongguo.dev/zh/projects/oceanbase)**（项目）：面向可扩展事务与分析工作负载的分布式关系型数据库。 · [代码仓库](https://github.com/oceanbase/oceanbase) · [官方网站](https://en.oceanbase.com/) · [文档](https://docs.oceanbase.com/)
 - **[openGauss](https://www.zhongguo.dev/zh/projects/opengauss)**（项目）：提供开发与管理工具的开源关系型数据库。 · [代码仓库](https://gitee.com/opengauss/openGauss-server) · [官方网站](https://opengauss.org/) · [文档](https://docs.opengauss.org/en/)
 - **[PingCAP](https://www.zhongguo.dev/zh/companies/pingcap)**（企业）：开发 TiDB 的公司。 · [官方网站](https://www.pingcap.com/)
+- **[qData](https://www.zhongguo.dev/zh/projects/qdata)**（项目）：南京 Qiantong Technology 维护的数据集成与编排平台。 · [代码仓库](https://gitee.com/qiantongtech/qData) · [官方网站](https://community.qdata.tech/business/pro/faq.html) · [文档](https://docs.qdata.tech/qData/deploy/deploy-open-source.html)
 - **[StarRocks](https://www.zhongguo.dev/zh/projects/starrocks)**（项目）：面向实时分析与数据湖分析的开源分析型数据库。 · [代码仓库](https://github.com/StarRocks/starrocks) · [官方网站](https://www.starrocks.io/) · [文档](https://docs.starrocks.io/)
 - **[TDengine](https://www.zhongguo.dev/zh/projects/tdengine)**（项目）：TDengine 是涛思数据开发的时序数据库，用于存储和查询工业与物联网遥测数据；其仓库采用 AGPL-3.0 许可证。 · [代码仓库](https://github.com/taosdata/TDengine) · [官方网站](https://www.taosdata.com/) · [文档](https://docs.tdengine.com/)
 - **[TiDB](https://www.zhongguo.dev/zh/projects/tidb)**（项目）：面向事务与分析工作负载的开源分布式 SQL 数据库。 · [代码仓库](https://github.com/pingcap/tidb) · [官方网站](https://www.pingcap.com/tidb/) · [文档](https://docs.pingcap.com/tidb/stable/)
@@ -236,10 +237,11 @@
 - **[XiangShan](https://www.zhongguo.dev/zh/projects/xiangshan)**（项目）：香山（XiangShan）是中国学术界与产业界联合开发的高性能开源 RISC-V 处理器核心，并公开硬件设计源码。 · [代码仓库](https://github.com/OpenXiangShan/XiangShan) · [官方网站](https://xiangshan.cc/en/)
 
 <a id="topic-robotics-autonomous-embodied"></a>
-### 机器人、自主系统与具身智能（13）
+### 机器人、自主系统与具身智能（14）
 
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/robotics-autonomous-embodied)
 
+- **[AgiBot DynaMimic](https://www.zhongguo.dev/zh/projects/agibot-dynamimic)**（项目）：面向智元 A3 人形机器人的动作跟踪研究实现。 · [代码仓库](https://github.com/AgibotTech/Dynamimic)
 - **[Apollo](https://www.zhongguo.dev/zh/projects/apollo)**（项目）：提供软件、仿真与车辆开发工具的开放自动驾驶平台。 · [代码仓库](https://github.com/ApolloAuto/apollo) · [官方网站](https://apollo.auto/) · [文档](https://apollo.baidu.com/docs/apollo/latest/)
 - **[Awaken-HI](https://www.zhongguo.dev/zh/ai/awaken-hi)**（AI 模型）：众擎面向人形机器人全身操作的视觉语言动作研究模型；审核时权重与推理代码仍待发布。 · [官方网站](https://github.com/engineai-robotics/Awaken-HI)
 - **[百度](https://www.zhongguo.dev/zh/companies/baidu)**（企业）：与 PaddlePaddle 和 Apollo 相关的科技公司。 · [官方网站](https://www.baidu.com/)

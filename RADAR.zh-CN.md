@@ -4,12 +4,13 @@
 
 本归档按时间列出已发布的 China Dev Radar 期刊，保留各技术进展的原始发布日期，并提供官方资料和 Zhongguo.dev 完整双语文章链接。
 
-**8 期 · 54 条技术进展 · 88 条原始资料引用**
+**9 期 · 66 条技术进展 · 111 条原始资料引用**
 
-**最新一期：**[China Dev Radar #008 | 2026-W50](radar/2026-W50.zh-CN.md)
+**最新一期：**[China Dev Radar #009 | 2026-W51](radar/2026-W51.zh-CN.md)
 
 | 周次 | 期数 | 发布日期 | 进展数量 | 完整文章 |
 | --- | --- | --- | ---: | --- |
+| [2026-W51](radar/2026-W51.zh-CN.md) | [#009](radar/2026-W51.zh-CN.md) | 2026-12-18 | 12 | [Zhongguo.dev 中文版](https://www.zhongguo.dev/zh/radar/china-dev-radar-009-2026-w51) |
 | [2026-W50](radar/2026-W50.zh-CN.md) | [#008](radar/2026-W50.zh-CN.md) | 2026-12-13 | 10 | [Zhongguo.dev 中文版](https://www.zhongguo.dev/zh/radar/china-dev-radar-008-2026-w50) |
 | [2026-W49](radar/2026-W49.zh-CN.md) | [#007](radar/2026-W49.zh-CN.md) | 2026-12-05 | 8 | [Zhongguo.dev 中文版](https://www.zhongguo.dev/zh/radar/china-dev-radar-007-2026-w49) |
 | [2026-W48](radar/2026-W48.zh-CN.md) | [#006](radar/2026-W48.zh-CN.md) | 2026-11-28 | 6 | [Zhongguo.dev 中文版](https://www.zhongguo.dev/zh/radar/china-dev-radar-006-2026-w48) |
@@ -20,6 +21,10 @@
 | [2026-W43](radar/2026-W43.zh-CN.md) | [#001](radar/2026-W43.zh-CN.md) | 2026-10-24 | 5 | [Zhongguo.dev 中文版](https://www.zhongguo.dev/zh/radar/china-dev-radar-001-2026-w43) |
 
 ## 各期摘要
+
+### [中国开发者技术雷达 #009：湖仓搜索、构建工具与嵌入式工程](radar/2026-W51.zh-CN.md)
+
+本期关注多模态湖仓查询、前端构建默认行为、智能体集成与人形机器人动作跟踪研究，以及自托管部署、代码审查、数据集成与嵌入式固件等实用更新。研究札记介绍较早发布的工程文章与维护公告，保留其原始发布日期。
 
 ### [中国开发者技术雷达 #008 — 模型、推理基础设施与工业软件](radar/2026-W50.zh-CN.md)
 

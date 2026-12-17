@@ -2,7 +2,7 @@
 
 [English](companies.md) | **简体中文**
 
-本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-13。收录仅供技术发现与信息参考，不代表认可、认证或排名。
+本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-18。收录仅供技术发现与信息参考，不代表认可、认证或排名。
 
 **16 个已发布条目** · [按技术主题浏览](../CATALOG.zh-CN.md)
 

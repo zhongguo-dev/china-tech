@@ -2,7 +2,7 @@
 
 **English** | [简体中文](companies.zh-CN.md)
 
-Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-13. Inclusion is for discovery, not endorsement or ranking.
+Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-18. Inclusion is for discovery, not endorsement or ranking.
 
 **16 published entries** · [Browse by topic](../CATALOG.md)
 

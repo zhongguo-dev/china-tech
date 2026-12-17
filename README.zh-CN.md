@@ -43,9 +43,9 @@
 
 <!-- BEGIN GENERATED RADAR -->
 
-**最新一期：**[中国开发者技术雷达 #008 — 模型、推理基础设施与工业软件](radar/2026-W50.zh-CN.md)
+**最新一期：**[中国开发者技术雷达 #009：湖仓搜索、构建工具与嵌入式工程](radar/2026-W51.zh-CN.md)
 
-2026-W50 · 发布于 2026-12-13
+2026-W51 · 发布于 2026-12-18
 
 [浏览技术雷达归档](RADAR.zh-CN.md) · [在 Zhongguo.dev 阅读](https://www.zhongguo.dev/zh/radar) · [参与讨论](https://github.com/zhongguo-dev/china-tech/discussions)
 
@@ -161,6 +161,7 @@
 - **[OceanBase](https://www.zhongguo.dev/zh/projects/oceanbase)**（项目）：面向可扩展事务与分析工作负载的分布式关系型数据库。 · [代码仓库](https://github.com/oceanbase/oceanbase) · [官方网站](https://en.oceanbase.com/) · [文档](https://docs.oceanbase.com/)
 - **[openGauss](https://www.zhongguo.dev/zh/projects/opengauss)**（项目）：提供开发与管理工具的开源关系型数据库。 · [代码仓库](https://gitee.com/opengauss/openGauss-server) · [官方网站](https://opengauss.org/) · [文档](https://docs.opengauss.org/en/)
 - **[PingCAP](https://www.zhongguo.dev/zh/companies/pingcap)**（企业）：开发 TiDB 的公司。 · [官方网站](https://www.pingcap.com/)
+- **[qData](https://www.zhongguo.dev/zh/projects/qdata)**（项目）：南京 Qiantong Technology 维护的数据集成与编排平台。 · [代码仓库](https://gitee.com/qiantongtech/qData) · [官方网站](https://community.qdata.tech/business/pro/faq.html) · [文档](https://docs.qdata.tech/qData/deploy/deploy-open-source.html)
 - **[StarRocks](https://www.zhongguo.dev/zh/projects/starrocks)**（项目）：面向实时分析与数据湖分析的开源分析型数据库。 · [代码仓库](https://github.com/StarRocks/starrocks) · [官方网站](https://www.starrocks.io/) · [文档](https://docs.starrocks.io/)
 - **[TDengine](https://www.zhongguo.dev/zh/projects/tdengine)**（项目）：TDengine 是涛思数据开发的时序数据库，用于存储和查询工业与物联网遥测数据；其仓库采用 AGPL-3.0 许可证。 · [代码仓库](https://github.com/taosdata/TDengine) · [官方网站](https://www.taosdata.com/) · [文档](https://docs.tdengine.com/)
 - **[TiDB](https://www.zhongguo.dev/zh/projects/tidb)**（项目）：面向事务与分析工作负载的开源分布式 SQL 数据库。 · [代码仓库](https://github.com/pingcap/tidb) · [官方网站](https://www.pingcap.com/tidb/) · [文档](https://docs.pingcap.com/tidb/stable/)
@@ -287,6 +288,7 @@
 
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/robotics-autonomous-embodied)
 
+- **[AgiBot DynaMimic](https://www.zhongguo.dev/zh/projects/agibot-dynamimic)**（项目）：面向智元 A3 人形机器人的动作跟踪研究实现。 · [代码仓库](https://github.com/AgibotTech/Dynamimic)
 - **[Apollo](https://www.zhongguo.dev/zh/projects/apollo)**（项目）：提供软件、仿真与车辆开发工具的开放自动驾驶平台。 · [代码仓库](https://github.com/ApolloAuto/apollo) · [官方网站](https://apollo.auto/) · [文档](https://apollo.baidu.com/docs/apollo/latest/)
 - **[Awaken-HI](https://www.zhongguo.dev/zh/ai/awaken-hi)**（AI 模型）：众擎面向人形机器人全身操作的视觉语言动作研究模型；审核时权重与推理代码仍待发布。 · [官方网站](https://github.com/engineai-robotics/Awaken-HI)
 - **[百度](https://www.zhongguo.dev/zh/companies/baidu)**（企业）：与 PaddlePaddle 和 Apollo 相关的科技公司。 · [官方网站](https://www.baidu.com/)

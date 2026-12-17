@@ -2,11 +2,11 @@
 
 **English** | [简体中文](projects.zh-CN.md)
 
-Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-13. Inclusion is for discovery, not endorsement or ranking.
+Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-18. Inclusion is for discovery, not endorsement or ranking.
 
-**103 published entries** · [Browse by topic](../CATALOG.md)
+**105 published entries** · [Browse by topic](../CATALOG.md)
 
-**Jump to:** [1](#letter-1) · [A](#letter-a) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [X](#letter-x) · [Y](#letter-y)
+**Jump to:** [1](#letter-1) · [A](#letter-a) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [X](#letter-x) · [Y](#letter-y)
 
 <a id="letter-1"></a>
 ## 1
@@ -16,6 +16,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 <a id="letter-a"></a>
 ## A
 
+- **[AgiBot DynaMimic](https://www.zhongguo.dev/projects/agibot-dynamimic)** (Project): Humanoid motion-tracking research implementation for AgiBot A3. · [Source](https://github.com/AgibotTech/Dynamimic)
 - **[Alibaba Arthas](https://www.zhongguo.dev/projects/alibaba-arthas)** (Project): Arthas is an Alibaba-maintained diagnostic tool for live Java applications. It supports runtime inspection, method tracing, profiling and troubleshooting without recompiling an application. · [Source](https://github.com/alibaba/arthas) · [Docs](https://github.com/alibaba/arthas#readme)
 - **[Alibaba Canal](https://www.zhongguo.dev/projects/alibaba-canal)** (Project): Canal is Alibaba's change-data-capture component for subscribing to MySQL binary logs and distributing database changes to downstream consumers. · [Source](https://github.com/alibaba/canal) · [Docs](https://github.com/alibaba/canal#readme)
 - **[Alibaba DataX](https://www.zhongguo.dev/projects/alibaba-datax)** (Project): DataX is an Alibaba-published framework for synchronizing data between heterogeneous sources and destinations, with connectors and batch transfer tooling. · [Source](https://github.com/alibaba/DataX) · [Docs](https://github.com/alibaba/DataX#readme)
@@ -145,6 +146,11 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 ## P
 
 - **[PaddlePaddle](https://www.zhongguo.dev/projects/paddlepaddle)** (Project): Open-source deep-learning framework for model development and deployment. · [Source](https://github.com/PaddlePaddle/Paddle) · [Website](https://www.paddlepaddle.org.cn/en) · [Docs](https://www.paddlepaddle.org.cn/documentation/docs/en/guides/index_en.html)
+
+<a id="letter-q"></a>
+## Q
+
+- **[qData](https://www.zhongguo.dev/projects/qdata)** (Project): Data integration and orchestration platform maintained by Qiantong Technology. · [Source](https://gitee.com/qiantongtech/qData) · [Website](https://community.qdata.tech/business/pro/faq.html) · [Docs](https://docs.qdata.tech/qData/deploy/deploy-open-source.html)
 
 <a id="letter-r"></a>
 ## R
