@@ -1,8 +1,281 @@
 {
   "schema_version": 2,
   "source": "https://www.zhongguo.dev/radar",
-  "snapshot_date": "2026-12-18",
+  "snapshot_date": "2026-12-25",
   "editions": [
+    {
+      "number": 10,
+      "week": "2026-W52",
+      "slug": "china-dev-radar-010-2026-w52",
+      "title": "China Dev Radar #010 — From Accelerator Ports to Trace Migration",
+      "introduction": "This week’s releases show what it takes to move inference workloads, scheduling decisions, and telemetry between systems. Alibaba’s accelerator backend reaches upstream llama.cpp, Koordinator coordinates preemption across Kubernetes schedulers, and Ant AI Vision adds a path for moving historical traces. We also cover open model checkpoints, Apache Dubbo’s Istio integration, and Linux board support. The Research Desk returns to an earlier Milvus release now that detailed upgrade notes are available.",
+      "title_zh": "中国开发者技术雷达 #010 — 从加速器移植到调用链迁移",
+      "introduction_zh": "本周聚焦推理负载的硬件移植、调度器之间的抢占协调，以及观测平台之间的数据迁移。阿里平头哥加速器后端进入 llama.cpp 上游，Koordinator 协调多个 Kubernetes 调度器的抢占，蚂蚁 AI Vision 提供历史调用链导入路径。此外，我们还关注开放权重、Apache Dubbo 的 Istio 集成及 Linux 开发板支持。研究台回看较早发布的 Milvus 版本，解读现已补齐的升级说明。",
+      "publication_date": "2026-12-25",
+      "items": [
+        {
+          "title": "llama.cpp adds an upstream backend for Alibaba’s Zhenwu accelerators",
+          "summary": "llama.cpp merged the HGGC backend on December 24 and included the merge in prerelease b13685. The backend reuses compatible ggml CUDA kernel source at build time. It compiles those kernels with the HGGC toolchain and maps selected runtime and linear algebra calls to HGGC and ACBLAS, with optional PCCL for collectives. Alibaba Cloud documents HGGC as part of the SAIL SDK for T-Head’s Zhenwu PPU.",
+          "title_zh": "llama.cpp 上游加入阿里平头哥真武加速器后端",
+          "summary_zh": "llama.cpp 于 12 月 24 日合并 HGGC 后端，并纳入 b13685 预发布构建。后端在编译时复用兼容的 ggml CUDA 内核源码，由 HGGC 工具链编译，部分运行时和线性代数调用映射到 HGGC 与 ACBLAS，集合通信可选用 PCCL。阿里云文档将 HGGC 列为平头哥真武 PPU 的 SAIL SDK 组件。",
+          "section": "featured",
+          "original_publication_date": "2026-12-24",
+          "related_profile": "/companies/alibaba-cloud",
+          "sources": [
+            {
+              "url": "https://help.aliyun.com/zh/document_detail/3175804.html",
+              "label": "Alibaba Cloud SAIL SDK / 阿里云 SAIL SDK 文档"
+            },
+            {
+              "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13685",
+              "label": "llama.cpp b13685 prerelease / 预发布构建"
+            },
+            {
+              "url": "https://github.com/ggml-org/llama.cpp/pull/34899",
+              "label": "llama.cpp upstream merge / 上游合并记录"
+            }
+          ]
+        },
+        {
+          "title": "Koordinator 1.9.0 coordinates preemption across Kubernetes schedulers",
+          "summary": "Koordinator 1.9.0 adds a cross-scheduler nominator for preemption in clusters where more than one scheduler is making placement decisions. The CrossSchedulerNomination feature is alpha and disabled by default. The release also adds workload auditing, placement suggestions for failed pod or job scheduling, and a metric for gang scheduling cycles. Koordinator is a CNCF Sandbox project. Its steering and maintainer roster documents participation from Alibaba Cloud and Ant Group.",
+          "title_zh": "Koordinator 1.9.0 协调多个 Kubernetes 调度器的抢占",
+          "summary_zh": "Koordinator 1.9.0 引入跨调度器提名组件，用于协调多个 Kubernetes 调度器共同参与工作负载放置时的抢占决策。CrossSchedulerNomination 特性处于 Alpha 阶段，默认关闭。新版还增加工作负载审计、Pod 或作业调度失败时的放置建议，以及 Gang 调度周期指标。Koordinator 是 CNCF 沙箱项目，项目指导委员会及维护者名单记录了阿里云与蚂蚁集团的参与。",
+          "section": "featured",
+          "original_publication_date": "2026-12-21",
+          "related_profile": "/projects/koordinator",
+          "sources": [
+            {
+              "url": "https://developer.aliyun.com/article/1174595",
+              "label": "Alibaba Cloud account of the project’s origin / 阿里云项目起源说明"
+            },
+            {
+              "url": "https://www.cncf.io/projects/koordinator/",
+              "label": "CNCF project profile / CNCF 项目资料"
+            },
+            {
+              "url": "https://github.com/koordinator-sh/koordinator/pull/2864",
+              "label": "Cross-scheduler nominator implementation / 跨调度器提名实现"
+            },
+            {
+              "url": "https://github.com/koordinator-sh/koordinator/releases/tag/v1.9.0",
+              "label": "Maintainer release / 维护者发布说明"
+            },
+            {
+              "url": "https://koordinator.sh/community/committee",
+              "label": "Project governance / 项目治理"
+            }
+          ]
+        },
+        {
+          "title": "Ant AI Vision 0.8.0 adds a migration path for historical agent traces",
+          "summary": "Ant Group’s self-hostable observability project can import historical traces from self-hosted Langfuse v3. The time-bounded import maps records to OpenTelemetry, can resume paused jobs, and supports checking stored results and exporting reports. A separate update lets multiple clients use one LoongSuite Pilot configuration while retaining client-specific project bindings and collection policies.",
+          "title_zh": "蚂蚁 AI Vision 0.8.0 支持迁移智能体历史调用链",
+          "summary_zh": "蚂蚁集团的可自托管观测项目支持从自托管 Langfuse v3 导入历史调用链。导入可按时间范围执行，将记录映射为 OpenTelemetry 格式，支持暂停后继续、核验写入结果及导出报告。另一个更新允许多个客户端共用一份 LoongSuite Pilot 配置，并保留各自的项目绑定与采集策略。",
+          "section": "featured",
+          "original_publication_date": "2026-12-22",
+          "related_profile": "/projects/ant-ai-vision",
+          "sources": [
+            {
+              "url": "https://github.com/antgroup/ai-vision/releases/tag/v0.8.0",
+              "label": "Ant AI Vision 0.8.0 / 双语发布说明"
+            },
+            {
+              "url": "https://github.com/antgroup/ai-vision",
+              "label": "Ant Group upstream project / 蚂蚁集团上游项目"
+            },
+            {
+              "url": "https://github.com/antgroup/ai-vision/pull/324",
+              "label": "Langfuse-to-OTLP implementation / 格式映射实现"
+            }
+          ]
+        },
+        {
+          "title": "MiniSkydive adds a Linux preview and streaming interfaces for desktop agents",
+          "summary": "Nanjing University’s MiG team released MiniSkydive 0.2.0 with an x86-64 Linux companion and bidirectional WebSocket backends for OpenAI Realtime and Gemini Live alongside the existing HTTP mode. The accompanying preprint describes a runtime that continues listening to speech and sampling the screen while it executes interruptible GUI actions. A fast execution loop and asynchronous verifier share context. A rolling window can recall original observations when a summary lacks detail.",
+          "title_zh": "MiniSkydive 增加 Linux 预览与桌面智能体流式接口",
+          "summary_zh": "南京大学 MiG 团队发布 MiniSkydive 0.2.0，新增 x86-64 Linux 客户端，以及对接 OpenAI Realtime 和 Gemini Live 的双向 WebSocket 后端，保留既有 HTTP 模式。配套预印本介绍了一套运行时，可在执行可中断的图形界面操作时持续接收语音并采样屏幕。快速执行循环与异步验证流程共享上下文；滚动窗口中的摘要信息不足时，可回查原始观测记录。",
+          "section": "featured",
+          "original_publication_date": "2026-12-21",
+          "related_profile": "/projects/miniskydive",
+          "sources": [
+            {
+              "url": "https://arxiv.org/html/2612.35593v1",
+              "label": "Author preprint, version 1 / 作者预印本第一版"
+            },
+            {
+              "url": "https://github.com/MiG-NJU/MiniSkydive/releases/tag/v0.2.0",
+              "label": "MiniSkydive 0.2.0 / 标签版本"
+            },
+            {
+              "url": "https://github.com/MiG-NJU/MiniSkydive",
+              "label": "MiniSkydive code and platform notes / 代码与平台说明"
+            }
+          ]
+        },
+        {
+          "title": "Apache Dubbo 3.3.8 adds native Istio discovery for Triple",
+          "summary": "Dubbo’s optional dubbo-xds module lets Java Triple clients discover workloads through Istio’s pilot-agent and connect directly. Managed mode uses Dubbo Admin 0.8.0 and Workload v2 metadata. Triple can choose a codec by Content-Type and rotate server connections after a configured maximum age.",
+          "title_zh": "Apache Dubbo 3.3.8 为 Triple 加入原生 Istio 服务发现",
+          "summary_zh": "Dubbo 新增可选的 dubbo-xds 模块，Java Triple 客户端可通过 Istio pilot-agent 发现工作负载并直接连接。托管模式需要 Dubbo Admin 0.8.0 及 Workload v2 元数据。Triple 可按 Content-Type 选择编解码器，也可在达到配置的最长连接时限后轮换服务端连接。",
+          "section": "quick_update",
+          "original_publication_date": "2026-12-21",
+          "related_profile": "/projects/apache-dubbo",
+          "sources": [
+            {
+              "url": "https://github.com/apache/dubbo/releases/tag/3.3.8",
+              "label": "Apache Dubbo 3.3.8 / 标签发布"
+            },
+            {
+              "url": "https://dubbo.apache.org/en/overview/what/",
+              "label": "Apache Dubbo project history / 项目历史"
+            },
+            {
+              "url": "https://dubbo.apache.org/en/overview/mannual/java-sdk/tasks/mesh/native-xds/",
+              "label": "Native xDS integration guide / 原生 xDS 集成指南"
+            }
+          ]
+        },
+        {
+          "title": "Linux 7.4 brings Milk-V Meles board support into mainline",
+          "summary": "Linux 7.4 includes a device tree for the Milk-V Meles board with its T-Head TH1520 SoC, covering hardware such as UART, eMMC, SD, Ethernet and the PWM fan. A separate change adds an optional Ethernet overlay for the Milk-V Duo 256M expansion board. Applying the overlay enables the Ethernet MAC and the MDIO multiplexer that reaches the internal PHY. The base configuration leaves the shared pins available for GPIO.",
+          "title_zh": "Linux 7.4 主线加入 Milk-V Meles 开发板支持",
+          "summary_zh": "Linux 7.4 纳入搭载平头哥 TH1520 的 Milk-V Meles 开发板设备树，描述串口、eMMC、SD、以太网及 PWM 风扇等硬件。另一个改动为 Milk-V Duo 256M 增加可选扩展板以太网 overlay。加载该 overlay 后，内核启用以太网 MAC，以及连接片内 PHY 的 MDIO 多路复用器。基础配置保留这些引脚供 GPIO 使用。",
+          "section": "quick_update",
+          "original_publication_date": "2026-12-21",
+          "related_profile": "/directory/milk-v-meles",
+          "sources": [
+            {
+              "url": "https://github.com/torvalds/linux/commit/627e4e43e555ba252f93784eafff74ed82234c63",
+              "label": "Duo expansion overlay / Duo 扩展板 overlay"
+            },
+            {
+              "url": "https://api.github.com/repos/torvalds/linux/git/tags/bff023e2cc93e997327b43f4526eafbdf1b62eb8",
+              "label": "Linux v7.4 upstream tag metadata / 内核上游标签元数据"
+            },
+            {
+              "url": "https://github.com/torvalds/linux/commit/8360e1bcc246d4c44b7308ba5c7a25255de3ba55",
+              "label": "Mainline Meles device tree / Meles 主线设备树"
+            },
+            {
+              "url": "https://milkv.io/meles",
+              "label": "Milk-V Meles board documentation / 开发板文档"
+            }
+          ]
+        },
+        {
+          "title": "Z.ai releases downloadable GLM-5.4 checkpoints",
+          "summary": "Z.ai published the GLM-5.4 checkpoint on December 23, following the November 23 Coding Plan rollout. Its Loop Transformer runs 28 shared layers twice. The second pass reuses sparse attention indices and selected key/value state from the first, and keeps additional state within a local sliding window. This limits the amount of extra cache the second pass needs.",
+          "title_zh": "智谱发布可下载的 GLM-5.4 权重",
+          "summary_zh": "继 11 月 23 日向 Coding Plan 用户开放后，智谱于 12 月 23 日发布 GLM-5.4 权重。Loop Transformer 对 28 个共享层执行两轮计算。第二轮复用第一轮的稀疏注意力索引与选定的键值状态，同时在局部滑动窗口保存新增状态，以控制第二轮所需的额外缓存。",
+          "section": "quick_update",
+          "original_publication_date": "2026-12-23",
+          "related_profile": "/ai/glm",
+          "sources": [
+            {
+              "url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+              "label": "GLM-5.4 model license / 模型许可"
+            },
+            {
+              "url": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+              "label": "Official checkpoint history / 官方权重提交记录"
+            },
+            {
+              "url": "https://recipes.vllm.ai/zai-org/GLM-5.4",
+              "label": "vLLM serving recipe / 部署配方"
+            },
+            {
+              "url": "https://docs.z.ai/guides/llm/glm-5.4",
+              "label": "Z.ai architecture notes / 架构说明"
+            }
+          ]
+        },
+        {
+          "title": "Tencent opens weights for Hy4.1 flash",
+          "summary": "Tencent’s Hy4.1 flash accepts text and images and produces text. The model card reports about 220 billion parameters including the Engram lookup table, with roughly 12 billion active per token including the vision encoder. The model interleaves sliding-window and sparse attention. Its integrated DFly2.1 speculative drafter reuses the target model’s cache and sparse indices.",
+          "title_zh": "腾讯开放混元 Hy4.1 flash 权重",
+          "summary_zh": "腾讯混元 Hy4.1 flash 接收文本和图像并输出文本。模型卡所列约 2,200 亿总参数包含 Engram 查找表，计入视觉编码器后，每个词元约激活 120 亿参数。模型交替采用滑动窗口注意力与稀疏注意力，内置的 DFly2.1 推测解码草稿模块复用目标模型的缓存和稀疏索引。",
+          "section": "quick_update",
+          "original_publication_date": "2026-12-24",
+          "related_profile": "/ai/hunyuan",
+          "sources": [
+            {
+              "url": "https://huggingface.co/tencent/Hy4.1-flash",
+              "label": "Publisher model card / 发布方模型卡"
+            },
+            {
+              "url": "https://huggingface.co/tencent/Hy4.1-flash/commits/main",
+              "label": "Tencent checkpoint release history / 腾讯权重发布记录"
+            },
+            {
+              "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+              "label": "Tencent integration repository / 腾讯部署资料"
+            }
+          ]
+        },
+        {
+          "title": "RuleGo 1.1.0 separates reusable rule chains from per-run state",
+          "summary": "RuleGo 1.1.0 lets a Go host run the same JSON rule chain as independently parameterized instances through WithVars. A StateProvider exposes selected host state to the chain. Suspension now keeps dependent joins waiting, and the release corrects nested-join completion handling.",
+          "title_zh": "RuleGo 1.1.0 将可复用规则链与单次运行状态分离",
+          "summary_zh": "RuleGo 1.1.0 允许 Go 主程序通过 WithVars 以独立参数多次运行同一条 JSON 规则链。StateProvider 可向规则链提供选定的宿主状态。流程暂停时，依赖的汇合节点会继续等待；新版还修正了嵌套汇合的完成判定。",
+          "section": "quick_update",
+          "original_publication_date": "2026-12-21",
+          "related_profile": "/projects/rulego",
+          "sources": [
+            {
+              "url": "https://github.com/rulego",
+              "label": "Maintainer organization / 维护组织"
+            },
+            {
+              "url": "https://github.com/rulego/rulego/releases/tag/v1.1.0",
+              "label": "RuleGo 1.1.0 tagged release / 标签版本"
+            },
+            {
+              "url": "https://github.com/rulego/rulego",
+              "label": "RuleGo upstream repository / 上游代码仓库"
+            }
+          ]
+        },
+        {
+          "title": "Meituan and Fudan package evaluators for long-horizon world models",
+          "summary": "The WBench-Long authors released a pinned evaluator bundle for their earlier benchmark. It packages six evaluators for camera pose and depth, frame overlap and revisit similarity, geometry, and judgments about visual quality and drift. One package includes a fixed copy of the d3-mini runtime. The benchmark examines whether generated videos preserve a scene as the camera returns to it over longer sessions.",
+          "title_zh": "美团与复旦发布长时程世界模型评测组件包",
+          "summary_zh": "WBench-Long 作者为此前公布的基准发布了固定版本的评测组件包，包含六个评测器，用于估计相机位姿与深度、比较帧间重叠与重访相似度、检查几何关系，并判断画面质量与随时间发生的漂移。其中一个组件附有固定版本的 d3-mini 运行环境。基准考查视频生成过程中，较长会话里的镜头重返场景时能否保持一致性。",
+          "section": "quick_update",
+          "original_publication_date": "2026-12-22",
+          "related_profile": "/ai/longcat",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2612.05396",
+              "label": "Original research paper / 原始论文"
+            },
+            {
+              "url": "https://huggingface.co/meituan-longcat/WBench-Long-weights/commit/28f6c186f3b11d62671cf035cca114e60ff1120e",
+              "label": "Pinned evaluator bundle / 固定版本评测组件包"
+            },
+            {
+              "url": "https://meituan-longcat.github.io/WBench/long/",
+              "label": "WBench-Long benchmark / 基准项目"
+            }
+          ]
+        },
+        {
+          "title": "Milvus 3.0.8 expands text queries over nested fields",
+          "summary": "Milvus 3.0.8 extends text, phrase and fuzzy matching to nullable string subfields inside StructArray elements. It adds opt-in Unicode word segmentation and supports adding StructArray subfields to supported external collections. The original release is dated December 16. Detailed upstream notes are now available to assess the upgrade.",
+          "title_zh": "Milvus 3.0.8 扩展嵌套字段的文本查询",
+          "summary_zh": "Milvus 3.0.8 把文本、短语与模糊匹配扩展到 StructArray 元素中可空的字符串子字段，新增可选的 Unicode 分词，并支持为符合条件的外部集合增添 StructArray 子字段。原版本发布于 12 月 16 日，目前可根据上游补充的详细说明评估升级。",
+          "section": "research_desk",
+          "original_publication_date": "2026-12-16",
+          "related_profile": "/projects/milvus",
+          "sources": [
+            {
+              "url": "https://github.com/milvus-io/milvus/releases/tag/v3.0.8",
+              "label": "Milvus 3.0.8 tagged release and notes / 标签及版本说明"
+            }
+          ]
+        }
+      ]
+    },
     {
       "number": 9,
       "week": "2026-W51",

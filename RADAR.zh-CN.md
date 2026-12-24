@@ -4,12 +4,13 @@
 
 本归档按时间列出已发布的 China Dev Radar 期刊，保留各技术进展的原始发布日期，并提供官方资料和 Zhongguo.dev 完整双语文章链接。
 
-**9 期 · 66 条技术进展 · 111 条原始资料引用**
+**10 期 · 77 条技术进展 · 146 条原始资料引用**
 
-**最新一期：**[China Dev Radar #009 | 2026-W51](radar/2026-W51.zh-CN.md)
+**最新一期：**[China Dev Radar #010 | 2026-W52](radar/2026-W52.zh-CN.md)
 
 | 周次 | 期数 | 发布日期 | 进展数量 | 完整文章 |
 | --- | --- | --- | ---: | --- |
+| [2026-W52](radar/2026-W52.zh-CN.md) | [#010](radar/2026-W52.zh-CN.md) | 2026-12-25 | 11 | [Zhongguo.dev 中文版](https://www.zhongguo.dev/zh/radar/china-dev-radar-010-2026-w52) |
 | [2026-W51](radar/2026-W51.zh-CN.md) | [#009](radar/2026-W51.zh-CN.md) | 2026-12-18 | 12 | [Zhongguo.dev 中文版](https://www.zhongguo.dev/zh/radar/china-dev-radar-009-2026-w51) |
 | [2026-W50](radar/2026-W50.zh-CN.md) | [#008](radar/2026-W50.zh-CN.md) | 2026-12-13 | 10 | [Zhongguo.dev 中文版](https://www.zhongguo.dev/zh/radar/china-dev-radar-008-2026-w50) |
 | [2026-W49](radar/2026-W49.zh-CN.md) | [#007](radar/2026-W49.zh-CN.md) | 2026-12-05 | 8 | [Zhongguo.dev 中文版](https://www.zhongguo.dev/zh/radar/china-dev-radar-007-2026-w49) |
@@ -21,6 +22,10 @@
 | [2026-W43](radar/2026-W43.zh-CN.md) | [#001](radar/2026-W43.zh-CN.md) | 2026-10-24 | 5 | [Zhongguo.dev 中文版](https://www.zhongguo.dev/zh/radar/china-dev-radar-001-2026-w43) |
 
 ## 各期摘要
+
+### [中国开发者技术雷达 #010 — 从加速器移植到调用链迁移](radar/2026-W52.zh-CN.md)
+
+本周聚焦推理负载的硬件移植、调度器之间的抢占协调，以及观测平台之间的数据迁移。阿里平头哥加速器后端进入 llama.cpp 上游，Koordinator 协调多个 Kubernetes 调度器的抢占，蚂蚁 AI Vision 提供历史调用链导入路径。此外，我们还关注开放权重、Apache Dubbo 的 Istio 集成及 Linux 开发板支持。研究台回看较早发布的 Milvus 版本，解读现已补齐的升级说明。
 
 ### [中国开发者技术雷达 #009：湖仓搜索、构建工具与嵌入式工程](radar/2026-W51.zh-CN.md)
 

@@ -2,11 +2,11 @@
 
 **English** | [简体中文](CATALOG.zh-CN.md)
 
-Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-18. Inclusion is for discovery, not endorsement or ranking.
+Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-25. Inclusion is for discovery, not endorsement or ranking.
 
-**144 unique entries** across 4 technical areas and 12 topics. Entries relevant to multiple topics may appear in multiple sections.
+**149 unique entries** across 4 technical areas and 12 topics. Entries relevant to multiple topics may appear in multiple sections.
 
-**Browse by type:** [Projects (105)](catalog/projects.md) · [AI models (15)](catalog/ai-models.md) · [Companies (16)](catalog/companies.md) · [Products & platforms (8)](catalog/products.md)
+**Browse by type:** [Projects (109)](catalog/projects.md) · [AI models (15)](catalog/ai-models.md) · [Companies (16)](catalog/companies.md) · [Products & platforms (9)](catalog/products.md)
 
 **Jump to a technical area:**
 
@@ -31,7 +31,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[Xmake](https://www.zhongguo.dev/projects/xmake)** (Project): Cross-platform build system with Lua-based project descriptions and native-language package tooling. · [Source](https://github.com/xmake-io/xmake) · [Website](https://xmake.io/)
 
 <a id="topic-developer-tools-code-intelligence"></a>
-### Developer Tools & Code Intelligence (8)
+### Developer Tools & Code Intelligence (9)
 
 [Explore this topic on Zhongguo.dev](https://www.zhongguo.dev/topics/developer-tools-code-intelligence)
 
@@ -41,6 +41,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[Baidu Comate](https://www.zhongguo.dev/directory/baidu-comate)** (Product / platform): Baidu AI Cloud's commercial AI coding assistant, with IDE plug-ins for code suggestions, generation, explanation and tests. · [Website](https://cloud.baidu.com/doc/COMATE/index.html)
 - **[Huawei CodeArts Agent IDE](https://www.zhongguo.dev/directory/huawei-codearts-agent-ide)** (Product / platform): Huawei Cloud's commercial AI-assisted development environment for programming, codebase understanding and agent-driven workflows. · [Website](https://codearts.huaweicloud.com/download.html)
 - **[LoopForge](https://www.zhongguo.dev/projects/loopforge)** (Project): Tencent's self-hosted coding-agent workspaces and reviewed SOP automation for software teams. · [Source](https://github.com/Tencent/LoopForge) · [Docs](https://github.com/Tencent/LoopForge/blob/main/docs/deployment.md)
+- **[RuleGo](https://www.zhongguo.dev/projects/rulego)** (Project): Embeddable Go engine for executing structured rule chains. · [Source](https://github.com/rulego/rulego) · [Website](https://rulego.cc/)
 - **[Tencent CodeBuddy](https://www.zhongguo.dev/directory/tencent-codebuddy)** (Product / platform): Tencent Cloud's commercial AI coding assistant, IDE and CLI tools for code generation, completion, debugging and agent-assisted development. · [Website](https://cloud.tencent.com/product/acc)
 - **[TMagicEditor](https://www.zhongguo.dev/projects/tmagic-editor)** (Project): TMagicEditor is Tencent's visual low-code page editor. It offers components and integration tools for building application interfaces. · [Source](https://github.com/Tencent/tmagic-editor) · [Docs](https://github.com/Tencent/tmagic-editor#readme)
 
@@ -70,7 +71,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 ## Infrastructure & Engineering
 
 <a id="topic-backend-cloud-distributed"></a>
-### Backend, Cloud & Distributed Systems (19)
+### Backend, Cloud & Distributed Systems (20)
 
 [Explore this topic on Zhongguo.dev](https://www.zhongguo.dev/topics/backend-cloud-distributed)
 
@@ -84,6 +85,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[go-zero](https://www.zhongguo.dev/projects/go-zero)** (Project): go-zero is a Go framework for building high-availability web and RPC microservices with API definitions, code generation and resilience features. · [Source](https://github.com/zeromicro/go-zero) · [Website](https://go-zero.dev/) · [Docs](https://go-zero.dev/getting-started/)
 - **[Hertz](https://www.zhongguo.dev/projects/hertz)** (Project): Hertz is a Go HTTP framework developed within ByteDance's CloudWeGo ecosystem, providing routing, middleware and server components. · [Source](https://github.com/cloudwego/hertz) · [Website](https://www.cloudwego.io/) · [Docs](https://www.cloudwego.io/docs/hertz/overview/)
 - **[Kitex](https://www.zhongguo.dev/projects/kitex)** (Project): Kitex is a Go RPC framework developed within ByteDance's CloudWeGo middleware ecosystem for microservice communication and service development. · [Source](https://github.com/cloudwego/kitex) · [Website](https://www.cloudwego.io/) · [Docs](https://www.cloudwego.io/docs/kitex/overview/)
+- **[Koordinator](https://www.zhongguo.dev/projects/koordinator)** (Project): Kubernetes scheduling and workload colocation for shared clusters. · [Source](https://github.com/koordinator-sh/koordinator) · [Website](https://koordinator.sh/) · [Docs](https://koordinator.sh/docs/)
 - **[Kratos](https://www.zhongguo.dev/projects/kratos)** (Project): Kratos is a Go framework for building cloud-native microservices using HTTP/gRPC, service abstractions, middleware and code-generation tools. · [Source](https://github.com/go-kratos/kratos) · [Website](https://go-kratos.dev/) · [Docs](https://go-kratos.dev/docs/intro/design/)
 - **[Meituan](https://www.zhongguo.dev/companies/meituan)** (Company): A technology retail company whose engineering team publishes work on software infrastructure, search and recommendation. · [Website](https://www.meituan.com/)
 - **[Nacos](https://www.zhongguo.dev/projects/nacos)** (Project): Open-source platform for service discovery, configuration management, and service governance. · [Source](https://github.com/alibaba/nacos) · [Website](https://nacos.io/en/) · [Docs](https://nacos.io/en/docs/latest/overview/)
@@ -120,11 +122,12 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[TiDB](https://www.zhongguo.dev/projects/tidb)** (Project): Open-source distributed SQL database for transactional and analytical workloads. · [Source](https://github.com/pingcap/tidb) · [Website](https://www.pingcap.com/tidb/) · [Docs](https://docs.pingcap.com/tidb/stable/)
 
 <a id="topic-devops-observability-platform"></a>
-### DevOps, Observability & Platform Engineering (9)
+### DevOps, Observability & Platform Engineering (10)
 
 [Explore this topic on Zhongguo.dev](https://www.zhongguo.dev/topics/devops-observability-platform)
 
 - **[1Panel](https://www.zhongguo.dev/projects/1panel)** (Project): Open-source Linux server management panel and self-hosting tools. · [Source](https://github.com/1Panel-dev/1Panel) · [Website](https://1panel.pro/) · [Docs](https://1panel.pro/docs/)
+- **[Ant AI Vision](https://www.zhongguo.dev/projects/ant-ai-vision)** (Project): Self-hostable observability and diagnostics for AI applications. · [Source](https://github.com/antgroup/ai-vision) · [Website](https://antgroup.github.io/ai-vision/)
 - **[Apache SkyWalking](https://www.zhongguo.dev/projects/apache-skywalking)** (Project): Open-source observability platform for distributed, cloud-native, and AI systems. · [Source](https://github.com/apache/skywalking) · [Website](https://skywalking.apache.org/) · [Docs](https://skywalking.apache.org/docs/)
 - **[Chaos Mesh](https://www.zhongguo.dev/projects/chaos-mesh)** (Project): Chaos Mesh is a Kubernetes-native chaos-engineering platform for introducing controlled faults and testing the resilience of distributed services. · [Source](https://github.com/chaos-mesh/chaos-mesh) · [Website](https://chaos-mesh.org/) · [Docs](https://chaos-mesh.org/docs/)
 - **[Dragonfly](https://www.zhongguo.dev/projects/dragonfly)** (Project): Open-source peer-to-peer distribution system for container images and other large artifacts. · [Source](https://github.com/dragonflyoss/dragonfly) · [Website](https://d7y.io/) · [Docs](https://d7y.io/docs/)
@@ -176,7 +179,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[Z.ai](https://www.zhongguo.dev/companies/z-ai)** (Company): AI company maintaining the GLM model family. · [Website](https://z.ai/)
 
 <a id="topic-ai-engineering-agents-infrastructure"></a>
-### AI Engineering, Agents & Infrastructure (18)
+### AI Engineering, Agents & Infrastructure (19)
 
 [Explore this topic on Zhongguo.dev](https://www.zhongguo.dev/topics/ai-engineering-agents-infrastructure)
 
@@ -191,6 +194,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[LMDeploy](https://www.zhongguo.dev/projects/lmdeploy)** (Project): LMDeploy is a toolkit for compressing, deploying and serving large language models, associated with the InternLM and Shanghai AI Laboratory ecosystem. · [Source](https://github.com/InternLM/lmdeploy) · [Docs](https://lmdeploy.readthedocs.io/en/latest/)
 - **[Milvus](https://www.zhongguo.dev/projects/milvus)** (Project): Open-source vector database for AI applications and vector search. · [Source](https://github.com/milvus-io/milvus) · [Website](https://milvus.io/) · [Docs](https://milvus.io/docs)
 - **[MindSpore](https://www.zhongguo.dev/projects/mindspore)** (Project): AI framework for model development, training, and deployment. · [Source](https://gitee.com/mindspore/mindspore) · [Website](https://www.mindspore.cn/en) · [Docs](https://www.mindspore.cn/tutorials/en/stable/beginner/introduction.html)
+- **[MiniSkydive](https://www.zhongguo.dev/projects/miniskydive)** (Project): Nanjing University research implementation for interactive desktop agents. · [Source](https://github.com/MiG-NJU/MiniSkydive) · [Docs](https://github.com/MiG-NJU/MiniSkydive#readme)
 - **[MNN](https://www.zhongguo.dev/projects/mnn)** (Project): Lightweight on-device machine learning inference framework from Alibaba Group. · [Source](https://github.com/alibaba/MNN) · [Website](https://mnn-docs.readthedocs.io/)
 - **[ModelScope](https://www.zhongguo.dev/projects/modelscope)** (Project): Model-as-a-Service library and platform for discovering, training, evaluating, and deploying AI models. · [Source](https://github.com/modelscope/modelscope) · [Website](https://modelscope.cn/) · [Docs](https://modelscope.cn/docs)
 - **[OpenCompass](https://www.zhongguo.dev/projects/opencompass)** (Project): OpenCompass is a model evaluation framework for language and multimodal AI, organizing benchmarks, datasets and repeatable evaluation runs. · [Source](https://github.com/open-compass/opencompass) · [Docs](https://github.com/open-compass/opencompass#readme)
@@ -224,12 +228,13 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 ## Hardware & Emerging Technologies
 
 <a id="topic-chips-hardware-embedded"></a>
-### Chips, Hardware & Embedded Systems (7)
+### Chips, Hardware & Embedded Systems (8)
 
 [Explore this topic on Zhongguo.dev](https://www.zhongguo.dev/topics/chips-hardware-embedded)
 
 - **[ESP-IDF](https://www.zhongguo.dev/projects/esp-idf)** (Project): ESP-IDF is Espressif's official development framework for ESP32 microcontrollers, providing SDK components, build tools and embedded documentation. · [Source](https://github.com/espressif/esp-idf) · [Website](https://docs.espressif.com/projects/esp-idf/en/stable/)
 - **[MaixPy](https://www.zhongguo.dev/projects/maixpy)** (Project): MaixPy is Sipeed's Python-oriented development environment for embedded AI hardware, including camera, sensor and on-device inference workflows. · [Source](https://github.com/sipeed/MaixPy) · [Docs](https://github.com/sipeed/MaixPy#readme)
+- **[Milk-V Meles](https://www.zhongguo.dev/directory/milk-v-meles)** (Product / platform): RISC-V single-board computer based on the T-Head TH1520. · [Website](https://milkv.io/meles)
 - **[MNN](https://www.zhongguo.dev/projects/mnn)** (Project): Lightweight on-device machine learning inference framework from Alibaba Group. · [Source](https://github.com/alibaba/MNN) · [Website](https://mnn-docs.readthedocs.io/)
 - **[NanoKVM](https://www.zhongguo.dev/projects/nanokvm)** (Project): NanoKVM is a compact KVM-over-IP hardware and software project by Sipeed, enabling remote management of compatible computers. · [Source](https://github.com/sipeed/NanoKVM) · [Docs](https://github.com/sipeed/NanoKVM#readme)
 - **[OpenHarmony](https://www.zhongguo.dev/projects/openharmony)** (Project): OpenHarmony is an open operating-system platform governed by the OpenAtom Foundation, with code and documentation across a family of repositories. · [Source](https://gitcode.com/openharmony) · [Website](https://www.openharmony.cn/) · [Docs](https://docs.openharmony.cn/)

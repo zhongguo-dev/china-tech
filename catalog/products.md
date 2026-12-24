@@ -2,11 +2,11 @@
 
 **English** | [简体中文](products.zh-CN.md)
 
-Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-18. Inclusion is for discovery, not endorsement or ranking.
+Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-25. Inclusion is for discovery, not endorsement or ranking.
 
-**8 published entries** · [Browse by topic](../CATALOG.md)
+**9 published entries** · [Browse by topic](../CATALOG.md)
 
-**Jump to:** [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [G](#letter-g) · [H](#letter-h) · [T](#letter-t)
+**Jump to:** [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [G](#letter-g) · [H](#letter-h) · [M](#letter-m) · [T](#letter-t)
 
 <a id="letter-b"></a>
 ## B
@@ -34,6 +34,11 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 ## H
 
 - **[Huawei CodeArts Agent IDE](https://www.zhongguo.dev/directory/huawei-codearts-agent-ide)** (Product / platform): Huawei Cloud's commercial AI-assisted development environment for programming, codebase understanding and agent-driven workflows. · [Website](https://codearts.huaweicloud.com/download.html)
+
+<a id="letter-m"></a>
+## M
+
+- **[Milk-V Meles](https://www.zhongguo.dev/directory/milk-v-meles)** (Product / platform): RISC-V single-board computer based on the T-Head TH1520. · [Website](https://milkv.io/meles)
 
 <a id="letter-t"></a>
 ## T

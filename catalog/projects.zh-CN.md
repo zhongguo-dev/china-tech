@@ -2,9 +2,9 @@
 
 [English](projects.md) | **简体中文**
 
-本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-18。收录仅供技术发现与信息参考，不代表认可、认证或排名。
+本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-25。收录仅供技术发现与信息参考，不代表认可、认证或排名。
 
-**105 个已发布条目** · [按技术主题浏览](../CATALOG.zh-CN.md)
+**109 个已发布条目** · [按技术主题浏览](../CATALOG.zh-CN.md)
 
 **字母索引：**[1](#letter-1) · [A](#letter-a) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [X](#letter-x) · [Y](#letter-y)
 
@@ -25,6 +25,7 @@
 - **[Alibaba OpenCodeReview](https://www.zhongguo.dev/zh/projects/alibaba-open-code-review)**（项目）：阿里巴巴开源的混合式代码审查命令行工具，将确定性规则与大模型审查建议结合。 · [代码仓库](https://github.com/alibaba/open-code-review) · [文档](https://github.com/alibaba/open-code-review/blob/main/README.md)
 - **[Alibaba P3C](https://www.zhongguo.dev/zh/projects/alibaba-p3c)**（项目）：阿里巴巴 P3C 将《阿里巴巴 Java 开发手册》的规范实现为静态代码检查规则及 Java IDE 工具。 · [代码仓库](https://github.com/alibaba/p3c) · [文档](https://github.com/alibaba/p3c/wiki)
 - **[Angel](https://www.zhongguo.dev/zh/projects/angel-ml)**（项目）：Angel 是分布式机器学习与参数服务器平台，支持图计算和大规模模型训练。 · [代码仓库](https://github.com/Angel-ML/angel) · [官方网站](https://angelml.ai/)
+- **[Ant AI Vision](https://www.zhongguo.dev/zh/projects/ant-ai-vision)**（项目）：面向 AI 应用的可自托管观测与诊断工具。 · [代码仓库](https://github.com/antgroup/ai-vision) · [官方网站](https://antgroup.github.io/ai-vision/)
 - **[Ant Design](https://www.zhongguo.dev/zh/projects/ant-design)**（项目）：面向 Web 应用的 React UI 组件库与设计系统。 · [代码仓库](https://github.com/ant-design/ant-design) · [官方网站](https://ant.design/) · [文档](https://ant.design/docs/react/introduce/)
 - **[Apache APISIX](https://www.zhongguo.dev/zh/projects/apache-apisix)**（项目）：用于路由、流量管理、认证与可观测性的开源 API 与 AI 网关。 · [代码仓库](https://github.com/apache/apisix) · [官方网站](https://apisix.apache.org/) · [文档](https://apisix.apache.org/docs/)
 - **[Apache Cloudberry](https://www.zhongguo.dev/zh/projects/apache-cloudberry)**（项目）：Apache 孵化器社区治理的大规模并行 PostgreSQL 分析型数据库，具有中国项目起源背景。 · [代码仓库](https://github.com/apache/cloudberry) · [官方网站](https://cloudberry.apache.org/) · [文档](https://cloudberry.apache.org/docs/)
@@ -94,6 +95,7 @@
 - **[Karmada](https://www.zhongguo.dev/zh/projects/karmada)**（项目）：Karmada 可跨多个 Kubernetes 集群与云环境编排应用，无须修改应用本身。 · [代码仓库](https://github.com/karmada-io/karmada) · [官方网站](https://karmada.io/) · [文档](https://karmada.io/docs/)
 - **[KCL](https://www.zhongguo.dev/zh/projects/kcl)**（项目）：KCL 是面向云原生系统的声明式配置与策略语言，支持约束、模式定义与可复用的配置逻辑。 · [代码仓库](https://github.com/kcl-lang/kcl) · [官方网站](https://www.kcl-lang.io/) · [文档](https://www.kcl-lang.io/docs/user_docs/getting-started/intro)
 - **[Kitex](https://www.zhongguo.dev/zh/projects/kitex)**（项目）：Kitex 是字节跳动 CloudWeGo 中间件生态中的 Go RPC 框架，用于微服务通信与服务开发。 · [代码仓库](https://github.com/cloudwego/kitex) · [官方网站](https://www.cloudwego.io/) · [文档](https://www.cloudwego.io/docs/kitex/overview/)
+- **[Koordinator](https://www.zhongguo.dev/zh/projects/koordinator)**（项目）：面向共享集群的 Kubernetes 调度与工作负载混部项目。 · [代码仓库](https://github.com/koordinator-sh/koordinator) · [官方网站](https://koordinator.sh/) · [文档](https://koordinator.sh/docs/)
 - **[Kratos](https://www.zhongguo.dev/zh/projects/kratos)**（项目）：Kratos 是用于构建云原生微服务的 Go 框架，提供 HTTP/gRPC、服务抽象、中间件及代码生成工具。 · [代码仓库](https://github.com/go-kratos/kratos) · [官方网站](https://go-kratos.dev/) · [文档](https://go-kratos.dev/docs/intro/design/)
 - **[KubeSphere](https://www.zhongguo.dev/zh/projects/kubesphere)**（项目）：KubeSphere 是面向 Kubernetes 集群、应用及企业平台运维的云原生管理平台。 · [代码仓库](https://github.com/kubesphere/kubesphere) · [官方网站](https://kubesphere.io/) · [文档](https://kubesphere.io/docs/)
 
@@ -113,6 +115,7 @@
 - **[MaixPy](https://www.zhongguo.dev/zh/projects/maixpy)**（项目）：MaixPy 是矽速科技面向嵌入式 AI 硬件的 Python 开发环境，提供摄像头、传感器与端侧推理开发能力。 · [代码仓库](https://github.com/sipeed/MaixPy) · [文档](https://github.com/sipeed/MaixPy#readme)
 - **[Milvus](https://www.zhongguo.dev/zh/projects/milvus)**（项目）：面向人工智能应用与向量检索的开源向量数据库。 · [代码仓库](https://github.com/milvus-io/milvus) · [官方网站](https://milvus.io/) · [文档](https://milvus.io/docs)
 - **[MindSpore](https://www.zhongguo.dev/zh/projects/mindspore)**（项目）：用于模型开发、训练与部署的人工智能框架。 · [代码仓库](https://gitee.com/mindspore/mindspore) · [官方网站](https://www.mindspore.cn/en) · [文档](https://www.mindspore.cn/tutorials/en/stable/beginner/introduction.html)
+- **[MiniSkydive](https://www.zhongguo.dev/zh/projects/miniskydive)**（项目）：南京大学面向交互式桌面智能体的研究实现。 · [代码仓库](https://github.com/MiG-NJU/MiniSkydive) · [文档](https://github.com/MiG-NJU/MiniSkydive#readme)
 - **[MMDetection3D](https://www.zhongguo.dev/zh/projects/mmdetection3d)**（项目）：MMDetection3D 是 OpenMMLab 的三维目标检测工具库，支持利用相机与点云数据开展研究和开发。 · [代码仓库](https://github.com/open-mmlab/mmdetection3d) · [官方网站](https://mmdetection3d.readthedocs.io/en/latest/)
 - **[MNN](https://www.zhongguo.dev/zh/projects/mnn)**（项目）：阿里巴巴集团的轻量级端侧机器学习推理框架。 · [代码仓库](https://github.com/alibaba/MNN) · [官方网站](https://mnn-docs.readthedocs.io/)
 - **[ModelScope](https://www.zhongguo.dev/zh/projects/modelscope)**（项目）：用于发现、训练、评估与部署人工智能模型的模型即服务库与平台。 · [代码仓库](https://github.com/modelscope/modelscope) · [官方网站](https://modelscope.cn/) · [文档](https://modelscope.cn/docs)
@@ -159,6 +162,7 @@
 - **[Rsbuild](https://www.zhongguo.dev/zh/projects/rsbuild)**（项目）：基于 Rspack 的 Web 应用构建工具，提供开发服务器与框架插件。 · [代码仓库](https://github.com/web-infra-dev/rsbuild) · [官方网站](https://rsbuild.rs/) · [文档](https://rsbuild.rs/guide/start/)
 - **[Rspack](https://www.zhongguo.dev/zh/projects/rspack)**（项目）：以 Rust 构建并面向 webpack 兼容性的 Web 打包工具。 · [代码仓库](https://github.com/web-infra-dev/rspack) · [官方网站](https://rspack.dev/) · [文档](https://rspack.dev/guide/start/introduction)
 - **[RT-Thread](https://www.zhongguo.dev/zh/projects/rt-thread)**（项目）：RT-Thread 是实时操作系统和嵌入式软件生态，提供低资源占用的内核配置，并支持物联网设备开发。 · [代码仓库](https://github.com/RT-Thread/rt-thread) · [官方网站](https://www.rt-thread.io/)
+- **[RuleGo](https://www.zhongguo.dev/zh/projects/rulego)**（项目）：用于执行结构化规则链的可嵌入 Go 引擎。 · [代码仓库](https://github.com/rulego/rulego) · [官方网站](https://rulego.cc/)
 
 <a id="letter-s"></a>
 ## S
