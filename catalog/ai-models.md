@@ -2,7 +2,7 @@
 
 **English** | [简体中文](ai-models.zh-CN.md)
 
-Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-18. Inclusion is for discovery, not endorsement or ranking.
+Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-25. Inclusion is for discovery, not endorsement or ranking.
 
 **15 published entries** · [Browse by topic](../CATALOG.md)
 

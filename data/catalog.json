@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.zhongguo.dev/directory",
-  "refreshed_on": "2026-12-18",
+  "refreshed_on": "2026-12-25",
   "entries": [
     {
       "type": "project",
@@ -173,6 +173,20 @@
       ],
       "name_zh": null,
       "description_zh": "Angel 是分布式机器学习与参数服务器平台，支持图计算和大规模模型训练。"
+    },
+    {
+      "type": "project",
+      "name": "Ant AI Vision",
+      "description": "Self-hostable observability and diagnostics for AI applications.",
+      "path": "/projects/ant-ai-vision",
+      "website": "https://antgroup.github.io/ai-vision/",
+      "repository": "https://github.com/antgroup/ai-vision",
+      "documentation": "https://antgroup.github.io/ai-vision/",
+      "topics": [
+        "devops-observability-platform"
+      ],
+      "name_zh": null,
+      "description_zh": "面向 AI 应用的可自托管观测与诊断工具。"
     },
     {
       "type": "project",
@@ -1006,6 +1020,20 @@
     },
     {
       "type": "project",
+      "name": "Koordinator",
+      "description": "Kubernetes scheduling and workload colocation for shared clusters.",
+      "path": "/projects/koordinator",
+      "website": "https://koordinator.sh/",
+      "repository": "https://github.com/koordinator-sh/koordinator",
+      "documentation": "https://koordinator.sh/docs/",
+      "topics": [
+        "backend-cloud-distributed"
+      ],
+      "name_zh": null,
+      "description_zh": "面向共享集群的 Kubernetes 调度与工作负载混部项目。"
+    },
+    {
+      "type": "project",
       "name": "Kratos",
       "description": "Kratos is a Go framework for building cloud-native microservices using HTTP/gRPC, service abstractions, middleware and code-generation tools.",
       "path": "/projects/kratos",
@@ -1159,6 +1187,20 @@
       "description_zh": "科技零售公司，其技术团队公开分享软件基础设施、搜索与推荐领域的工程实践。"
     },
     {
+      "type": "product",
+      "name": "Milk-V Meles",
+      "description": "RISC-V single-board computer based on the T-Head TH1520.",
+      "path": "/directory/milk-v-meles",
+      "website": "https://milkv.io/meles",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "chips-hardware-embedded"
+      ],
+      "name_zh": null,
+      "description_zh": "基于平头哥 TH1520 的 RISC-V 单板计算机。"
+    },
+    {
       "type": "project",
       "name": "Milvus",
       "description": "Open-source vector database for AI applications and vector search.",
@@ -1215,6 +1257,20 @@
       ],
       "name_zh": null,
       "description_zh": "MiniMax M 是由中国创立的 MiniMax 开发的语言及多模态基础模型系列，覆盖推理、编程和智能体任务。"
+    },
+    {
+      "type": "project",
+      "name": "MiniSkydive",
+      "description": "Nanjing University research implementation for interactive desktop agents.",
+      "path": "/projects/miniskydive",
+      "website": "https://github.com/MiG-NJU/MiniSkydive",
+      "repository": "https://github.com/MiG-NJU/MiniSkydive",
+      "documentation": "https://github.com/MiG-NJU/MiniSkydive#readme",
+      "topics": [
+        "ai-engineering-agents-infrastructure"
+      ],
+      "name_zh": null,
+      "description_zh": "南京大学面向交互式桌面智能体的研究实现。"
     },
     {
       "type": "project",
@@ -1624,6 +1680,20 @@
       ],
       "name_zh": null,
       "description_zh": "RT-Thread 是实时操作系统和嵌入式软件生态，提供低资源占用的内核配置，并支持物联网设备开发。"
+    },
+    {
+      "type": "project",
+      "name": "RuleGo",
+      "description": "Embeddable Go engine for executing structured rule chains.",
+      "path": "/projects/rulego",
+      "website": "https://rulego.cc/",
+      "repository": "https://github.com/rulego/rulego",
+      "documentation": "https://rulego.cc/",
+      "topics": [
+        "developer-tools-code-intelligence"
+      ],
+      "name_zh": null,
+      "description_zh": "用于执行结构化规则链的可嵌入 Go 引擎。"
     },
     {
       "type": "project",

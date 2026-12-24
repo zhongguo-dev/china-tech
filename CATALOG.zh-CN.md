@@ -2,11 +2,11 @@
 
 [English](CATALOG.md) | **简体中文**
 
-本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-18。收录仅供技术发现与信息参考，不代表认可、认证或排名。
+本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-25。收录仅供技术发现与信息参考，不代表认可、认证或排名。
 
-**144 个独立条目**，涵盖 4 个技术领域和 12 个主题。同一条目可能同时归属多个相关主题。
+**149 个独立条目**，涵盖 4 个技术领域和 12 个主题。同一条目可能同时归属多个相关主题。
 
-**按类型浏览：**[项目（105）](catalog/projects.zh-CN.md) · [AI 模型（15）](catalog/ai-models.zh-CN.md) · [企业与组织（16）](catalog/companies.zh-CN.md) · [产品与平台（8）](catalog/products.zh-CN.md)
+**按类型浏览：**[项目（109）](catalog/projects.zh-CN.md) · [AI 模型（15）](catalog/ai-models.zh-CN.md) · [企业与组织（16）](catalog/companies.zh-CN.md) · [产品与平台（9）](catalog/products.zh-CN.md)
 
 **跳转到技术领域：**
 
@@ -31,7 +31,7 @@
 - **[Xmake](https://www.zhongguo.dev/zh/projects/xmake)**（项目）：采用 Lua 项目描述的跨平台构建系统，提供原生语言包管理工具。 · [代码仓库](https://github.com/xmake-io/xmake) · [官方网站](https://xmake.io/)
 
 <a id="topic-developer-tools-code-intelligence"></a>
-### 开发工具与代码智能（8）
+### 开发工具与代码智能（9）
 
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/developer-tools-code-intelligence)
 
@@ -41,6 +41,7 @@
 - **[Baidu Comate](https://www.zhongguo.dev/zh/directory/baidu-comate)**（产品）：百度智能云的商业 AI 编码助手，通过 IDE 插件提供代码建议、生成、解释和测试辅助。 · [官方网站](https://cloud.baidu.com/doc/COMATE/index.html)
 - **[Huawei CodeArts Agent IDE](https://www.zhongguo.dev/zh/directory/huawei-codearts-agent-ide)**（产品）：华为云的商业 AI 辅助开发环境，支持编程、代码库理解和智能体驱动的开发流程。 · [官方网站](https://codearts.huaweicloud.com/download.html)
 - **[LoopForge](https://www.zhongguo.dev/zh/projects/loopforge)**（项目）：腾讯开源的自托管编码智能体工作区与可审核 SOP 自动化平台。 · [代码仓库](https://github.com/Tencent/LoopForge) · [文档](https://github.com/Tencent/LoopForge/blob/main/docs/deployment.md)
+- **[RuleGo](https://www.zhongguo.dev/zh/projects/rulego)**（项目）：用于执行结构化规则链的可嵌入 Go 引擎。 · [代码仓库](https://github.com/rulego/rulego) · [官方网站](https://rulego.cc/)
 - **[Tencent CodeBuddy](https://www.zhongguo.dev/zh/directory/tencent-codebuddy)**（产品）：腾讯云的商业 AI 编程助手，提供 IDE、插件与 CLI 工具，支持代码生成、补全、调试和智能体辅助开发。 · [官方网站](https://cloud.tencent.com/product/acc)
 - **[TMagicEditor](https://www.zhongguo.dev/zh/projects/tmagic-editor)**（项目）：TMagicEditor 是腾讯推出的可视化低代码页面编辑器，提供组件和集成工具，帮助开发者构建应用界面。 · [代码仓库](https://github.com/Tencent/tmagic-editor) · [文档](https://github.com/Tencent/tmagic-editor#readme)
 
@@ -70,7 +71,7 @@
 ## 基础设施与工程
 
 <a id="topic-backend-cloud-distributed"></a>
-### 后端、云与分布式系统（19）
+### 后端、云与分布式系统（20）
 
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/backend-cloud-distributed)
 
@@ -84,6 +85,7 @@
 - **[go-zero](https://www.zhongguo.dev/zh/projects/go-zero)**（项目）：go-zero 是用于构建高可用 Web 与 RPC 微服务的 Go 框架，提供 API 定义、代码生成及稳定性治理能力。 · [代码仓库](https://github.com/zeromicro/go-zero) · [官方网站](https://go-zero.dev/) · [文档](https://go-zero.dev/getting-started/)
 - **[Hertz](https://www.zhongguo.dev/zh/projects/hertz)**（项目）：Hertz 是字节跳动 CloudWeGo 生态中的 Go HTTP 框架，提供路由、中间件和服务端组件。 · [代码仓库](https://github.com/cloudwego/hertz) · [官方网站](https://www.cloudwego.io/) · [文档](https://www.cloudwego.io/docs/hertz/overview/)
 - **[Kitex](https://www.zhongguo.dev/zh/projects/kitex)**（项目）：Kitex 是字节跳动 CloudWeGo 中间件生态中的 Go RPC 框架，用于微服务通信与服务开发。 · [代码仓库](https://github.com/cloudwego/kitex) · [官方网站](https://www.cloudwego.io/) · [文档](https://www.cloudwego.io/docs/kitex/overview/)
+- **[Koordinator](https://www.zhongguo.dev/zh/projects/koordinator)**（项目）：面向共享集群的 Kubernetes 调度与工作负载混部项目。 · [代码仓库](https://github.com/koordinator-sh/koordinator) · [官方网站](https://koordinator.sh/) · [文档](https://koordinator.sh/docs/)
 - **[Kratos](https://www.zhongguo.dev/zh/projects/kratos)**（项目）：Kratos 是用于构建云原生微服务的 Go 框架，提供 HTTP/gRPC、服务抽象、中间件及代码生成工具。 · [代码仓库](https://github.com/go-kratos/kratos) · [官方网站](https://go-kratos.dev/) · [文档](https://go-kratos.dev/docs/intro/design/)
 - **[美团](https://www.zhongguo.dev/zh/companies/meituan)**（企业）：科技零售公司，其技术团队公开分享软件基础设施、搜索与推荐领域的工程实践。 · [官方网站](https://www.meituan.com/)
 - **[Nacos](https://www.zhongguo.dev/zh/projects/nacos)**（项目）：用于服务发现、配置管理与服务治理的开源平台。 · [代码仓库](https://github.com/alibaba/nacos) · [官方网站](https://nacos.io/en/) · [文档](https://nacos.io/en/docs/latest/overview/)
@@ -120,11 +122,12 @@
 - **[TiDB](https://www.zhongguo.dev/zh/projects/tidb)**（项目）：面向事务与分析工作负载的开源分布式 SQL 数据库。 · [代码仓库](https://github.com/pingcap/tidb) · [官方网站](https://www.pingcap.com/tidb/) · [文档](https://docs.pingcap.com/tidb/stable/)
 
 <a id="topic-devops-observability-platform"></a>
-### DevOps、可观测性与平台工程（9）
+### DevOps、可观测性与平台工程（10）
 
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/devops-observability-platform)
 
 - **[1Panel](https://www.zhongguo.dev/zh/projects/1panel)**（项目）：开源 Linux 服务器管理面板与自托管工具。 · [代码仓库](https://github.com/1Panel-dev/1Panel) · [官方网站](https://1panel.pro/) · [文档](https://1panel.pro/docs/)
+- **[Ant AI Vision](https://www.zhongguo.dev/zh/projects/ant-ai-vision)**（项目）：面向 AI 应用的可自托管观测与诊断工具。 · [代码仓库](https://github.com/antgroup/ai-vision) · [官方网站](https://antgroup.github.io/ai-vision/)
 - **[Apache SkyWalking](https://www.zhongguo.dev/zh/projects/apache-skywalking)**（项目）：面向分布式、云原生与人工智能系统的开源可观测性平台。 · [代码仓库](https://github.com/apache/skywalking) · [官方网站](https://skywalking.apache.org/) · [文档](https://skywalking.apache.org/docs/)
 - **[Chaos Mesh](https://www.zhongguo.dev/zh/projects/chaos-mesh)**（项目）：Chaos Mesh 是面向 Kubernetes 的混沌工程平台，通过受控故障注入测试分布式服务的韧性。 · [代码仓库](https://github.com/chaos-mesh/chaos-mesh) · [官方网站](https://chaos-mesh.org/) · [文档](https://chaos-mesh.org/docs/)
 - **[Dragonfly](https://www.zhongguo.dev/zh/projects/dragonfly)**（项目）：用于容器镜像及其他大型制品分发的开源点对点系统。 · [代码仓库](https://github.com/dragonflyoss/dragonfly) · [官方网站](https://d7y.io/) · [文档](https://d7y.io/docs/)
@@ -176,7 +179,7 @@
 - **[智谱](https://www.zhongguo.dev/zh/companies/z-ai)**（企业）：维护 GLM 模型系列的人工智能公司。 · [官方网站](https://z.ai/)
 
 <a id="topic-ai-engineering-agents-infrastructure"></a>
-### AI 工程、智能体与基础设施（18）
+### AI 工程、智能体与基础设施（19）
 
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/ai-engineering-agents-infrastructure)
 
@@ -191,6 +194,7 @@
 - **[LMDeploy](https://www.zhongguo.dev/zh/projects/lmdeploy)**（项目）：LMDeploy 是用于大语言模型压缩、部署和推理服务的工具链，与 InternLM 及上海人工智能实验室生态关联。 · [代码仓库](https://github.com/InternLM/lmdeploy) · [文档](https://lmdeploy.readthedocs.io/en/latest/)
 - **[Milvus](https://www.zhongguo.dev/zh/projects/milvus)**（项目）：面向人工智能应用与向量检索的开源向量数据库。 · [代码仓库](https://github.com/milvus-io/milvus) · [官方网站](https://milvus.io/) · [文档](https://milvus.io/docs)
 - **[MindSpore](https://www.zhongguo.dev/zh/projects/mindspore)**（项目）：用于模型开发、训练与部署的人工智能框架。 · [代码仓库](https://gitee.com/mindspore/mindspore) · [官方网站](https://www.mindspore.cn/en) · [文档](https://www.mindspore.cn/tutorials/en/stable/beginner/introduction.html)
+- **[MiniSkydive](https://www.zhongguo.dev/zh/projects/miniskydive)**（项目）：南京大学面向交互式桌面智能体的研究实现。 · [代码仓库](https://github.com/MiG-NJU/MiniSkydive) · [文档](https://github.com/MiG-NJU/MiniSkydive#readme)
 - **[MNN](https://www.zhongguo.dev/zh/projects/mnn)**（项目）：阿里巴巴集团的轻量级端侧机器学习推理框架。 · [代码仓库](https://github.com/alibaba/MNN) · [官方网站](https://mnn-docs.readthedocs.io/)
 - **[ModelScope](https://www.zhongguo.dev/zh/projects/modelscope)**（项目）：用于发现、训练、评估与部署人工智能模型的模型即服务库与平台。 · [代码仓库](https://github.com/modelscope/modelscope) · [官方网站](https://modelscope.cn/) · [文档](https://modelscope.cn/docs)
 - **[OpenCompass](https://www.zhongguo.dev/zh/projects/opencompass)**（项目）：OpenCompass 是面向语言模型与多模态 AI 的评测框架，可组织基准测试、数据集与可复现的评测流程。 · [代码仓库](https://github.com/open-compass/opencompass) · [文档](https://github.com/open-compass/opencompass#readme)
@@ -224,12 +228,13 @@
 ## 硬件与新兴技术
 
 <a id="topic-chips-hardware-embedded"></a>
-### 芯片、硬件与嵌入式系统（7）
+### 芯片、硬件与嵌入式系统（8）
 
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/chips-hardware-embedded)
 
 - **[ESP-IDF](https://www.zhongguo.dev/zh/projects/esp-idf)**（项目）：ESP-IDF 是乐鑫科技面向 ESP32 微控制器的官方开发框架，提供 SDK 组件、构建工具与嵌入式开发文档。 · [代码仓库](https://github.com/espressif/esp-idf) · [官方网站](https://docs.espressif.com/projects/esp-idf/en/stable/)
 - **[MaixPy](https://www.zhongguo.dev/zh/projects/maixpy)**（项目）：MaixPy 是矽速科技面向嵌入式 AI 硬件的 Python 开发环境，提供摄像头、传感器与端侧推理开发能力。 · [代码仓库](https://github.com/sipeed/MaixPy) · [文档](https://github.com/sipeed/MaixPy#readme)
+- **[Milk-V Meles](https://www.zhongguo.dev/zh/directory/milk-v-meles)**（产品）：基于平头哥 TH1520 的 RISC-V 单板计算机。 · [官方网站](https://milkv.io/meles)
 - **[MNN](https://www.zhongguo.dev/zh/projects/mnn)**（项目）：阿里巴巴集团的轻量级端侧机器学习推理框架。 · [代码仓库](https://github.com/alibaba/MNN) · [官方网站](https://mnn-docs.readthedocs.io/)
 - **[NanoKVM](https://www.zhongguo.dev/zh/projects/nanokvm)**（项目）：NanoKVM 是矽速科技开发的小型 KVM-over-IP 软硬件项目，可远程管理兼容的计算机。 · [代码仓库](https://github.com/sipeed/NanoKVM) · [文档](https://github.com/sipeed/NanoKVM#readme)
 - **[OpenHarmony](https://www.zhongguo.dev/zh/projects/openharmony)**（项目）：OpenHarmony 是由开放原子开源基金会治理的开放操作系统平台，源码和文档分布于多个仓库。 · [代码仓库](https://gitcode.com/openharmony) · [官方网站](https://www.openharmony.cn/) · [文档](https://docs.openharmony.cn/)

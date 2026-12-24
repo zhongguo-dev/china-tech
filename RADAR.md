@@ -4,12 +4,13 @@
 
 A chronological archive of published China Dev Radar editions. Each page summarizes the developments covered, preserves their original dates, and links to the official sources and the full bilingual article on Zhongguo.dev.
 
-**9 editions · 66 developments · 111 source references**
+**10 editions · 77 developments · 146 source references**
 
-**Latest:** [China Dev Radar #009 | 2026-W51](radar/2026-W51.md)
+**Latest:** [China Dev Radar #010 | 2026-W52](radar/2026-W52.md)
 
 | Week | Edition | Published | Developments | Full article |
 | --- | --- | --- | ---: | --- |
+| [2026-W52](radar/2026-W52.md) | [#010](radar/2026-W52.md) | 2026-12-25 | 11 | [Read on Zhongguo.dev](https://www.zhongguo.dev/radar/china-dev-radar-010-2026-w52) |
 | [2026-W51](radar/2026-W51.md) | [#009](radar/2026-W51.md) | 2026-12-18 | 12 | [Read on Zhongguo.dev](https://www.zhongguo.dev/radar/china-dev-radar-009-2026-w51) |
 | [2026-W50](radar/2026-W50.md) | [#008](radar/2026-W50.md) | 2026-12-13 | 10 | [Read on Zhongguo.dev](https://www.zhongguo.dev/radar/china-dev-radar-008-2026-w50) |
 | [2026-W49](radar/2026-W49.md) | [#007](radar/2026-W49.md) | 2026-12-05 | 8 | [Read on Zhongguo.dev](https://www.zhongguo.dev/radar/china-dev-radar-007-2026-w49) |
@@ -21,6 +22,10 @@ A chronological archive of published China Dev Radar editions. Each page summari
 | [2026-W43](radar/2026-W43.md) | [#001](radar/2026-W43.md) | 2026-10-24 | 5 | [Read on Zhongguo.dev](https://www.zhongguo.dev/radar/china-dev-radar-001-2026-w43) |
 
 ## Edition summaries
+
+### [China Dev Radar #010 — From Accelerator Ports to Trace Migration](radar/2026-W52.md)
+
+This week’s releases show what it takes to move inference workloads, scheduling decisions, and telemetry between systems. Alibaba’s accelerator backend reaches upstream llama.cpp, Koordinator coordinates preemption across Kubernetes schedulers, and Ant AI Vision adds a path for moving historical traces. We also cover open model checkpoints, Apache Dubbo’s Istio integration, and Linux board support. The Research Desk returns to an earlier Milvus release now that detailed upgrade notes are available.
 
 ### [China Dev Radar #009: Lakehouse Search, Build Tooling and Embedded Engineering](radar/2026-W51.md)
 

@@ -2,9 +2,9 @@
 
 **English** | [简体中文](projects.zh-CN.md)
 
-Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-18. Inclusion is for discovery, not endorsement or ranking.
+Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-25. Inclusion is for discovery, not endorsement or ranking.
 
-**105 published entries** · [Browse by topic](../CATALOG.md)
+**109 published entries** · [Browse by topic](../CATALOG.md)
 
 **Jump to:** [1](#letter-1) · [A](#letter-a) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [X](#letter-x) · [Y](#letter-y)
 
@@ -25,6 +25,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[Alibaba OpenCodeReview](https://www.zhongguo.dev/projects/alibaba-open-code-review)** (Project): Alibaba-origin hybrid code-review CLI combining deterministic checks with LLM-assisted comments. · [Source](https://github.com/alibaba/open-code-review) · [Docs](https://github.com/alibaba/open-code-review/blob/main/README.md)
 - **[Alibaba P3C](https://www.zhongguo.dev/projects/alibaba-p3c)** (Project): Alibaba P3C implements the Alibaba Java Coding Guidelines as static analysis rules and IDE tooling for Java development. · [Source](https://github.com/alibaba/p3c) · [Docs](https://github.com/alibaba/p3c/wiki)
 - **[Angel](https://www.zhongguo.dev/projects/angel-ml)** (Project): Angel is a distributed machine-learning framework and parameter-server platform with graph and large-scale model-training capabilities. · [Source](https://github.com/Angel-ML/angel) · [Website](https://angelml.ai/)
+- **[Ant AI Vision](https://www.zhongguo.dev/projects/ant-ai-vision)** (Project): Self-hostable observability and diagnostics for AI applications. · [Source](https://github.com/antgroup/ai-vision) · [Website](https://antgroup.github.io/ai-vision/)
 - **[Ant Design](https://www.zhongguo.dev/projects/ant-design)** (Project): React UI component library and design system for web applications. · [Source](https://github.com/ant-design/ant-design) · [Website](https://ant.design/) · [Docs](https://ant.design/docs/react/introduce/)
 - **[Apache APISIX](https://www.zhongguo.dev/projects/apache-apisix)** (Project): Open-source API and AI gateway for routing, traffic management, authentication, and observability. · [Source](https://github.com/apache/apisix) · [Website](https://apisix.apache.org/) · [Docs](https://apisix.apache.org/docs/)
 - **[Apache Cloudberry](https://www.zhongguo.dev/projects/apache-cloudberry)** (Project): Apache Incubator community-governed massively parallel PostgreSQL-based analytical database with Chinese-origin project history. · [Source](https://github.com/apache/cloudberry) · [Website](https://cloudberry.apache.org/) · [Docs](https://cloudberry.apache.org/docs/)
@@ -94,6 +95,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[Karmada](https://www.zhongguo.dev/projects/karmada)** (Project): Karmada orchestrates Kubernetes applications across multiple clusters and clouds without requiring application changes. · [Source](https://github.com/karmada-io/karmada) · [Website](https://karmada.io/) · [Docs](https://karmada.io/docs/)
 - **[KCL](https://www.zhongguo.dev/projects/kcl)** (Project): KCL is a declarative configuration and policy language for cloud-native systems, with constraints, schemas and reusable configuration logic. · [Source](https://github.com/kcl-lang/kcl) · [Website](https://www.kcl-lang.io/) · [Docs](https://www.kcl-lang.io/docs/user_docs/getting-started/intro)
 - **[Kitex](https://www.zhongguo.dev/projects/kitex)** (Project): Kitex is a Go RPC framework developed within ByteDance's CloudWeGo middleware ecosystem for microservice communication and service development. · [Source](https://github.com/cloudwego/kitex) · [Website](https://www.cloudwego.io/) · [Docs](https://www.cloudwego.io/docs/kitex/overview/)
+- **[Koordinator](https://www.zhongguo.dev/projects/koordinator)** (Project): Kubernetes scheduling and workload colocation for shared clusters. · [Source](https://github.com/koordinator-sh/koordinator) · [Website](https://koordinator.sh/) · [Docs](https://koordinator.sh/docs/)
 - **[Kratos](https://www.zhongguo.dev/projects/kratos)** (Project): Kratos is a Go framework for building cloud-native microservices using HTTP/gRPC, service abstractions, middleware and code-generation tools. · [Source](https://github.com/go-kratos/kratos) · [Website](https://go-kratos.dev/) · [Docs](https://go-kratos.dev/docs/intro/design/)
 - **[KubeSphere](https://www.zhongguo.dev/projects/kubesphere)** (Project): KubeSphere is a cloud-native platform for managing Kubernetes clusters, applications and enterprise platform operations. · [Source](https://github.com/kubesphere/kubesphere) · [Website](https://kubesphere.io/) · [Docs](https://kubesphere.io/docs/)
 
@@ -113,6 +115,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[MaixPy](https://www.zhongguo.dev/projects/maixpy)** (Project): MaixPy is Sipeed's Python-oriented development environment for embedded AI hardware, including camera, sensor and on-device inference workflows. · [Source](https://github.com/sipeed/MaixPy) · [Docs](https://github.com/sipeed/MaixPy#readme)
 - **[Milvus](https://www.zhongguo.dev/projects/milvus)** (Project): Open-source vector database for AI applications and vector search. · [Source](https://github.com/milvus-io/milvus) · [Website](https://milvus.io/) · [Docs](https://milvus.io/docs)
 - **[MindSpore](https://www.zhongguo.dev/projects/mindspore)** (Project): AI framework for model development, training, and deployment. · [Source](https://gitee.com/mindspore/mindspore) · [Website](https://www.mindspore.cn/en) · [Docs](https://www.mindspore.cn/tutorials/en/stable/beginner/introduction.html)
+- **[MiniSkydive](https://www.zhongguo.dev/projects/miniskydive)** (Project): Nanjing University research implementation for interactive desktop agents. · [Source](https://github.com/MiG-NJU/MiniSkydive) · [Docs](https://github.com/MiG-NJU/MiniSkydive#readme)
 - **[MMDetection3D](https://www.zhongguo.dev/projects/mmdetection3d)** (Project): MMDetection3D is an OpenMMLab toolbox for research and development of 3D object detection using camera and point-cloud datasets. · [Source](https://github.com/open-mmlab/mmdetection3d) · [Website](https://mmdetection3d.readthedocs.io/en/latest/)
 - **[MNN](https://www.zhongguo.dev/projects/mnn)** (Project): Lightweight on-device machine learning inference framework from Alibaba Group. · [Source](https://github.com/alibaba/MNN) · [Website](https://mnn-docs.readthedocs.io/)
 - **[ModelScope](https://www.zhongguo.dev/projects/modelscope)** (Project): Model-as-a-Service library and platform for discovering, training, evaluating, and deploying AI models. · [Source](https://github.com/modelscope/modelscope) · [Website](https://modelscope.cn/) · [Docs](https://modelscope.cn/docs)
@@ -159,6 +162,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[Rsbuild](https://www.zhongguo.dev/projects/rsbuild)** (Project): A build tool for web applications powered by Rspack, with a development server and framework plugins. · [Source](https://github.com/web-infra-dev/rsbuild) · [Website](https://rsbuild.rs/) · [Docs](https://rsbuild.rs/guide/start/)
 - **[Rspack](https://www.zhongguo.dev/projects/rspack)** (Project): Rust-based web bundler designed for webpack compatibility. · [Source](https://github.com/web-infra-dev/rspack) · [Website](https://rspack.dev/) · [Docs](https://rspack.dev/guide/start/introduction)
 - **[RT-Thread](https://www.zhongguo.dev/projects/rt-thread)** (Project): RT-Thread is a real-time operating system and embedded software ecosystem with low-resource kernel configurations and support for IoT devices. · [Source](https://github.com/RT-Thread/rt-thread) · [Website](https://www.rt-thread.io/)
+- **[RuleGo](https://www.zhongguo.dev/projects/rulego)** (Project): Embeddable Go engine for executing structured rule chains. · [Source](https://github.com/rulego/rulego) · [Website](https://rulego.cc/)
 
 <a id="letter-s"></a>
 ## S

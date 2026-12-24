@@ -2,11 +2,11 @@
 
 [English](products.md) | **简体中文**
 
-本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-18。收录仅供技术发现与信息参考，不代表认可、认证或排名。
+本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-25。收录仅供技术发现与信息参考，不代表认可、认证或排名。
 
-**8 个已发布条目** · [按技术主题浏览](../CATALOG.zh-CN.md)
+**9 个已发布条目** · [按技术主题浏览](../CATALOG.zh-CN.md)
 
-**字母索引：**[B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [G](#letter-g) · [H](#letter-h) · [T](#letter-t)
+**字母索引：**[B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [G](#letter-g) · [H](#letter-h) · [M](#letter-m) · [T](#letter-t)
 
 <a id="letter-b"></a>
 ## B
@@ -34,6 +34,11 @@
 ## H
 
 - **[Huawei CodeArts Agent IDE](https://www.zhongguo.dev/zh/directory/huawei-codearts-agent-ide)**（产品）：华为云的商业 AI 辅助开发环境，支持编程、代码库理解和智能体驱动的开发流程。 · [官方网站](https://codearts.huaweicloud.com/download.html)
+
+<a id="letter-m"></a>
+## M
+
+- **[Milk-V Meles](https://www.zhongguo.dev/zh/directory/milk-v-meles)**（产品）：基于平头哥 TH1520 的 RISC-V 单板计算机。 · [官方网站](https://milkv.io/meles)
 
 <a id="letter-t"></a>
 ## T
