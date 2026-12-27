@@ -2,11 +2,11 @@
 
 [English](CATALOG.md) | **简体中文**
 
-本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-25。收录仅供技术发现与信息参考，不代表认可、认证或排名。
+本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-27。收录仅供技术发现与信息参考，不代表认可、认证或排名。
 
-**149 个独立条目**，涵盖 4 个技术领域和 12 个主题。同一条目可能同时归属多个相关主题。
+**167 个独立条目**，涵盖 4 个技术领域和 12 个主题。同一条目可能同时归属多个相关主题。
 
-**按类型浏览：**[项目（109）](catalog/projects.zh-CN.md) · [AI 模型（15）](catalog/ai-models.zh-CN.md) · [企业与组织（16）](catalog/companies.zh-CN.md) · [产品与平台（9）](catalog/products.zh-CN.md)
+**按类型浏览：**[项目（123）](catalog/projects.zh-CN.md) · [AI 模型系列（16）](catalog/ai-models.zh-CN.md) · [企业（16）](catalog/companies.zh-CN.md) · [产品与平台（12）](catalog/products.zh-CN.md)
 
 **跳转到技术领域：**
 
@@ -14,7 +14,6 @@
 - [基础设施与工程](#area-infrastructure-engineering)
 - [人工智能与数据](#area-artificial-intelligence-data)
 - [硬件与新兴技术](#area-hardware-emerging-technologies)
-- [待分配主题（0）](#awaiting-topic-assignment)
 
 <a id="area-development-programming"></a>
 ## 开发与编程
@@ -46,7 +45,7 @@
 - **[TMagicEditor](https://www.zhongguo.dev/zh/projects/tmagic-editor)**（项目）：TMagicEditor 是腾讯推出的可视化低代码页面编辑器，提供组件和集成工具，帮助开发者构建应用界面。 · [代码仓库](https://github.com/Tencent/tmagic-editor) · [文档](https://github.com/Tencent/tmagic-editor#readme)
 
 <a id="topic-web-frontend-applications"></a>
-### Web、前端与应用开发（16）
+### Web、前端与应用开发（18）
 
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/web-frontend-applications)
 
@@ -54,12 +53,14 @@
 - **[Ant Design](https://www.zhongguo.dev/zh/projects/ant-design)**（项目）：面向 Web 应用的 React UI 组件库与设计系统。 · [代码仓库](https://github.com/ant-design/ant-design) · [官方网站](https://ant.design/) · [文档](https://ant.design/docs/react/introduce/)
 - **[蚂蚁集团](https://www.zhongguo.dev/zh/companies/ant-group)**（企业）：与 OceanBase 和 Ant Design 相关的科技公司。 · [官方网站](https://www.antgroup.com/)
 - **[字节跳动](https://www.zhongguo.dev/zh/companies/bytedance)**（企业）：开发 Seed 模型系列，并通过 Web Infra 团队支持 Rspack 的科技公司。 · [官方网站](https://www.bytedance.com/)
+- **[Cordys CRM](https://www.zhongguo.dev/zh/projects/cordys-crm)**（项目）：可私有化部署的客户关系管理系统，提供业务应用集成接口。 · [代码仓库](https://github.com/1Panel-dev/CordysCRM)
+- **[Dimina](https://www.zhongguo.dev/zh/projects/dimina)**（项目）：滴滴推出的跨端小程序框架，支持移动应用、网页和桌面客户端。 · [代码仓库](https://github.com/didi/dimina) · [文档](https://didi.github.io/dimina/)
 - **[Lynx](https://www.zhongguo.dev/zh/projects/lynx-ui)**（项目）：Lynx 是源于字节跳动工程团队的跨平台 UI 框架，将 Web 风格开发方式与原生界面渲染结合。 · [代码仓库](https://github.com/lynx-family/lynx) · [官方网站](https://lynxjs.org/)
 - **[Modern.js](https://www.zhongguo.dev/zh/projects/modernjs)**（项目）：Modern.js 是字节跳动 Web Infra 工程生态中的 React 应用框架与工具链。 · [代码仓库](https://github.com/web-infra-dev/modern.js) · [官方网站](https://modernjs.dev/)
 - **[ModStart](https://www.zhongguo.dev/zh/projects/modstart)**（项目）：源自西安的 Laravel 模块化应用开发框架。 · [官方网站](https://modstart.com/)
 - **[NocoBase](https://www.zhongguo.dev/zh/projects/nocobase)**（项目）：可扩展的 AI 辅助无代码平台，用于业务数据、工作流及内部应用。 · [代码仓库](https://github.com/nocobase/nocobase) · [官方网站](https://www.nocobase.com/) · [文档](https://docs.nocobase.com/)
 - **[Rsbuild](https://www.zhongguo.dev/zh/projects/rsbuild)**（项目）：基于 Rspack 的 Web 应用构建工具，提供开发服务器与框架插件。 · [代码仓库](https://github.com/web-infra-dev/rsbuild) · [官方网站](https://rsbuild.rs/) · [文档](https://rsbuild.rs/guide/start/)
-- **[Rspack](https://www.zhongguo.dev/zh/projects/rspack)**（项目）：以 Rust 构建并面向 webpack 兼容性的 Web 打包工具。 · [代码仓库](https://github.com/web-infra-dev/rspack) · [官方网站](https://rspack.dev/) · [文档](https://rspack.dev/guide/start/introduction)
+- **[Rspack](https://www.zhongguo.dev/zh/projects/rspack)**（项目）：以 Rust 构建并面向 webpack 兼容性的 Web 打包工具。 · [代码仓库](https://github.com/web-infra-dev/rspack) · [官方网站](https://rspack.rs/) · [文档](https://rspack.rs/guide/start/introduction)
 - **[Semi Design](https://www.zhongguo.dev/zh/projects/semi-design)**（项目）：Semi Design 是由抖音前端社区维护的 React 组件库与设计体系，提供界面组件和设计指南。 · [代码仓库](https://github.com/DouyinFE/semi-design) · [官方网站](https://semi.design/en-US/) · [文档](https://semi.design/en-US/start/introduction)
 - **[Taro](https://www.zhongguo.dev/zh/projects/taro)**（项目）：Taro 是源自京东小程序生态的跨端应用框架，支持使用 React 或 Vue 构建面向多个小程序与 Web 平台的应用。 · [代码仓库](https://github.com/NervJS/taro) · [官方网站](https://taro-docs.jd.com/)
 - **[TDesign](https://www.zhongguo.dev/zh/projects/tdesign)**（项目）：TDesign 是腾讯的设计体系和 UI 组件库，覆盖 React、Vue、移动端及小程序应用。 · [代码仓库](https://github.com/Tencent/tdesign) · [官方网站](https://tdesign.tencent.com/)
@@ -71,21 +72,23 @@
 ## 基础设施与工程
 
 <a id="topic-backend-cloud-distributed"></a>
-### 后端、云与分布式系统（20）
+### 后端、云与分布式系统（22）
 
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/backend-cloud-distributed)
 
 - **[1Panel](https://www.zhongguo.dev/zh/projects/1panel)**（项目）：开源 Linux 服务器管理面板与自托管工具。 · [代码仓库](https://github.com/1Panel-dev/1Panel) · [官方网站](https://1panel.pro/) · [文档](https://1panel.pro/docs/)
 - **[阿里云](https://www.zhongguo.dev/zh/companies/alibaba-cloud)**（企业）：阿里巴巴集团旗下与 Qwen 和 ModelScope 相关的云计算与人工智能业务。 · [官方网站](https://www.alibabacloud.com/)
 - **[Apache APISIX](https://www.zhongguo.dev/zh/projects/apache-apisix)**（项目）：用于路由、流量管理、认证与可观测性的开源 API 与 AI 网关。 · [代码仓库](https://github.com/apache/apisix) · [官方网站](https://apisix.apache.org/) · [文档](https://apisix.apache.org/docs/)
+- **[Apache bRPC](https://www.zhongguo.dev/zh/projects/apache-brpc)**（项目）：用于构建支持多种协议的 RPC 客户端和服务端的 C++ 框架。 · [代码仓库](https://github.com/apache/brpc) · [官方网站](https://brpc.apache.org/) · [文档](https://brpc.apache.org/zh/docs/benchmark/)
 - **[Apache Dubbo](https://www.zhongguo.dev/zh/projects/apache-dubbo)**（项目）：具备服务发现与治理能力的开源 RPC 与微服务框架。 · [代码仓库](https://github.com/apache/dubbo) · [官方网站](https://dubbo.apache.org/en/) · [文档](https://dubbo.apache.org/en/overview/home/)
 - **[Apache RocketMQ](https://www.zhongguo.dev/zh/projects/apache-rocketmq)**（项目）：面向分布式系统的开源消息与事件流平台。 · [代码仓库](https://github.com/apache/rocketmq) · [官方网站](https://rocketmq.apache.org/) · [文档](https://rocketmq.apache.org/docs/)
 - **[Apache Seata](https://www.zhongguo.dev/zh/projects/apache-seata)**（项目）：面向微服务架构的开源分布式事务解决方案。 · [代码仓库](https://github.com/apache/incubator-seata) · [官方网站](https://seata.apache.org/) · [文档](https://seata.apache.org/docs/user/quickstart/)
+- **[BFE](https://www.zhongguo.dev/zh/projects/bfe)**（项目）：使用 Go 编写的七层负载均衡器，用于分发应用流量。 · [代码仓库](https://github.com/bfenetworks/bfe) · [官方网站](https://www.bfe-networks.net/)
 - **[deepin](https://www.zhongguo.dev/zh/projects/deepin)**（项目）：面向桌面环境、内核和硬件适配的 Linux 发行版。 · [代码仓库](https://github.com/deepin-community/kernel) · [官方网站](https://www.deepin.org/) · [文档](https://wiki.deepin.org/)
 - **[go-zero](https://www.zhongguo.dev/zh/projects/go-zero)**（项目）：go-zero 是用于构建高可用 Web 与 RPC 微服务的 Go 框架，提供 API 定义、代码生成及稳定性治理能力。 · [代码仓库](https://github.com/zeromicro/go-zero) · [官方网站](https://go-zero.dev/) · [文档](https://go-zero.dev/getting-started/)
 - **[Hertz](https://www.zhongguo.dev/zh/projects/hertz)**（项目）：Hertz 是字节跳动 CloudWeGo 生态中的 Go HTTP 框架，提供路由、中间件和服务端组件。 · [代码仓库](https://github.com/cloudwego/hertz) · [官方网站](https://www.cloudwego.io/) · [文档](https://www.cloudwego.io/docs/hertz/overview/)
 - **[Kitex](https://www.zhongguo.dev/zh/projects/kitex)**（项目）：Kitex 是字节跳动 CloudWeGo 中间件生态中的 Go RPC 框架，用于微服务通信与服务开发。 · [代码仓库](https://github.com/cloudwego/kitex) · [官方网站](https://www.cloudwego.io/) · [文档](https://www.cloudwego.io/docs/kitex/overview/)
-- **[Koordinator](https://www.zhongguo.dev/zh/projects/koordinator)**（项目）：面向共享集群的 Kubernetes 调度与工作负载混部项目。 · [代码仓库](https://github.com/koordinator-sh/koordinator) · [官方网站](https://koordinator.sh/) · [文档](https://koordinator.sh/docs/)
+- **[Koordinator](https://www.zhongguo.dev/zh/projects/koordinator)**（项目）：面向共享集群的 Kubernetes 调度与工作负载混部项目。 · [代码仓库](https://github.com/koordinator-sh/koordinator) · [官方网站](https://koordinator.sh/) · [文档](https://koordinator.sh/docs)
 - **[Kratos](https://www.zhongguo.dev/zh/projects/kratos)**（项目）：Kratos 是用于构建云原生微服务的 Go 框架，提供 HTTP/gRPC、服务抽象、中间件及代码生成工具。 · [代码仓库](https://github.com/go-kratos/kratos) · [官方网站](https://go-kratos.dev/) · [文档](https://go-kratos.dev/docs/intro/design/)
 - **[美团](https://www.zhongguo.dev/zh/companies/meituan)**（企业）：科技零售公司，其技术团队公开分享软件基础设施、搜索与推荐领域的工程实践。 · [官方网站](https://www.meituan.com/)
 - **[Nacos](https://www.zhongguo.dev/zh/projects/nacos)**（项目）：用于服务发现、配置管理与服务治理的开源平台。 · [代码仓库](https://github.com/alibaba/nacos) · [官方网站](https://nacos.io/en/) · [文档](https://nacos.io/en/docs/latest/overview/)
@@ -122,7 +125,7 @@
 - **[TiDB](https://www.zhongguo.dev/zh/projects/tidb)**（项目）：面向事务与分析工作负载的开源分布式 SQL 数据库。 · [代码仓库](https://github.com/pingcap/tidb) · [官方网站](https://www.pingcap.com/tidb/) · [文档](https://docs.pingcap.com/tidb/stable/)
 
 <a id="topic-devops-observability-platform"></a>
-### DevOps、可观测性与平台工程（10）
+### DevOps、可观测性与平台工程（11）
 
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/devops-observability-platform)
 
@@ -135,16 +138,18 @@
 - **[Karmada](https://www.zhongguo.dev/zh/projects/karmada)**（项目）：Karmada 可跨多个 Kubernetes 集群与云环境编排应用，无须修改应用本身。 · [代码仓库](https://github.com/karmada-io/karmada) · [官方网站](https://karmada.io/) · [文档](https://karmada.io/docs/)
 - **[KubeSphere](https://www.zhongguo.dev/zh/projects/kubesphere)**（项目）：KubeSphere 是面向 Kubernetes 集群、应用及企业平台运维的云原生管理平台。 · [代码仓库](https://github.com/kubesphere/kubesphere) · [官方网站](https://kubesphere.io/) · [文档](https://kubesphere.io/docs/)
 - **[LoongCollector](https://www.zhongguo.dev/zh/projects/loongcollector)**（项目）：LoongCollector 是源于阿里巴巴的可观测性数据采集器，支持日志、指标与分布式追踪数据的采集。 · [代码仓库](https://github.com/alibaba/loongcollector) · [文档](https://github.com/alibaba/loongcollector#readme)
+- **[Nightingale](https://www.zhongguo.dev/zh/projects/nightingale)**（项目）：支持自托管的告警系统，可接入指标、日志和数据库。 · [代码仓库](https://github.com/ccfos/nightingale) · [官方网站](https://n9e.io/)
 - **[OpenKruise](https://www.zhongguo.dev/zh/projects/openkruise)**（项目）：OpenKruise 通过扩展 Kubernetes 工作负载控制器支持应用部署、发布和生命周期管理。 · [代码仓库](https://github.com/openkruise/kruise) · [官方网站](https://openkruise.io/) · [文档](https://openkruise.io/docs)
 
 <a id="topic-security-identity-privacy"></a>
-### 安全、身份与隐私（4）
+### 安全、身份与隐私（5）
 
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/security-identity-privacy)
 
 - **[Chaitin xray](https://www.zhongguo.dev/zh/directory/chaitin-xray)**（产品）：xray 是长亭科技发布的闭源 Web 安全评估与漏洞扫描工具。 · [官方网站](https://docs.xray.cool/)
 - **[OpenRASP](https://www.zhongguo.dev/zh/projects/openrasp)**（项目）：OpenRASP 是源自百度的运行时应用自我保护框架，用于检测和阻断部分 Web 应用攻击。 · [代码仓库](https://github.com/baidu/openrasp) · [文档](https://github.com/baidu/openrasp#readme)
 - **[SafeLine](https://www.zhongguo.dev/zh/projects/safeline)**（项目）：SafeLine（雷池）是长亭科技开发的自托管 Web 应用防火墙，通过反向代理保护 Web 服务免受常见攻击。 · [代码仓库](https://github.com/chaitin/SafeLine) · [文档](https://github.com/chaitin/SafeLine#readme)
+- **[Tongsuo](https://www.zhongguo.dev/zh/projects/tongsuo)**（项目）：为应用提供安全通信协议支持的密码库。 · [代码仓库](https://github.com/Tongsuo-Project/Tongsuo) · [官方网站](https://www.tongsuo.net/)
 - **[Yaklang](https://www.zhongguo.dev/zh/projects/yaklang)**（项目）：Yaklang 是面向网络安全测试、脚本编写和自动化的编程语言与工具生态。 · [代码仓库](https://github.com/yaklang/yaklang) · [官方网站](https://yaklang.io/)
 
 <a id="area-artificial-intelligence-data"></a>
@@ -156,42 +161,46 @@
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/ai-models-open-ecosystems)
 
 - **[阿里云](https://www.zhongguo.dev/zh/companies/alibaba-cloud)**（企业）：阿里巴巴集团旗下与 Qwen 和 ModelScope 相关的云计算与人工智能业务。 · [官方网站](https://www.alibabacloud.com/)
-- **[Baichuan 2](https://www.zhongguo.dev/zh/ai/baichuan2)**（AI 模型）：百川 2（Baichuan 2）是中国人工智能企业百川智能于 2023 年发布的 7B 与 13B 语言模型系列，具有重要的历史意义。 · [官方网站](https://github.com/baichuan-inc/Baichuan2) · [文档](https://github.com/baichuan-inc/Baichuan2/blob/main/README_EN.md)
+- **[Baichuan 2](https://www.zhongguo.dev/zh/ai/baichuan2)**（AI 模型系列）：百川 2（Baichuan 2）是中国人工智能企业百川智能于 2023 年发布的 7B 与 13B 语言模型系列，具有重要的历史意义。 · [官方网站](https://github.com/baichuan-inc/Baichuan2) · [文档](https://github.com/baichuan-inc/Baichuan2/blob/main/README_EN.md)
 - **[字节跳动](https://www.zhongguo.dev/zh/companies/bytedance)**（企业）：开发 Seed 模型系列，并通过 Web Infra 团队支持 Rspack 的科技公司。 · [官方网站](https://www.bytedance.com/)
 - **[中国电信人工智能科技](https://www.zhongguo.dev/zh/companies/china-telecom-ai-technology)**（企业）：中国电信旗下星辰模型研发团队。 · [官方网站](https://www.teleai.com.cn/)
-- **[DeepSeek](https://www.zhongguo.dev/zh/ai/deepseek)**（AI 模型）：面向推理与通用 AI 任务的模型系列。 · [官方网站](https://www.deepseek.com/) · [文档](https://api-docs.deepseek.com/)
+- **[DeepSeek](https://www.zhongguo.dev/zh/ai/deepseek)**（AI 模型系列）：面向推理与通用 AI 任务的模型系列。 · [官方网站](https://www.deepseek.com/) · [文档](https://api-docs.deepseek.com/)
 - **[深度求索](https://www.zhongguo.dev/zh/companies/deepseek)**（企业）：开发 DeepSeek 模型系列的公司。 · [官方网站](https://www.deepseek.com/)
-- **[GLM](https://www.zhongguo.dev/zh/ai/glm)**（AI 模型）：由智谱维护，面向语言、推理、编程与多模态任务的模型系列。 · [官方网站](https://z.ai/) · [文档](https://docs.z.ai/)
-- **[Hunyuan](https://www.zhongguo.dev/zh/ai/hunyuan)**（AI 模型）：通过腾讯云开发者服务提供的腾讯混元模型系列。 · [官方网站](https://hunyuan.tencent.com/) · [文档](https://cloud.tencent.com/document/product/1729)
-- **[InternLM](https://www.zhongguo.dev/zh/ai/internlm)**（AI 模型）：InternLM（书生·浦语）是由上海人工智能实验室开发的多语言模型系列，包括 InternLM、InternLM2、InternLM2.5 与 InternLM3。 · [官方网站](https://github.com/InternLM/InternLM) · [文档](https://internlm.readthedocs.io/)
-- **[Kimi](https://www.zhongguo.dev/zh/ai/kimi)**（AI 模型）：由月之暗面开发，并通过 Kimi 产品与开发者 API 提供的模型系列。 · [官方网站](https://www.kimi.com/) · [文档](https://www.kimi.com/en/help/kimi-api/api-overview)
-- **[LongCat](https://www.zhongguo.dev/zh/ai/longcat)**（AI 模型）：美团开发的语言与多模态模型系列，面向开发者及智能体任务。 · [官方网站](https://longcat.ai/) · [文档](https://longcat.ai/blog/longcat-2.5/)
-- **[MiniCPM](https://www.zhongguo.dev/zh/ai/minicpm)**（AI 模型）：MiniCPM 是由面壁智能与中国高校研究团队共同开发的小参数语言及多模态模型系列，面向高效与端侧应用。 · [官方网站](https://modelbest.cn/en) · [文档](https://github.com/OpenBMB/MiniCPM)
-- **[MiniMax M Series](https://www.zhongguo.dev/zh/ai/minimax-m)**（AI 模型）：MiniMax M 是由中国创立的 MiniMax 开发的语言及多模态基础模型系列，覆盖推理、编程和智能体任务。 · [官方网站](https://www.minimax.io/) · [文档](https://www.minimax.io/blog/minimax-m3)
+- **[GLM](https://www.zhongguo.dev/zh/ai/glm)**（AI 模型系列）：由智谱维护，面向语言、推理、编程与多模态任务的模型系列。 · [官方网站](https://z.ai/) · [文档](https://docs.z.ai/)
+- **[Hunyuan](https://www.zhongguo.dev/zh/ai/hunyuan)**（AI 模型系列）：通过腾讯云开发者服务提供的腾讯混元模型系列。 · [官方网站](https://hunyuan.tencent.com/) · [文档](https://cloud.tencent.com/document/product/1729)
+- **[InternLM](https://www.zhongguo.dev/zh/ai/internlm)**（AI 模型系列）：InternLM（书生·浦语）是由上海人工智能实验室开发的多语言模型系列，包括 InternLM、InternLM2、InternLM2.5 与 InternLM3。 · [官方网站](https://github.com/InternLM/InternLM) · [文档](https://internlm.readthedocs.io/)
+- **[Kimi](https://www.zhongguo.dev/zh/ai/kimi)**（AI 模型系列）：由月之暗面开发，并通过 Kimi 产品与开发者 API 提供的模型系列。 · [官方网站](https://www.kimi.com/) · [文档](https://www.kimi.com/en/help/kimi-api/api-overview)
+- **[LongCat](https://www.zhongguo.dev/zh/ai/longcat)**（AI 模型系列）：美团开发的语言与多模态模型系列，面向开发者及智能体任务。 · [官方网站](https://longcat.ai/) · [文档](https://longcat.ai/blog/longcat-2.5/)
+- **[MiniCPM](https://www.zhongguo.dev/zh/ai/minicpm)**（AI 模型系列）：MiniCPM 是由面壁智能与中国高校研究团队共同开发的小参数语言及多模态模型系列，面向高效与端侧应用。 · [官方网站](https://modelbest.cn/en) · [文档](https://github.com/OpenBMB/MiniCPM)
+- **[MiniMax M Series](https://www.zhongguo.dev/zh/ai/minimax-m)**（AI 模型系列）：MiniMax M 是由中国创立的 MiniMax 开发的语言及多模态基础模型系列，覆盖推理、编程和智能体任务。 · [官方网站](https://www.minimax.io/) · [文档](https://www.minimax.io/blog/minimax-m3)
 - **[ModelScope](https://www.zhongguo.dev/zh/projects/modelscope)**（项目）：用于发现、训练、评估与部署人工智能模型的模型即服务库与平台。 · [代码仓库](https://github.com/modelscope/modelscope) · [官方网站](https://modelscope.cn/) · [文档](https://modelscope.cn/docs)
 - **[月之暗面](https://www.zhongguo.dev/zh/companies/moonshot-ai)**（企业）：开发 Kimi 的人工智能公司。 · [官方网站](https://www.moonshot.cn/)
-- **[Qwen](https://www.zhongguo.dev/zh/ai/qwen)**（AI 模型）：覆盖语言、多模态、编程与推理任务的通用模型系列。 · [官方网站](https://qwen.ai/) · [文档](https://qwen.readthedocs.io/en/latest/)
-- **[Seed](https://www.zhongguo.dev/zh/ai/seed)**（AI 模型）：字节跳动的基础模型系列，覆盖语言、多模态、编程等人工智能任务。 · [官方网站](https://seed.bytedance.com/) · [文档](https://seed.bytedance.com/en/seed_model_portfolio)
+- **[Qwen](https://www.zhongguo.dev/zh/ai/qwen)**（AI 模型系列）：覆盖语言、多模态、编程与推理任务的通用模型系列。 · [官方网站](https://qwen.ai/) · [文档](https://qwen.readthedocs.io/en/latest/)
+- **[Seed](https://www.zhongguo.dev/zh/ai/seed)**（AI 模型系列）：字节跳动的基础模型系列，覆盖语言、多模态、编程等人工智能任务。 · [官方网站](https://seed.bytedance.com/) · [文档](https://seed.bytedance.com/en/seed_model_portfolio)
 - **[腾讯](https://www.zhongguo.dev/zh/companies/tencent)**（企业）：开发混元模型系列的科技公司。 · [官方网站](https://www.tencent.com/)
-- **[Unlimited-SVG](https://www.zhongguo.dev/zh/ai/unlimited-svg)**（AI 模型）：百度面向结构化可编辑矢量图形的多模态模型。 · [官方网站](https://github.com/baidu/Unlimited-SVG)
-- **[Xing](https://www.zhongguo.dev/zh/ai/xing)**（AI 模型）：中国电信稀疏混合专家模型系列，涉及昇腾与 MindSpore 工程实践。 · [官方网站](https://github.com/XingChen-AGI/Xing4.1-Preview)
-- **[Yi (01.AI)](https://www.zhongguo.dev/zh/ai/yi)**（AI 模型）：Yi 是零一万物发布的语言模型系列，在中国开放权重大模型发展过程中具有历史影响力。 · [官方网站](https://01.ai/) · [文档](https://platform.01.ai/docs)
+- **[Unlimited-SVG](https://www.zhongguo.dev/zh/ai/unlimited-svg)**（AI 模型系列）：百度面向结构化可编辑矢量图形的多模态模型。 · [官方网站](https://github.com/baidu/Unlimited-SVG)
+- **[Xing](https://www.zhongguo.dev/zh/ai/xing)**（AI 模型系列）：中国电信稀疏混合专家模型系列，涉及昇腾与 MindSpore 工程实践。 · [官方网站](https://github.com/XingChen-AGI/Xing4.1-Preview)
+- **[Yi (01.AI)](https://www.zhongguo.dev/zh/ai/yi)**（AI 模型系列）：Yi 是零一万物发布的语言模型系列，在中国开放权重大模型发展过程中具有历史影响力。 · [官方网站](https://01.ai/) · [文档](https://platform.01.ai/docs)
 - **[智谱](https://www.zhongguo.dev/zh/companies/z-ai)**（企业）：维护 GLM 模型系列的人工智能公司。 · [官方网站](https://z.ai/)
 
 <a id="topic-ai-engineering-agents-infrastructure"></a>
-### AI 工程、智能体与基础设施（19）
+### AI 工程、智能体与基础设施（23）
 
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/ai-engineering-agents-infrastructure)
 
 - **[阿里云](https://www.zhongguo.dev/zh/companies/alibaba-cloud)**（企业）：阿里巴巴集团旗下与 Qwen 和 ModelScope 相关的云计算与人工智能业务。 · [官方网站](https://www.alibabacloud.com/)
 - **[阿里巴巴集团](https://www.zhongguo.dev/zh/companies/alibaba-group)**（企业）：涵盖商业、云服务与开发者工程项目的科技集团。 · [官方网站](https://www.alibabagroup.com/)
 - **[Atrex Kernel Agent](https://www.zhongguo.dev/zh/projects/atrex-kernel-agent)**（项目）：面向 GPU 内核优化的智能体，支持监督式工作流程。 · [官方网站](https://arxiv.org/abs/2607.14541)
+- **[DeepSeek API](https://www.zhongguo.dev/zh/directory/deepseek-api)**（产品）：深度求索提供的模型推理与网络搜索接口。 · [官方网站](https://api-docs.deepseek.com/)
 - **[DiffSynth-Studio](https://www.zhongguo.dev/zh/projects/diffsynth-studio)**（项目）：ModelScope 社区的扩散模型推理与生成工具。 · [代码仓库](https://github.com/modelscope/DiffSynth-Studio) · [文档](https://diffsynth-studio-doc.readthedocs.io/en/latest/)
 - **[Dragonfly](https://www.zhongguo.dev/zh/projects/dragonfly)**（项目）：用于容器镜像及其他大型制品分发的开源点对点系统。 · [代码仓库](https://github.com/dragonflyoss/dragonfly) · [官方网站](https://d7y.io/) · [文档](https://d7y.io/docs/)
+- **[Engram](https://www.zhongguo.dev/zh/projects/engram)**（项目）：面向语言模型的条件记忆模块研究原型。 · [代码仓库](https://github.com/deepseek-ai/Engram)
 - **[FastGPT](https://www.zhongguo.dev/zh/projects/fastgpt)**（项目）：FastGPT 是面向知识库与智能体应用的平台，提供检索、工作流编排及 API 集成。 · [代码仓库](https://github.com/labring/FastGPT) · [官方网站](https://fastgpt.cn/) · [文档](https://doc.fastgpt.cn/)
+- **[FlagScale](https://www.zhongguo.dev/zh/projects/flagscale)**（项目）：用于在不同硬件后端配置大模型训练与推理的工具集。 · [代码仓库](https://github.com/flagos-ai/FlagScale)
 - **[Langchain-Chatchat](https://www.zhongguo.dev/zh/projects/langchain-chatchat)**（项目）：Langchain-Chatchat 是源于中文开发者社区的 RAG 与智能体应用框架，2023 年以 Langchain-ChatGLM 项目起步。 · [代码仓库](https://github.com/chatchat-space/Langchain-Chatchat) · [文档](https://github.com/chatchat-space/Langchain-Chatchat/blob/master/README_en.md)
 - **[Lingji OS (灵玑OS)](https://www.zhongguo.dev/zh/projects/lingji-os)**（项目）：面向软件技能调用、共享记忆及权限管理的智能体基础设施框架；完整源码及许可尚未核实。 · [官方网站](https://tlaic.ac.cn/research/d3917488-adf7-4699-9d23-107e89ecc487)
 - **[LMDeploy](https://www.zhongguo.dev/zh/projects/lmdeploy)**（项目）：LMDeploy 是用于大语言模型压缩、部署和推理服务的工具链，与 InternLM 及上海人工智能实验室生态关联。 · [代码仓库](https://github.com/InternLM/lmdeploy) · [文档](https://lmdeploy.readthedocs.io/en/latest/)
+- **[MaxKB](https://www.zhongguo.dev/zh/projects/maxkb)**（项目）：用于构建智能体的平台，支持从文档库检索信息和调用工具。 · [代码仓库](https://github.com/1Panel-dev/MaxKB)
 - **[Milvus](https://www.zhongguo.dev/zh/projects/milvus)**（项目）：面向人工智能应用与向量检索的开源向量数据库。 · [代码仓库](https://github.com/milvus-io/milvus) · [官方网站](https://milvus.io/) · [文档](https://milvus.io/docs)
 - **[MindSpore](https://www.zhongguo.dev/zh/projects/mindspore)**（项目）：用于模型开发、训练与部署的人工智能框架。 · [代码仓库](https://gitee.com/mindspore/mindspore) · [官方网站](https://www.mindspore.cn/en) · [文档](https://www.mindspore.cn/tutorials/en/stable/beginner/introduction.html)
 - **[MiniSkydive](https://www.zhongguo.dev/zh/projects/miniskydive)**（项目）：南京大学面向交互式桌面智能体的研究实现。 · [代码仓库](https://github.com/MiG-NJU/MiniSkydive) · [文档](https://github.com/MiG-NJU/MiniSkydive#readme)
@@ -204,7 +213,7 @@
 - **[XXL-AI](https://www.zhongguo.dev/zh/projects/xxl-ai)**（项目）：XXL 社区的智能体执行框架与会话编排工具。 · [代码仓库](https://github.com/xuxueli/xxl-ai) · [官方网站](https://www.xuxueli.com/xxl-ai/)
 
 <a id="topic-data-analytics-machine-learning"></a>
-### 数据工程、分析与机器学习（15）
+### 数据工程、分析与机器学习（16）
 
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/data-analytics-machine-learning)
 
@@ -218,6 +227,7 @@
 - **[Apache SeaTunnel](https://www.zhongguo.dev/zh/projects/apache-seatunnel)**（项目）：Apache SeaTunnel 是面向大规模数据采集、同步与转换的分布式数据集成框架。 · [代码仓库](https://github.com/apache/seatunnel) · [官方网站](https://seatunnel.apache.org/) · [文档](https://seatunnel.apache.org/docs/)
 - **[Apache StreamPark](https://www.zhongguo.dev/zh/projects/apache-streampark)**（项目）：Apache StreamPark 是面向 Flink 与 Spark 流处理应用的开发框架与运行管理平台。 · [代码仓库](https://github.com/apache/streampark) · [官方网站](https://streampark.apache.org/) · [文档](https://streampark.apache.org/docs/get-started/introduction/)
 - **[百度](https://www.zhongguo.dev/zh/companies/baidu)**（企业）：与 PaddlePaddle 和 Apollo 相关的科技公司。 · [官方网站](https://www.baidu.com/)
+- **[DataEase](https://www.zhongguo.dev/zh/projects/dataease)**（项目）：连接多种数据源并制作图表和仪表板的商业智能软件。 · [代码仓库](https://github.com/dataease/dataease)
 - **[FATE](https://www.zhongguo.dev/zh/projects/fate)**（项目）：FATE 是联邦学习框架，可在不集中各方原始训练数据的情况下开展跨组织协作建模。 · [代码仓库](https://github.com/FederatedAI/FATE) · [文档](https://fate.readthedocs.io/en/latest/)
 - **[华为](https://www.zhongguo.dev/zh/companies/huawei)**（企业）：与 MindSpore 相关，并是 openGauss 起源方的科技公司。 · [官方网站](https://www.huawei.com/)
 - **[MindSpore](https://www.zhongguo.dev/zh/projects/mindspore)**（项目）：用于模型开发、训练与部署的人工智能框架。 · [代码仓库](https://gitee.com/mindspore/mindspore) · [官方网站](https://www.mindspore.cn/en) · [文档](https://www.mindspore.cn/tutorials/en/stable/beginner/introduction.html)
@@ -228,40 +238,42 @@
 ## 硬件与新兴技术
 
 <a id="topic-chips-hardware-embedded"></a>
-### 芯片、硬件与嵌入式系统（8）
+### 芯片、硬件与嵌入式系统（11）
 
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/chips-hardware-embedded)
 
 - **[ESP-IDF](https://www.zhongguo.dev/zh/projects/esp-idf)**（项目）：ESP-IDF 是乐鑫科技面向 ESP32 微控制器的官方开发框架，提供 SDK 组件、构建工具与嵌入式开发文档。 · [代码仓库](https://github.com/espressif/esp-idf) · [官方网站](https://docs.espressif.com/projects/esp-idf/en/stable/)
+- **[ESP-SR](https://www.zhongguo.dev/zh/projects/esp-sr)**（项目）：乐鑫面向嵌入式设备的语音处理框架。 · [代码仓库](https://github.com/espressif/esp-sr) · [文档](https://components.espressif.com/components/espressif/esp-sr)
 - **[MaixPy](https://www.zhongguo.dev/zh/projects/maixpy)**（项目）：MaixPy 是矽速科技面向嵌入式 AI 硬件的 Python 开发环境，提供摄像头、传感器与端侧推理开发能力。 · [代码仓库](https://github.com/sipeed/MaixPy) · [文档](https://github.com/sipeed/MaixPy#readme)
 - **[Milk-V Meles](https://www.zhongguo.dev/zh/directory/milk-v-meles)**（产品）：基于平头哥 TH1520 的 RISC-V 单板计算机。 · [官方网站](https://milkv.io/meles)
 - **[MNN](https://www.zhongguo.dev/zh/projects/mnn)**（项目）：阿里巴巴集团的轻量级端侧机器学习推理框架。 · [代码仓库](https://github.com/alibaba/MNN) · [官方网站](https://mnn-docs.readthedocs.io/)
 - **[NanoKVM](https://www.zhongguo.dev/zh/projects/nanokvm)**（项目）：NanoKVM 是矽速科技开发的小型 KVM-over-IP 软硬件项目，可远程管理兼容的计算机。 · [代码仓库](https://github.com/sipeed/NanoKVM) · [文档](https://github.com/sipeed/NanoKVM#readme)
 - **[OpenHarmony](https://www.zhongguo.dev/zh/projects/openharmony)**（项目）：OpenHarmony 是由开放原子开源基金会治理的开放操作系统平台，源码和文档分布于多个仓库。 · [代码仓库](https://gitcode.com/openharmony) · [官方网站](https://www.openharmony.cn/) · [文档](https://docs.openharmony.cn/)
 - **[RT-Thread](https://www.zhongguo.dev/zh/projects/rt-thread)**（项目）：RT-Thread 是实时操作系统和嵌入式软件生态，提供低资源占用的内核配置，并支持物联网设备开发。 · [代码仓库](https://github.com/RT-Thread/rt-thread) · [官方网站](https://www.rt-thread.io/)
+- **[TuyaOpen](https://www.zhongguo.dev/zh/projects/tuyaopen)**（项目）：用于开发联网设备的跨平台 C 和 C++ 框架。 · [代码仓库](https://github.com/tuya/TuyaOpen) · [官方网站](https://tuyaopen.ai/)
 - **[XiangShan](https://www.zhongguo.dev/zh/projects/xiangshan)**（项目）：香山（XiangShan）是中国学术界与产业界联合开发的高性能开源 RISC-V 处理器核心，并公开硬件设计源码。 · [代码仓库](https://github.com/OpenXiangShan/XiangShan) · [官方网站](https://xiangshan.cc/en/)
+- **[Xiaomi Home Integration](https://www.zhongguo.dev/zh/projects/xiaomi-home)**（项目）：将米家智能设备接入 Home Assistant 的集成组件。 · [代码仓库](https://github.com/XiaoMi/ha_xiaomi_home)
 
 <a id="topic-robotics-autonomous-embodied"></a>
-### 机器人、自主系统与具身智能（14）
+### 机器人、自主系统与具身智能（18）
 
 [在 Zhongguo.dev 查看该主题](https://www.zhongguo.dev/zh/topics/robotics-autonomous-embodied)
 
 - **[AgiBot DynaMimic](https://www.zhongguo.dev/zh/projects/agibot-dynamimic)**（项目）：面向智元 A3 人形机器人的动作跟踪研究实现。 · [代码仓库](https://github.com/AgibotTech/Dynamimic)
 - **[Apollo](https://www.zhongguo.dev/zh/projects/apollo)**（项目）：提供软件、仿真与车辆开发工具的开放自动驾驶平台。 · [代码仓库](https://github.com/ApolloAuto/apollo) · [官方网站](https://apollo.auto/) · [文档](https://apollo.baidu.com/docs/apollo/latest/)
-- **[Awaken-HI](https://www.zhongguo.dev/zh/ai/awaken-hi)**（AI 模型）：众擎面向人形机器人全身操作的视觉语言动作研究模型；审核时权重与推理代码仍待发布。 · [官方网站](https://github.com/engineai-robotics/Awaken-HI)
+- **[Awaken-HI](https://www.zhongguo.dev/zh/ai/awaken-hi)**（AI 模型系列）：众擎面向人形机器人全身操作的视觉语言动作研究模型；审核时权重与推理代码仍待发布。 · [官方网站](https://github.com/engineai-robotics/Awaken-HI)
 - **[百度](https://www.zhongguo.dev/zh/companies/baidu)**（企业）：与 PaddlePaddle 和 Apollo 相关的科技公司。 · [官方网站](https://www.baidu.com/)
 - **[DJI Mobile SDK V5](https://www.zhongguo.dev/zh/directory/dji-mobile-sdk-v5)**（产品）：大疆 Mobile SDK V5 提供 Android 接口，供开发者构建可与受支持的大疆飞行器通信和交互的应用。 · [官方网站](https://developer.dji.com/mobile-sdk/downloads/)
 - **[DJI Onboard SDK](https://www.zhongguo.dev/zh/directory/dji-onboard-sdk)**（产品）：大疆较早推出的机载开发 SDK，用于将板载计算系统接入兼容的行业级飞行器。 · [官方网站](https://enterprise.dji.com/sdk)
+- **[DJI Payload SDK](https://www.zhongguo.dev/zh/directory/dji-payload-sdk)**（产品）：大疆为适配无人机的自定义负载提供的开发套件。 · [官方网站](https://github.com/dji-sdk/Payload-SDK)
 - **[DriveLM](https://www.zhongguo.dev/zh/projects/drivelm)**（项目）：DriveLM 是利用图结构视觉问答研究自动驾驶感知、预测与规划的视觉语言研究项目。 · [代码仓库](https://github.com/OpenDriveLab/DriveLM) · [官方网站](https://opendrivelab.com/DriveLM/)
 - **[众擎机器人](https://www.zhongguo.dev/zh/companies/engineai)**（企业）：深圳人形机器人研发企业，开展 Awaken-HI 研究。 · [官方网站](https://www.engineai.com.cn/about-us)
 - **[GraspNet-1Billion Baseline](https://www.zhongguo.dev/zh/projects/graspnet-baseline)**（项目）：GraspNet-1Billion Baseline 是上海交通大学发布的机器人抓取检测研究基线实现，用于 GraspNet-1Billion 基准评测。 · [代码仓库](https://github.com/graspnet/graspnet-baseline) · [官方网站](https://graspnet.net/) · [文档](https://github.com/graspnet/graspnet-baseline#readme)
 - **[InternNav](https://www.zhongguo.dev/zh/projects/internnav)**（项目）：InternNav 是具身导航研究平台，提供机器人导航模型训练与评测所需的代码和资源。 · [代码仓库](https://github.com/Sage-PhysicalAI/InternNav) · [官方网站](https://sage-physicalai.github.io/user_guide/internnav/index.html)
+- **[Meituan-Robotics-0](https://www.zhongguo.dev/zh/ai/meituan-robotics-0)**（AI 模型系列）：美团机器人团队面向机器人操作任务的视觉语言动作模型家族。 · [官方网站](https://github.com/Meituan-Robotics/Meituan-Robotics-0)
 - **[MMDetection3D](https://www.zhongguo.dev/zh/projects/mmdetection3d)**（项目）：MMDetection3D 是 OpenMMLab 的三维目标检测工具库，支持利用相机与点云数据开展研究和开发。 · [代码仓库](https://github.com/open-mmlab/mmdetection3d) · [官方网站](https://mmdetection3d.readthedocs.io/en/latest/)
+- **[OpenLET](https://www.zhongguo.dev/zh/directory/openlet)**（产品）：提供人形机器人动作数据与操作示范的开发者平台。 · [官方网站](https://openlet.openatom.tech/)
 - **[OpenScene (OpenDriveLab)](https://www.zhongguo.dev/zh/projects/openscene-research)**（项目）：OpenScene 是 OpenDriveLab 研究网络发布的自动驾驶三维占据预测基准与研究实现。 · [代码仓库](https://github.com/OpenDriveLab/OpenScene) · [官方网站](https://opendrivelab.com/) · [文档](https://github.com/OpenDriveLab/OpenScene#readme)
+- **[RoboFusion](https://www.zhongguo.dev/zh/projects/robofusion)**（项目）：用于电机控制、传感器数据采集和设备状态监测的机器人通信协议。 · [代码仓库](https://github.com/Tencent-Hunyuan/Hy-Embodied-RoboFusion)
 - **[UniAD](https://www.zhongguo.dev/zh/projects/uniad)**（项目）：UniAD 是联合建模感知、预测与规划的自动驾驶研究框架。 · [代码仓库](https://github.com/OpenDriveLab/UniAD) · [官方网站](https://opendrivelab.com/) · [文档](https://github.com/OpenDriveLab/UniAD#readme)
 - **[Unitree SDK2](https://www.zhongguo.dev/zh/projects/unitree-sdk2)**（项目）：Unitree SDK2 提供通信接口与示例代码，供开发者将应用与受支持的宇树机器人平台集成。 · [代码仓库](https://github.com/unitreerobotics/unitree_sdk2) · [官方网站](https://support.unitree.com/home/zh/developer)
-
-<a id="awaiting-topic-assignment"></a>
-## 待分配主题（0）
-
-这些条目已公开发布，但尚未分配具体技术主题。仍可通过类型索引或官网详情页访问。

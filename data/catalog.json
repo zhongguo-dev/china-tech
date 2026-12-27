@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.zhongguo.dev/directory",
-  "refreshed_on": "2026-12-25",
+  "refreshed_on": "2026-12-27",
   "entries": [
     {
       "type": "project",
@@ -230,6 +230,20 @@
       ],
       "name_zh": null,
       "description_zh": "用于路由、流量管理、认证与可观测性的开源 API 与 AI 网关。"
+    },
+    {
+      "type": "project",
+      "name": "Apache bRPC",
+      "description": "C++ framework for building RPC clients and servers that speak multiple protocols.",
+      "path": "/projects/apache-brpc",
+      "website": "https://brpc.apache.org/",
+      "repository": "https://github.com/apache/brpc",
+      "documentation": "https://brpc.apache.org/zh/docs/benchmark/",
+      "topics": [
+        "backend-cloud-distributed"
+      ],
+      "name_zh": null,
+      "description_zh": "用于构建支持多种协议的 RPC 客户端和服务端的 C++ 框架。"
     },
     {
       "type": "project",
@@ -513,6 +527,20 @@
       "description_zh": "百度智能云的商业 AI 编码助手，通过 IDE 插件提供代码建议、生成、解释和测试辅助。"
     },
     {
+      "type": "project",
+      "name": "BFE",
+      "description": "Go load balancer that routes application traffic at layer 7.",
+      "path": "/projects/bfe",
+      "website": "https://www.bfe-networks.net/",
+      "repository": "https://github.com/bfenetworks/bfe",
+      "documentation": null,
+      "topics": [
+        "backend-cloud-distributed"
+      ],
+      "name_zh": null,
+      "description_zh": "使用 Go 编写的七层负载均衡器，用于分发应用流量。"
+    },
+    {
       "type": "company",
       "name": "ByteDance",
       "description": "Technology company developing the Seed model family and supporting Rspack through its Web Infra team.",
@@ -613,6 +641,34 @@
     },
     {
       "type": "project",
+      "name": "Cordys CRM",
+      "description": "Self-hosted customer relationship management system with APIs for integrating business applications.",
+      "path": "/projects/cordys-crm",
+      "website": null,
+      "repository": "https://github.com/1Panel-dev/CordysCRM",
+      "documentation": null,
+      "topics": [
+        "web-frontend-applications"
+      ],
+      "name_zh": null,
+      "description_zh": "可私有化部署的客户关系管理系统，提供业务应用集成接口。"
+    },
+    {
+      "type": "project",
+      "name": "DataEase",
+      "description": "Business intelligence software for turning data from multiple sources into charts and dashboards.",
+      "path": "/projects/dataease",
+      "website": null,
+      "repository": "https://github.com/dataease/dataease",
+      "documentation": null,
+      "topics": [
+        "data-analytics-machine-learning"
+      ],
+      "name_zh": null,
+      "description_zh": "连接多种数据源并制作图表和仪表板的商业智能软件。"
+    },
+    {
+      "type": "project",
       "name": "deepin",
       "description": "Linux desktop distribution with community kernel and hardware integration work.",
       "path": "/projects/deepin",
@@ -654,6 +710,20 @@
       "description_zh": "开发 DeepSeek 模型系列的公司。"
     },
     {
+      "type": "product",
+      "name": "DeepSeek API",
+      "description": "DeepSeek’s hosted interfaces for model inference and web search.",
+      "path": "/directory/deepseek-api",
+      "website": "https://api-docs.deepseek.com/",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "ai-engineering-agents-infrastructure"
+      ],
+      "name_zh": null,
+      "description_zh": "深度求索提供的模型推理与网络搜索接口。"
+    },
+    {
       "type": "project",
       "name": "DiffSynth-Studio",
       "description": "ModelScope community toolkit for diffusion model inference and generation.",
@@ -666,6 +736,20 @@
       ],
       "name_zh": null,
       "description_zh": "ModelScope 社区的扩散模型推理与生成工具。"
+    },
+    {
+      "type": "project",
+      "name": "Dimina",
+      "description": "DiDi framework for running mini programs in mobile, web and desktop applications.",
+      "path": "/projects/dimina",
+      "website": null,
+      "repository": "https://github.com/didi/dimina",
+      "documentation": "https://didi.github.io/dimina/",
+      "topics": [
+        "web-frontend-applications"
+      ],
+      "name_zh": null,
+      "description_zh": "滴滴推出的跨端小程序框架，支持移动应用、网页和桌面客户端。"
     },
     {
       "type": "product",
@@ -694,6 +778,20 @@
       ],
       "name_zh": null,
       "description_zh": "大疆较早推出的机载开发 SDK，用于将板载计算系统接入兼容的行业级飞行器。"
+    },
+    {
+      "type": "product",
+      "name": "DJI Payload SDK",
+      "description": "DJI development kit for integrating custom payloads with supported drones.",
+      "path": "/directory/dji-payload-sdk",
+      "website": "https://github.com/dji-sdk/Payload-SDK",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "robotics-autonomous-embodied"
+      ],
+      "name_zh": null,
+      "description_zh": "大疆为适配无人机的自定义负载提供的开发套件。"
     },
     {
       "type": "project",
@@ -740,6 +838,20 @@
     },
     {
       "type": "project",
+      "name": "Engram",
+      "description": "Research implementation of a conditional memory module for language models.",
+      "path": "/projects/engram",
+      "website": null,
+      "repository": "https://github.com/deepseek-ai/Engram",
+      "documentation": null,
+      "topics": [
+        "ai-engineering-agents-infrastructure"
+      ],
+      "name_zh": null,
+      "description_zh": "面向语言模型的条件记忆模块研究原型。"
+    },
+    {
+      "type": "project",
       "name": "ESP-IDF",
       "description": "ESP-IDF is Espressif's official development framework for ESP32 microcontrollers, providing SDK components, build tools and embedded documentation.",
       "path": "/projects/esp-idf",
@@ -751,6 +863,20 @@
       ],
       "name_zh": null,
       "description_zh": "ESP-IDF 是乐鑫科技面向 ESP32 微控制器的官方开发框架，提供 SDK 组件、构建工具与嵌入式开发文档。"
+    },
+    {
+      "type": "project",
+      "name": "ESP-SR",
+      "description": "Espressif speech processing framework for embedded devices.",
+      "path": "/projects/esp-sr",
+      "website": null,
+      "repository": "https://github.com/espressif/esp-sr",
+      "documentation": "https://components.espressif.com/components/espressif/esp-sr",
+      "topics": [
+        "chips-hardware-embedded"
+      ],
+      "name_zh": null,
+      "description_zh": "乐鑫面向嵌入式设备的语音处理框架。"
     },
     {
       "type": "project",
@@ -779,6 +905,20 @@
       ],
       "name_zh": null,
       "description_zh": "FATE 是联邦学习框架，可在不集中各方原始训练数据的情况下开展跨组织协作建模。"
+    },
+    {
+      "type": "project",
+      "name": "FlagScale",
+      "description": "Toolkit for configuring large model training and inference across hardware backends.",
+      "path": "/projects/flagscale",
+      "website": null,
+      "repository": "https://github.com/flagos-ai/FlagScale",
+      "documentation": null,
+      "topics": [
+        "ai-engineering-agents-infrastructure"
+      ],
+      "name_zh": null,
+      "description_zh": "用于在不同硬件后端配置大模型训练与推理的工具集。"
     },
     {
       "type": "ai_model",
@@ -1025,7 +1165,7 @@
       "path": "/projects/koordinator",
       "website": "https://koordinator.sh/",
       "repository": "https://github.com/koordinator-sh/koordinator",
-      "documentation": "https://koordinator.sh/docs/",
+      "documentation": "https://koordinator.sh/docs",
       "topics": [
         "backend-cloud-distributed"
       ],
@@ -1173,6 +1313,20 @@
       "description_zh": "MaixPy 是矽速科技面向嵌入式 AI 硬件的 Python 开发环境，提供摄像头、传感器与端侧推理开发能力。"
     },
     {
+      "type": "project",
+      "name": "MaxKB",
+      "description": "Platform for building agents that retrieve information from document collections and call tools.",
+      "path": "/projects/maxkb",
+      "website": null,
+      "repository": "https://github.com/1Panel-dev/MaxKB",
+      "documentation": null,
+      "topics": [
+        "ai-engineering-agents-infrastructure"
+      ],
+      "name_zh": null,
+      "description_zh": "用于构建智能体的平台，支持从文档库检索信息和调用工具。"
+    },
+    {
       "type": "company",
       "name": "Meituan",
       "description": "A technology retail company whose engineering team publishes work on software infrastructure, search and recommendation.",
@@ -1185,6 +1339,20 @@
       ],
       "name_zh": "美团",
       "description_zh": "科技零售公司，其技术团队公开分享软件基础设施、搜索与推荐领域的工程实践。"
+    },
+    {
+      "type": "ai_model",
+      "name": "Meituan-Robotics-0",
+      "description": "Vision-language-action model family from Meituan Robotics for robot manipulation.",
+      "path": "/ai/meituan-robotics-0",
+      "website": "https://github.com/Meituan-Robotics/Meituan-Robotics-0",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "robotics-autonomous-embodied"
+      ],
+      "name_zh": null,
+      "description_zh": "美团机器人团队面向机器人操作任务的视觉语言动作模型家族。"
     },
     {
       "type": "product",
@@ -1416,6 +1584,20 @@
     },
     {
       "type": "project",
+      "name": "Nightingale",
+      "description": "Self-hosted alerting system for metrics, logs and databases.",
+      "path": "/projects/nightingale",
+      "website": "https://n9e.io/",
+      "repository": "https://github.com/ccfos/nightingale",
+      "documentation": null,
+      "topics": [
+        "devops-observability-platform"
+      ],
+      "name_zh": null,
+      "description_zh": "支持自托管的告警系统，可接入指标、日志和数据库。"
+    },
+    {
+      "type": "project",
       "name": "NocoBase",
       "description": "Extensible AI-assisted no-code platform for business data, workflows and internal applications.",
       "path": "/projects/nocobase",
@@ -1525,6 +1707,20 @@
       ],
       "name_zh": null,
       "description_zh": "中国社区操作系统，包含实验性 XR 技术栈。"
+    },
+    {
+      "type": "product",
+      "name": "OpenLET",
+      "description": "Developer platform for humanoid robot motion data and manipulation demonstrations.",
+      "path": "/directory/openlet",
+      "website": "https://openlet.openatom.tech/",
+      "repository": null,
+      "documentation": null,
+      "topics": [
+        "robotics-autonomous-embodied"
+      ],
+      "name_zh": null,
+      "description_zh": "提供人形机器人动作数据与操作示范的开发者平台。"
     },
     {
       "type": "project",
@@ -1641,6 +1837,20 @@
     },
     {
       "type": "project",
+      "name": "RoboFusion",
+      "description": "Robot communication protocol for motor control, sensor readings and device status.",
+      "path": "/projects/robofusion",
+      "website": null,
+      "repository": "https://github.com/Tencent-Hunyuan/Hy-Embodied-RoboFusion",
+      "documentation": null,
+      "topics": [
+        "robotics-autonomous-embodied"
+      ],
+      "name_zh": null,
+      "description_zh": "用于电机控制、传感器数据采集和设备状态监测的机器人通信协议。"
+    },
+    {
+      "type": "project",
       "name": "Rsbuild",
       "description": "A build tool for web applications powered by Rspack, with a development server and framework plugins.",
       "path": "/projects/rsbuild",
@@ -1658,9 +1868,9 @@
       "name": "Rspack",
       "description": "Rust-based web bundler designed for webpack compatibility.",
       "path": "/projects/rspack",
-      "website": "https://rspack.dev/",
+      "website": "https://rspack.rs/",
       "repository": "https://github.com/web-infra-dev/rspack",
-      "documentation": "https://rspack.dev/guide/start/introduction",
+      "documentation": "https://rspack.rs/guide/start/introduction",
       "topics": [
         "web-frontend-applications"
       ],
@@ -1907,6 +2117,34 @@
     },
     {
       "type": "project",
+      "name": "Tongsuo",
+      "description": "Cryptographic library for applications that need secure communication protocols.",
+      "path": "/projects/tongsuo",
+      "website": "https://www.tongsuo.net/",
+      "repository": "https://github.com/Tongsuo-Project/Tongsuo",
+      "documentation": null,
+      "topics": [
+        "security-identity-privacy"
+      ],
+      "name_zh": null,
+      "description_zh": "为应用提供安全通信协议支持的密码库。"
+    },
+    {
+      "type": "project",
+      "name": "TuyaOpen",
+      "description": "Cross-platform C and C++ framework for connected devices.",
+      "path": "/projects/tuyaopen",
+      "website": "https://tuyaopen.ai/",
+      "repository": "https://github.com/tuya/TuyaOpen",
+      "documentation": null,
+      "topics": [
+        "chips-hardware-embedded"
+      ],
+      "name_zh": null,
+      "description_zh": "用于开发联网设备的跨平台 C 和 C++ 框架。"
+    },
+    {
+      "type": "project",
       "name": "Umi",
       "description": "Extensible React application framework with routing and plugin support.",
       "path": "/projects/umi",
@@ -2002,6 +2240,20 @@
       ],
       "name_zh": null,
       "description_zh": "香山（XiangShan）是中国学术界与产业界联合开发的高性能开源 RISC-V 处理器核心，并公开硬件设计源码。"
+    },
+    {
+      "type": "project",
+      "name": "Xiaomi Home Integration",
+      "description": "Home Assistant integration for Xiaomi smart home devices.",
+      "path": "/projects/xiaomi-home",
+      "website": null,
+      "repository": "https://github.com/XiaoMi/ha_xiaomi_home",
+      "documentation": null,
+      "topics": [
+        "chips-hardware-embedded"
+      ],
+      "name_zh": null,
+      "description_zh": "将米家智能设备接入 Home Assistant 的集成组件。"
     },
     {
       "type": "project",

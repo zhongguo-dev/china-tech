@@ -2,11 +2,11 @@
 
 [English](products.md) | **简体中文**
 
-本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-25。收录仅供技术发现与信息参考，不代表认可、认证或排名。
+本目录收录 [Zhongguo.dev](https://www.zhongguo.dev/zh/directory) 已发布的技术资料，数据快照日期：2026-12-27。收录仅供技术发现与信息参考，不代表认可、认证或排名。
 
-**9 个已发布条目** · [按技术主题浏览](../CATALOG.zh-CN.md)
+**12 个已发布条目** · [按技术主题浏览](../CATALOG.zh-CN.md)
 
-**字母索引：**[B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [G](#letter-g) · [H](#letter-h) · [M](#letter-m) · [T](#letter-t)
+**字母索引：**[B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [G](#letter-g) · [H](#letter-h) · [M](#letter-m) · [O](#letter-o) · [T](#letter-t)
 
 <a id="letter-b"></a>
 ## B
@@ -22,8 +22,10 @@
 <a id="letter-d"></a>
 ## D
 
+- **[DeepSeek API](https://www.zhongguo.dev/zh/directory/deepseek-api)**（产品）：深度求索提供的模型推理与网络搜索接口。 · [官方网站](https://api-docs.deepseek.com/)
 - **[DJI Mobile SDK V5](https://www.zhongguo.dev/zh/directory/dji-mobile-sdk-v5)**（产品）：大疆 Mobile SDK V5 提供 Android 接口，供开发者构建可与受支持的大疆飞行器通信和交互的应用。 · [官方网站](https://developer.dji.com/mobile-sdk/downloads/)
 - **[DJI Onboard SDK](https://www.zhongguo.dev/zh/directory/dji-onboard-sdk)**（产品）：大疆较早推出的机载开发 SDK，用于将板载计算系统接入兼容的行业级飞行器。 · [官方网站](https://enterprise.dji.com/sdk)
+- **[DJI Payload SDK](https://www.zhongguo.dev/zh/directory/dji-payload-sdk)**（产品）：大疆为适配无人机的自定义负载提供的开发套件。 · [官方网站](https://github.com/dji-sdk/Payload-SDK)
 
 <a id="letter-g"></a>
 ## G
@@ -39,6 +41,11 @@
 ## M
 
 - **[Milk-V Meles](https://www.zhongguo.dev/zh/directory/milk-v-meles)**（产品）：基于平头哥 TH1520 的 RISC-V 单板计算机。 · [官方网站](https://milkv.io/meles)
+
+<a id="letter-o"></a>
+## O
+
+- **[OpenLET](https://www.zhongguo.dev/zh/directory/openlet)**（产品）：提供人形机器人动作数据与操作示范的开发者平台。 · [官方网站](https://openlet.openatom.tech/)
 
 <a id="letter-t"></a>
 ## T

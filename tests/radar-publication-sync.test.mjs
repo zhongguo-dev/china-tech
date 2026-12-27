@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync } from "node:fs";
 import {
-  checkPublishedFeed, synchronizeRadar, validatePublicUrl,
+  checkPublishedFeed, readRadarFeed, synchronizeRadar, validatePublicUrl,
 } from "../scripts/sync-published-radar.mjs";
 import {
   editionMarker, discussionBody, alreadyAnnounced,
@@ -147,4 +147,29 @@ test("missing Chinese copy stops synchronization and announcements", () => {
   bad.editions[0] = { ...bad.editions[0], introduction_zh: "" };
   assert.throws(() => checkPublishedFeed(previous, bad), /Chinese|published Radar edition/);
   assert.throws(() => discussionBody(bad.editions[0]), /Incomplete published bilingual edition/);
+});
+
+test("Radar feed retries a timeout once and never retries invalid responses", async () => {
+  let attempts = 0;
+  const timeout = () => { throw new DOMException("Timed out", "TimeoutError"); };
+  const result = await readRadarFeed(async () => {
+    if (++attempts === 1) timeout();
+    return Response.json(archive);
+  });
+  assert.deepEqual(result, archive);
+  assert.equal(attempts, 2);
+
+  attempts = 0;
+  await assert.rejects(readRadarFeed(async () => {
+    attempts++;
+    timeout();
+  }), /Timed out/);
+  assert.equal(attempts, 2);
+
+  attempts = 0;
+  await assert.rejects(readRadarFeed(async () => {
+    attempts++;
+    return new Response("Not JSON");
+  }), /non-JSON/);
+  assert.equal(attempts, 1);
 });

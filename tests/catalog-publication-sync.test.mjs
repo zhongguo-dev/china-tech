@@ -95,6 +95,13 @@ test("bilingual edits and topic changes update existing identities", async () =>
   assert.deepEqual(output.entries, [edited]);
 });
 
+test("a missing topic feed cannot clear every assignment even when profile counts match", async () => {
+  const unassigned = { ...example, topics: [] };
+  await assert.rejects(synchronizeCatalog(previous, feed([unassigned]), settings), /topic assignments disappeared/);
+  const result = await synchronizeCatalog(previous, feed([unassigned, product]), settings);
+  assert.deepEqual(result.entries.find((entry) => entry.path === example.path).topics, []);
+});
+
 test("incomplete, unrecognized, and destructive exports fail closed", async () => {
   await assert.rejects(synchronizeCatalog(previous, feed([]), settings), /empty/);
   await assert.rejects(synchronizeCatalog(previous, feed([product]), settings), /disappeared/);
