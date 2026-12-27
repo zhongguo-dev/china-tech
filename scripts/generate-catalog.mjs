@@ -7,7 +7,7 @@ const beginMarker = "<!-- BEGIN GENERATED CATALOG -->";
 const endMarker = "<!-- END GENERATED CATALOG -->";
 const types = [
   { id: "project", label: "Projects", singular: "Project", file: "catalog/projects.md" },
-  { id: "ai_model", label: "AI models", singular: "AI model", file: "catalog/ai-models.md" },
+  { id: "ai_model", label: "AI model families", singular: "AI model family", file: "catalog/ai-models.md" },
   { id: "company", label: "Companies", singular: "Company", file: "catalog/companies.md" },
   { id: "product", label: "Products & platforms", singular: "Product / platform", file: "catalog/products.md" },
   { id: "organization", label: "Organizations", singular: "Organization", file: "catalog/organizations.md" },
@@ -66,7 +66,7 @@ const topicPage = [
   "**Jump to a technical area:**", "",
   ...taxonomy.areas.map((a) => "- [" + a.area + "](#area-" +
     a.area.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-$/, "") + ")"),
-  "- [Awaiting topic assignment (" + unassigned.length + ")](#awaiting-topic-assignment)", "",
+  ...(unassigned.length ? ["- [Awaiting topic assignment (" + unassigned.length + ")](#awaiting-topic-assignment)"] : []), "",
 ];
 for (const area of taxonomy.areas) {
   const slug = area.area.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-$/, "");
@@ -80,7 +80,7 @@ for (const area of taxonomy.areas) {
       "");
   }
 }
-topicPage.push('<a id="awaiting-topic-assignment"></a>',
+if (unassigned.length) topicPage.push('<a id="awaiting-topic-assignment"></a>',
   "## Awaiting topic assignment (" + unassigned.length + ")", "",
   "These published entries do not yet have a technical topic assignment. They remain discoverable by type and canonical profile.",
   "", ...unassigned.map(entryLine), "");
@@ -106,21 +106,18 @@ const first = readme.indexOf(beginMarker) + beginMarker.length;
 const last = readme.indexOf(endMarker);
 assert(first <= last, "Invalid generated catalog markers");
 // Reuse the same topic sections in the standalone catalog and README.
-// Counts remain in the standalone catalog; the homepage is a browsing surface.
 function homepageSections(page) {
   const start = page.findIndex((line) => line.startsWith('<a id="area-'));
   assert(start !== -1, "Missing catalog sections");
-  return page.slice(start).map((line) =>
-    /^#{2,3} /.test(line) ? line.replace(/(?: \(\d+\)|（\d+）)$/, "") : line);
+  return page.slice(start);
 }
 
 const summary = [
-  "**Browse by type:** " + groups.map((t) =>
-    "[" + t.label + "](" + t.file + ")").join(" · "),
+  "**" + entries.length + " entries** · " + typeLinks.join(" · "),
   "",
-  "[Standalone catalog](CATALOG.md) · [Live Directory](" + origin + "/directory)",
+  "[Full catalog](CATALOG.md) · [Live directory](" + origin + "/directory) · [JSON snapshot](data/catalog.json)",
   "",
-  "Entries may appear under multiple relevant topics.",
+  "Topic counts overlap. Each profile counts once in the total.",
   "",
   ...homepageSections(topicPage),
 ].join("\n").trimEnd();
@@ -129,8 +126,8 @@ generated.set("README.md", readme.slice(0, first) + "\n\n" + summary + "\n\n" + 
 
 const labelsZh = new Map([
   ["project", ["项目", "项目"]],
-  ["ai_model", ["AI 模型", "AI 模型"]],
-  ["company", ["企业与组织", "企业"]],
+  ["ai_model", ["AI 模型系列", "AI 模型系列"]],
+  ["company", ["企业", "企业"]],
   ["product", ["产品与平台", "产品"]],
   ["organization", ["组织", "组织"]],
   ["person", ["开发者与维护者", "开发者"]],
@@ -165,7 +162,7 @@ const zhTopicPage = [
   "**跳转到技术领域：**", "",
   ...taxonomy.areas.map((a) => "- [" + a.area_zh + "](#area-" +
     a.area.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-$/, "") + ")"),
-  "- [待分配主题（" + unassigned.length + "）](#awaiting-topic-assignment)", "",
+  ...(unassigned.length ? ["- [待分配主题（" + unassigned.length + "）](#awaiting-topic-assignment)"] : []), "",
 ];
 for (const area of taxonomy.areas) {
   const slug = area.area.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-$/, "");
@@ -178,7 +175,7 @@ for (const area of taxonomy.areas) {
       ...(matching.length ? matching.map(entryLineZh) : ["该主题暂无已发布条目。"]), "");
   }
 }
-zhTopicPage.push('<a id="awaiting-topic-assignment"></a>',
+if (unassigned.length) zhTopicPage.push('<a id="awaiting-topic-assignment"></a>',
   "## 待分配主题（" + unassigned.length + "）", "",
   "这些条目已公开发布，但尚未分配具体技术主题。仍可通过类型索引或官网详情页访问。", "",
   ...unassigned.map(entryLineZh), "");
@@ -207,12 +204,11 @@ assert(readmeZh.split(beginMarker).length === 2 && readmeZh.split(endMarker).len
 const firstZh = readmeZh.indexOf(beginMarker) + beginMarker.length;
 const lastZh = readmeZh.indexOf(endMarker);
 const summaryZh = [
-  "**按类型浏览：**" + groups.map((t) =>
-    "[" + labelsZh.get(t.id)[0] + "](" + typeFileZh(t) + ")").join(" · "),
+  "**共 " + entries.length + " 个条目** · " + zhTypeLinks.join(" · "),
   "",
-  "[独立技术目录](CATALOG.zh-CN.md) · [官网实时目录](" + origin + "/zh/directory)",
+  "[完整目录](CATALOG.zh-CN.md) · [官网实时目录](" + origin + "/zh/directory) · [JSON 快照](data/catalog.json)",
   "",
-  "同一条目可能同时归属多个相关主题。",
+  "同一条目可归入多个主题，总数按条目去重。",
   "",
   ...homepageSections(zhTopicPage),
 ].join("\n").trimEnd();

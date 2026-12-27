@@ -92,7 +92,16 @@ export function checkPublishedFeed(previous, incoming) {
   return { changed: true, editions: fresh.map((e) => e.slug) };
 }
 
-async function publicJson(endpoint, fetcher = fetch) {
+export async function readRadarFeed(fetcher = fetch) {
+  try {
+    return await publicJson(PUBLIC_FEED, fetcher);
+  } catch (error) {
+    if (error?.name !== "TimeoutError") throw error;
+    return publicJson(PUBLIC_FEED, fetcher);
+  }
+}
+
+async function publicJson(endpoint, fetcher) {
   const response = await fetcher(endpoint, {
     redirect: "follow",
     headers: { Accept: "application/json" },
@@ -127,7 +136,7 @@ export async function synchronizeRadar(previous, incoming, verifyPage) {
 async function main() {
   const previous = JSON.parse(await readFile("data/radar.json", "utf8"));
   // Check URL and publication status independently from the GitHub snapshot.
-  const incoming = await publicJson(PUBLIC_FEED);
+  const incoming = await readRadarFeed();
   const outcome = await synchronizeRadar(previous, incoming, (url) =>
     fetch(url, { method: "GET", redirect: "follow", signal: AbortSignal.timeout(20000) }));
   if (!outcome.changed) {

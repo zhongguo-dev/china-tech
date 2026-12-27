@@ -105,6 +105,8 @@ export async function synchronizeCatalog(previous, feed, { topicSlugs, date, pro
   if (removed.length)
     throw new Error("Published catalog identities disappeared or changed type: " +
       removed.map((entry) => entry.path).join(", "));
+  if (current.some((entry) => entry.topics.length) && !entries.some((entry) => entry.topics.length))
+    throw new Error("All published catalog topic assignments disappeared.");
   const content = JSON.stringify(entries);
   if (JSON.stringify(current) === content) return previous;
 

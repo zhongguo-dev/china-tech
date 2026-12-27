@@ -2,11 +2,11 @@
 
 **English** | [简体中文](projects.zh-CN.md)
 
-Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-25. Inclusion is for discovery, not endorsement or ranking.
+Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory). Snapshot refreshed 2026-12-27. Inclusion is for discovery, not endorsement or ranking.
 
-**109 published entries** · [Browse by topic](../CATALOG.md)
+**123 published entries** · [Browse by topic](../CATALOG.md)
 
-**Jump to:** [1](#letter-1) · [A](#letter-a) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [X](#letter-x) · [Y](#letter-y)
+**Jump to:** [1](#letter-1) · [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [X](#letter-x) · [Y](#letter-y)
 
 <a id="letter-1"></a>
 ## 1
@@ -28,6 +28,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[Ant AI Vision](https://www.zhongguo.dev/projects/ant-ai-vision)** (Project): Self-hostable observability and diagnostics for AI applications. · [Source](https://github.com/antgroup/ai-vision) · [Website](https://antgroup.github.io/ai-vision/)
 - **[Ant Design](https://www.zhongguo.dev/projects/ant-design)** (Project): React UI component library and design system for web applications. · [Source](https://github.com/ant-design/ant-design) · [Website](https://ant.design/) · [Docs](https://ant.design/docs/react/introduce/)
 - **[Apache APISIX](https://www.zhongguo.dev/projects/apache-apisix)** (Project): Open-source API and AI gateway for routing, traffic management, authentication, and observability. · [Source](https://github.com/apache/apisix) · [Website](https://apisix.apache.org/) · [Docs](https://apisix.apache.org/docs/)
+- **[Apache bRPC](https://www.zhongguo.dev/projects/apache-brpc)** (Project): C++ framework for building RPC clients and servers that speak multiple protocols. · [Source](https://github.com/apache/brpc) · [Website](https://brpc.apache.org/) · [Docs](https://brpc.apache.org/zh/docs/benchmark/)
 - **[Apache Cloudberry](https://www.zhongguo.dev/projects/apache-cloudberry)** (Project): Apache Incubator community-governed massively parallel PostgreSQL-based analytical database with Chinese-origin project history. · [Source](https://github.com/apache/cloudberry) · [Website](https://cloudberry.apache.org/) · [Docs](https://cloudberry.apache.org/docs/)
 - **[Apache DolphinScheduler](https://www.zhongguo.dev/projects/apache-dolphinscheduler)** (Project): Apache DolphinScheduler is a distributed workflow scheduler for data pipelines, supporting visual DAG-based orchestration and task scheduling. · [Source](https://github.com/apache/dolphinscheduler) · [Website](https://dolphinscheduler.apache.org/)
 - **[Apache Doris](https://www.zhongguo.dev/projects/apache-doris)** (Project): Open-source real-time analytical database for analytics and search workloads. · [Source](https://github.com/apache/doris) · [Website](https://doris.apache.org/) · [Docs](https://doris.apache.org/docs/)
@@ -45,30 +46,41 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[Apollo](https://www.zhongguo.dev/projects/apollo)** (Project): Open autonomous-driving platform with software, simulation, and vehicle-development tooling. · [Source](https://github.com/ApolloAuto/apollo) · [Website](https://apollo.auto/) · [Docs](https://apollo.baidu.com/docs/apollo/latest/)
 - **[Atrex Kernel Agent](https://www.zhongguo.dev/projects/atrex-kernel-agent)** (Project): GPU kernel optimization agent with supervised workflows. · [Website](https://arxiv.org/abs/2607.14541)
 
+<a id="letter-b"></a>
+## B
+
+- **[BFE](https://www.zhongguo.dev/projects/bfe)** (Project): Go load balancer that routes application traffic at layer 7. · [Source](https://github.com/bfenetworks/bfe) · [Website](https://www.bfe-networks.net/)
+
 <a id="letter-c"></a>
 ## C
 
 - **[Cangjie](https://www.zhongguo.dev/projects/cangjie)** (Project): Cangjie is a programming language and compiler ecosystem associated with Huawei's HarmonyOS development environment. · [Source](https://github.com/cangjielanguage/cangjie_compiler) · [Docs](https://github.com/cangjielanguage/cangjie_compiler#readme)
 - **[Chaos Mesh](https://www.zhongguo.dev/projects/chaos-mesh)** (Project): Chaos Mesh is a Kubernetes-native chaos-engineering platform for introducing controlled faults and testing the resilience of distributed services. · [Source](https://github.com/chaos-mesh/chaos-mesh) · [Website](https://chaos-mesh.org/) · [Docs](https://chaos-mesh.org/docs/)
+- **[Cordys CRM](https://www.zhongguo.dev/projects/cordys-crm)** (Project): Self-hosted customer relationship management system with APIs for integrating business applications. · [Source](https://github.com/1Panel-dev/CordysCRM)
 
 <a id="letter-d"></a>
 ## D
 
+- **[DataEase](https://www.zhongguo.dev/projects/dataease)** (Project): Business intelligence software for turning data from multiple sources into charts and dashboards. · [Source](https://github.com/dataease/dataease)
 - **[deepin](https://www.zhongguo.dev/projects/deepin)** (Project): Linux desktop distribution with community kernel and hardware integration work. · [Source](https://github.com/deepin-community/kernel) · [Website](https://www.deepin.org/) · [Docs](https://wiki.deepin.org/)
 - **[DiffSynth-Studio](https://www.zhongguo.dev/projects/diffsynth-studio)** (Project): ModelScope community toolkit for diffusion model inference and generation. · [Source](https://github.com/modelscope/DiffSynth-Studio) · [Docs](https://diffsynth-studio-doc.readthedocs.io/en/latest/)
+- **[Dimina](https://www.zhongguo.dev/projects/dimina)** (Project): DiDi framework for running mini programs in mobile, web and desktop applications. · [Source](https://github.com/didi/dimina) · [Docs](https://didi.github.io/dimina/)
 - **[Dragonfly](https://www.zhongguo.dev/projects/dragonfly)** (Project): Open-source peer-to-peer distribution system for container images and other large artifacts. · [Source](https://github.com/dragonflyoss/dragonfly) · [Website](https://d7y.io/) · [Docs](https://d7y.io/docs/)
 - **[DriveLM](https://www.zhongguo.dev/projects/drivelm)** (Project): DriveLM is a visual-language autonomous-driving research project using graph-structured question answering to study perception, prediction and planning. · [Source](https://github.com/OpenDriveLab/DriveLM) · [Website](https://opendrivelab.com/DriveLM/)
 
 <a id="letter-e"></a>
 ## E
 
+- **[Engram](https://www.zhongguo.dev/projects/engram)** (Project): Research implementation of a conditional memory module for language models. · [Source](https://github.com/deepseek-ai/Engram)
 - **[ESP-IDF](https://www.zhongguo.dev/projects/esp-idf)** (Project): ESP-IDF is Espressif's official development framework for ESP32 microcontrollers, providing SDK components, build tools and embedded documentation. · [Source](https://github.com/espressif/esp-idf) · [Website](https://docs.espressif.com/projects/esp-idf/en/stable/)
+- **[ESP-SR](https://www.zhongguo.dev/projects/esp-sr)** (Project): Espressif speech processing framework for embedded devices. · [Source](https://github.com/espressif/esp-sr) · [Docs](https://components.espressif.com/components/espressif/esp-sr)
 
 <a id="letter-f"></a>
 ## F
 
 - **[FastGPT](https://www.zhongguo.dev/projects/fastgpt)** (Project): FastGPT is an AI knowledge-base and agent application platform offering retrieval, workflows and API integration. · [Source](https://github.com/labring/FastGPT) · [Website](https://fastgpt.cn/) · [Docs](https://doc.fastgpt.cn/)
 - **[FATE](https://www.zhongguo.dev/projects/fate)** (Project): FATE is a federated-learning framework that enables collaborative machine learning across organizations without centralizing all raw training data. · [Source](https://github.com/FederatedAI/FATE) · [Docs](https://fate.readthedocs.io/en/latest/)
+- **[FlagScale](https://www.zhongguo.dev/projects/flagscale)** (Project): Toolkit for configuring large model training and inference across hardware backends. · [Source](https://github.com/flagos-ai/FlagScale)
 
 <a id="letter-g"></a>
 ## G
@@ -95,7 +107,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[Karmada](https://www.zhongguo.dev/projects/karmada)** (Project): Karmada orchestrates Kubernetes applications across multiple clusters and clouds without requiring application changes. · [Source](https://github.com/karmada-io/karmada) · [Website](https://karmada.io/) · [Docs](https://karmada.io/docs/)
 - **[KCL](https://www.zhongguo.dev/projects/kcl)** (Project): KCL is a declarative configuration and policy language for cloud-native systems, with constraints, schemas and reusable configuration logic. · [Source](https://github.com/kcl-lang/kcl) · [Website](https://www.kcl-lang.io/) · [Docs](https://www.kcl-lang.io/docs/user_docs/getting-started/intro)
 - **[Kitex](https://www.zhongguo.dev/projects/kitex)** (Project): Kitex is a Go RPC framework developed within ByteDance's CloudWeGo middleware ecosystem for microservice communication and service development. · [Source](https://github.com/cloudwego/kitex) · [Website](https://www.cloudwego.io/) · [Docs](https://www.cloudwego.io/docs/kitex/overview/)
-- **[Koordinator](https://www.zhongguo.dev/projects/koordinator)** (Project): Kubernetes scheduling and workload colocation for shared clusters. · [Source](https://github.com/koordinator-sh/koordinator) · [Website](https://koordinator.sh/) · [Docs](https://koordinator.sh/docs/)
+- **[Koordinator](https://www.zhongguo.dev/projects/koordinator)** (Project): Kubernetes scheduling and workload colocation for shared clusters. · [Source](https://github.com/koordinator-sh/koordinator) · [Website](https://koordinator.sh/) · [Docs](https://koordinator.sh/docs)
 - **[Kratos](https://www.zhongguo.dev/projects/kratos)** (Project): Kratos is a Go framework for building cloud-native microservices using HTTP/gRPC, service abstractions, middleware and code-generation tools. · [Source](https://github.com/go-kratos/kratos) · [Website](https://go-kratos.dev/) · [Docs](https://go-kratos.dev/docs/intro/design/)
 - **[KubeSphere](https://www.zhongguo.dev/projects/kubesphere)** (Project): KubeSphere is a cloud-native platform for managing Kubernetes clusters, applications and enterprise platform operations. · [Source](https://github.com/kubesphere/kubesphere) · [Website](https://kubesphere.io/) · [Docs](https://kubesphere.io/docs/)
 
@@ -113,6 +125,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 ## M
 
 - **[MaixPy](https://www.zhongguo.dev/projects/maixpy)** (Project): MaixPy is Sipeed's Python-oriented development environment for embedded AI hardware, including camera, sensor and on-device inference workflows. · [Source](https://github.com/sipeed/MaixPy) · [Docs](https://github.com/sipeed/MaixPy#readme)
+- **[MaxKB](https://www.zhongguo.dev/projects/maxkb)** (Project): Platform for building agents that retrieve information from document collections and call tools. · [Source](https://github.com/1Panel-dev/MaxKB)
 - **[Milvus](https://www.zhongguo.dev/projects/milvus)** (Project): Open-source vector database for AI applications and vector search. · [Source](https://github.com/milvus-io/milvus) · [Website](https://milvus.io/) · [Docs](https://milvus.io/docs)
 - **[MindSpore](https://www.zhongguo.dev/projects/mindspore)** (Project): AI framework for model development, training, and deployment. · [Source](https://gitee.com/mindspore/mindspore) · [Website](https://www.mindspore.cn/en) · [Docs](https://www.mindspore.cn/tutorials/en/stable/beginner/introduction.html)
 - **[MiniSkydive](https://www.zhongguo.dev/projects/miniskydive)** (Project): Nanjing University research implementation for interactive desktop agents. · [Source](https://github.com/MiG-NJU/MiniSkydive) · [Docs](https://github.com/MiG-NJU/MiniSkydive#readme)
@@ -129,6 +142,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[Nacos](https://www.zhongguo.dev/projects/nacos)** (Project): Open-source platform for service discovery, configuration management, and service governance. · [Source](https://github.com/alibaba/nacos) · [Website](https://nacos.io/en/) · [Docs](https://nacos.io/en/docs/latest/overview/)
 - **[NanoKVM](https://www.zhongguo.dev/projects/nanokvm)** (Project): NanoKVM is a compact KVM-over-IP hardware and software project by Sipeed, enabling remote management of compatible computers. · [Source](https://github.com/sipeed/NanoKVM) · [Docs](https://github.com/sipeed/NanoKVM#readme)
 - **[NebulaGraph](https://www.zhongguo.dev/projects/nebulagraph)** (Project): Open-source distributed graph database for large connected datasets. · [Source](https://github.com/vesoft-inc/nebula) · [Website](https://www.nebula-graph.io/) · [Docs](https://docs.nebula-graph.io/)
+- **[Nightingale](https://www.zhongguo.dev/projects/nightingale)** (Project): Self-hosted alerting system for metrics, logs and databases. · [Source](https://github.com/ccfos/nightingale) · [Website](https://n9e.io/)
 - **[NocoBase](https://www.zhongguo.dev/projects/nocobase)** (Project): Extensible AI-assisted no-code platform for business data, workflows and internal applications. · [Source](https://github.com/nocobase/nocobase) · [Website](https://www.nocobase.com/) · [Docs](https://docs.nocobase.com/)
 
 <a id="letter-o"></a>
@@ -159,8 +173,9 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 ## R
 
 - **[RAGFlow](https://www.zhongguo.dev/projects/ragflow)** (Project): RAGFlow is a retrieval-augmented generation platform combining document ingestion, knowledge retrieval and agentic workflows. · [Source](https://github.com/infiniflow/ragflow) · [Website](https://ragflow.io/) · [Docs](https://ragflow.io/docs/)
+- **[RoboFusion](https://www.zhongguo.dev/projects/robofusion)** (Project): Robot communication protocol for motor control, sensor readings and device status. · [Source](https://github.com/Tencent-Hunyuan/Hy-Embodied-RoboFusion)
 - **[Rsbuild](https://www.zhongguo.dev/projects/rsbuild)** (Project): A build tool for web applications powered by Rspack, with a development server and framework plugins. · [Source](https://github.com/web-infra-dev/rsbuild) · [Website](https://rsbuild.rs/) · [Docs](https://rsbuild.rs/guide/start/)
-- **[Rspack](https://www.zhongguo.dev/projects/rspack)** (Project): Rust-based web bundler designed for webpack compatibility. · [Source](https://github.com/web-infra-dev/rspack) · [Website](https://rspack.dev/) · [Docs](https://rspack.dev/guide/start/introduction)
+- **[Rspack](https://www.zhongguo.dev/projects/rspack)** (Project): Rust-based web bundler designed for webpack compatibility. · [Source](https://github.com/web-infra-dev/rspack) · [Website](https://rspack.rs/) · [Docs](https://rspack.rs/guide/start/introduction)
 - **[RT-Thread](https://www.zhongguo.dev/projects/rt-thread)** (Project): RT-Thread is a real-time operating system and embedded software ecosystem with low-resource kernel configurations and support for IoT devices. · [Source](https://github.com/RT-Thread/rt-thread) · [Website](https://www.rt-thread.io/)
 - **[RuleGo](https://www.zhongguo.dev/projects/rulego)** (Project): Embeddable Go engine for executing structured rule chains. · [Source](https://github.com/rulego/rulego) · [Website](https://rulego.cc/)
 
@@ -183,6 +198,8 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 - **[Tengine](https://www.zhongguo.dev/projects/tengine)** (Project): Alibaba-origin web server and reverse proxy based on nginx. · [Source](https://github.com/alibaba/tengine)
 - **[TiDB](https://www.zhongguo.dev/projects/tidb)** (Project): Open-source distributed SQL database for transactional and analytical workloads. · [Source](https://github.com/pingcap/tidb) · [Website](https://www.pingcap.com/tidb/) · [Docs](https://docs.pingcap.com/tidb/stable/)
 - **[TMagicEditor](https://www.zhongguo.dev/projects/tmagic-editor)** (Project): TMagicEditor is Tencent's visual low-code page editor. It offers components and integration tools for building application interfaces. · [Source](https://github.com/Tencent/tmagic-editor) · [Docs](https://github.com/Tencent/tmagic-editor#readme)
+- **[Tongsuo](https://www.zhongguo.dev/projects/tongsuo)** (Project): Cryptographic library for applications that need secure communication protocols. · [Source](https://github.com/Tongsuo-Project/Tongsuo) · [Website](https://www.tongsuo.net/)
+- **[TuyaOpen](https://www.zhongguo.dev/projects/tuyaopen)** (Project): Cross-platform C and C++ framework for connected devices. · [Source](https://github.com/tuya/TuyaOpen) · [Website](https://tuyaopen.ai/)
 
 <a id="letter-u"></a>
 ## U
@@ -196,6 +213,7 @@ Curated published entries from [Zhongguo.dev](https://www.zhongguo.dev/directory
 ## X
 
 - **[XiangShan](https://www.zhongguo.dev/projects/xiangshan)** (Project): XiangShan is a high-performance open-source RISC-V processor core developed through Chinese academic and industry collaboration, with public hardware design sources. · [Source](https://github.com/OpenXiangShan/XiangShan) · [Website](https://xiangshan.cc/en/)
+- **[Xiaomi Home Integration](https://www.zhongguo.dev/projects/xiaomi-home)** (Project): Home Assistant integration for Xiaomi smart home devices. · [Source](https://github.com/XiaoMi/ha_xiaomi_home)
 - **[Xinference](https://www.zhongguo.dev/projects/xinference)** (Project): Xinference is a model-serving toolkit with APIs for deploying language, audio, embedding and multimodal models across local and clustered infrastructure. · [Source](https://github.com/xorbitsai/inference) · [Website](https://inference.readthedocs.io/) · [Docs](https://inference.readthedocs.io/en/stable/)
 - **[Xmake](https://www.zhongguo.dev/projects/xmake)** (Project): Cross-platform build system with Lua-based project descriptions and native-language package tooling. · [Source](https://github.com/xmake-io/xmake) · [Website](https://xmake.io/)
 - **[XXL-AI](https://www.zhongguo.dev/projects/xxl-ai)** (Project): XXL community agent harness and session orchestration toolkit. · [Source](https://github.com/xuxueli/xxl-ai) · [Website](https://www.xuxueli.com/xxl-ai/)
